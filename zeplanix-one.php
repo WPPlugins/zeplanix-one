@@ -1,8 +1,8 @@
 <?php
 /**
- * Plugin Name:       Zeplanix One
+ * Plugin Name:       Zeplanix One – Car Dealer & Vehicle Listings
  * Description:       Vehicle inventory, showroom and vehicle pages for car, motorcycle and boat dealers. Works with every theme. Extend it with Zeplanix One Pro.
- * Version:           2.2.31
+ * Version:           2.2.33
  * Requires at least: 6.3
  * Requires PHP:      7.4
  * License:           GPLv2 or later
@@ -17,7 +17,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ZEPLANIX_VERSION', '2.2.31' );
+define( 'ZEPLANIX_VERSION', '2.2.33' );
 define( 'ZEPLANIX_FILE', __FILE__ );
 define( 'ZEPLANIX_DIR', plugin_dir_path( __FILE__ ) );
 define( 'ZEPLANIX_URL', plugin_dir_url( __FILE__ ) );

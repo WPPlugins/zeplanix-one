@@ -1,20 +1,22 @@
-=== Zeplanix One ===
+=== Zeplanix One – Car Dealer & Vehicle Listings ===
 Contributors: zeplanix
 Tags: car dealer, car listing, vehicle inventory, auto dealer, motorcycle dealer
 Requires at least: 6.3
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.2.31
+Stable tag: 2.2.33
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Car dealer inventory and vehicle listings for WordPress: showroom, vehicle pages, search, filters and test-drive requests. Cars, motorcycles, boats.
+Car dealer plugin for WordPress: vehicle inventory, car listings with search and filters, and WhatsApp and test-drive leads. Cars, motorbikes, boats.
 
 == Description ==
 
-**Zeplanix One turns your WordPress website into a showroom for your vehicles.** Add your cars, motorcycles, vans, campers or boats. Your visitors get an inventory page with search and filters, a vehicle page with large photos and a clear price, and a WhatsApp, call and test-drive button on every vehicle. It works with every WordPress theme and needs no page builder.
+**Zeplanix One turns your WordPress website into a showroom for your vehicles.** It is a car dealer and vehicle listing plugin for car dealerships, used-car dealers, motorcycle dealers, camper and boat dealers. Add your cars, motorcycles, vans, campers or boats. Your visitors get an inventory page with search and filters, a vehicle page with large photos and a clear price, and a WhatsApp, call and test-drive button on every vehicle. It works with every WordPress theme and needs no page builder.
 
 Everything in this description is included in the free plugin. There is no limit on the number of vehicles.
+
+**Live demo, guides and support:** [zeplanix.com/one](https://zeplanix.com/one/)
 
 = Inventory (car listing) =
 
@@ -89,6 +91,22 @@ Manual installation: upload the folder `zeplanix-one` to `/wp-content/plugins/` 
 = Does it work with my theme? =
 
 Yes, with every WordPress theme: block themes such as Twenty Twenty-Five and classic themes such as Astra, Kadence, OceanWP and GeneratePress. The inventory and vehicle pages use their own layout, always full width. The theme's own page title is hidden on these pages, so the title is not shown twice.
+
+= Is Zeplanix One free? =
+
+Yes. Everything in the description above is free, without a time limit and without a limit on vehicles. Zeplanix One Pro is a separate, optional plugin for extra styles and features; you never need it to run your showroom.
+
+= Do I need Elementor or another page builder? =
+
+No. Zeplanix One works on its own with every theme. If you use Elementor, Divi, Bricks or the block editor, you can place the inventory, the slider or the latest vehicles anywhere with a shortcode or a block.
+
+= Does it work well on phones? =
+
+Yes. The inventory, the filters and the vehicle pages adapt to every screen: large photos you can swipe, a clear price on one line and big buttons for WhatsApp, call and test drive.
+
+= Can visitors see my website in their own language? =
+
+Yes. The website and the admin are built in for English, Dutch, French, German, Spanish, Italian and Polish. You do not need a translation plugin. Turn on more languages and visitors get a language switch.
 
 = Is it really unlimited? =
 
@@ -174,6 +192,13 @@ The plugin itself does not send any data to external servers. It only loads or c
 7. Start screen: today's requests at a glance.
 
 == Changelog ==
+
+= 2.2.33 =
+* Fix: on a phone, a price of six digits or more next to the history report (such as Car-Pass) no longer breaks over two lines. The currency sign always stays with the amount.
+* Plugin page: clearer name, description and answers to frequent questions.
+
+= 2.2.32 =
+* Licence: the price overview in the admin follows Freemius and zeplanix.com (Pro, 5 sites, yearly: EUR 999.88) and the trial is 3 days.
 
 = 2.2.31 =
 * Admin: the plugin's menu styling, colours and translations are only loaded on the plugin's own screens. Other admin screens show WordPress' own look, and no stylesheet of the plugin targets WordPress' own interface (notices, footer, buttons, checkboxes) anymore.

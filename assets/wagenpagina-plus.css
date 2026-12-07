@@ -137,6 +137,24 @@ html body #zeplanix-main .dx-price.has-hist > .dx-hist {
 	align-self: start;
 	position: static;
 }
+/* 2.2.33: het valutateken blijft altijd bij het bedrag. */
+html body #zeplanix-main .dx-price > b {
+	white-space: nowrap;
+}
+/* 2.2.33: op een smal scherm staat het rapport alleen naast het label, zodat de prijs de volle breedte krijgt. */
+@media (max-width: 560px) {
+	html body #zeplanix-main .dx-price.has-hist > * {
+		grid-column: 1 / -1;
+	}
+	html body #zeplanix-main .dx-price.has-hist > .dx-pl {
+		grid-column: 1;
+		align-self: center;
+	}
+	html body #zeplanix-main .dx-price.has-hist > .dx-hist {
+		grid-column: 2;
+		grid-row: 1;
+	}
+}
 html body #zeplanix-main .dx-hist .zeplanix-card-hist,
 html body #zeplanix-main .dx-hist .zeplanix-cp {
 	display: inline-flex !important;

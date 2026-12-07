@@ -58,10 +58,10 @@ function zeplanix_prices() {
 		'zeplanix_prices',
 		array(
 			'currency'   => 'EUR',
-			'pro'        => array( 'month' => array( 1 => 29.99, 5 => 99.99, 25 => 349.99 ), 'year' => array( 1 => 299.88, 5 => 998.88, 25 => 3499.88 ) ),
+			'pro'        => array( 'month' => array( 1 => 29.99, 5 => 99.99, 25 => 349.99 ), 'year' => array( 1 => 299.88, 5 => 999.88, 25 => 3499.88 ) ), // 2.2.32: 5 sites = 999,88 zoals Freemius en zeplanix.com
 			'prosuite'   => array( 'month' => array( 1 => 59.99, 5 => 199.99, 25 => 699.99 ), 'year' => array( 1 => 598.88, 5 => 1998.88, 25 => 6998.88 ) ),
 			'rent_addon' => array( 'month' => array( 1 => 20.00 ), 'year' => array( 1 => 198.11 ) ), // verschil Pro → Pro + Rent in Freemius (49,99 − 29,99; 497,99 − 299,88)
-			'trial_days' => 7,
+			'trial_days' => 3, // 2.2.32: proef 3 dagen zoals Freemius (One Pro 2.7.3)
 		)
 	);
 }
