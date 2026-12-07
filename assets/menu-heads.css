@@ -1,0 +1,146 @@
+/* Zeplanix One – groepstitels in het menu per beheertaal (2.2.27: vast bestand, geen inline stijl).
+ * De body krijgt de klasse zx-alang-<taal>; zonder regel voor een taal blijft het Engels (zx-alang-en) of het Nederlands staan. */
+.zx-alang-en #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-home::before {
+	content: "Sales";
+}
+.zx-alang-en #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-modules::before {
+	content: "Website";
+}
+.zx-alang-en #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-health::before {
+	content: "System";
+}
+.zx-alang-fr #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-home::before {
+	content: "Vente";
+}
+.zx-alang-fr #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-modules::before {
+	content: "Site web";
+}
+.zx-alang-fr #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-health::before {
+	content: "Syst\e8 me";
+}
+.zx-alang-de #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-home::before {
+	content: "Verkauf";
+}
+.zx-alang-de #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-modules::before {
+	content: "Website";
+}
+.zx-alang-de #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-health::before {
+	content: "System";
+}
+.zx-alang-es #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-home::before {
+	content: "Venta";
+}
+.zx-alang-es #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-modules::before {
+	content: "Web";
+}
+.zx-alang-es #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-health::before {
+	content: "Sistema";
+}
+.zx-alang-it #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-home::before {
+	content: "Vendite";
+}
+.zx-alang-it #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-modules::before {
+	content: "Sito";
+}
+.zx-alang-it #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-health::before {
+	content: "Sistema";
+}
+.zx-alang-pl #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-home::before {
+	content: "Sprzeda\17c ";
+}
+.zx-alang-pl #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-modules::before {
+	content: "Strona";
+}
+.zx-alang-pl #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-health::before {
+	content: "System";
+}
+.zx-alang-pt #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-home::before {
+	content: "Vendas";
+}
+.zx-alang-pt #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-modules::before {
+	content: "Site";
+}
+.zx-alang-pt #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-health::before {
+	content: "Sistema";
+}
+.zx-alang-cs #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-home::before {
+	content: "Prodej";
+}
+.zx-alang-cs #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-modules::before {
+	content: "Web";
+}
+.zx-alang-cs #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-health::before {
+	content: "Syst\e9 m";
+}
+.zx-alang-ro #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-home::before {
+	content: "V\e2 nz\103 ri";
+}
+.zx-alang-ro #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-modules::before {
+	content: "Site";
+}
+.zx-alang-ro #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-health::before {
+	content: "Sistem";
+}
+.zx-alang-tr #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-home::before {
+	content: "Sat\131 \15f ";
+}
+.zx-alang-tr #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-modules::before {
+	content: "Web sitesi";
+}
+.zx-alang-tr #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-health::before {
+	content: "Sistem";
+}
+.zx-alang-ru #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-home::before {
+	content: "\41f \440 \43e \434 \430 \436 \438 ";
+}
+.zx-alang-ru #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-modules::before {
+	content: "\421 \430 \439 \442 ";
+}
+.zx-alang-ru #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-health::before {
+	content: "\421 \438 \441 \442 \435 \43c \430 ";
+}
+.zx-alang-hr #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-home::before {
+	content: "Prodaja";
+}
+.zx-alang-hr #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-modules::before {
+	content: "Web-stranica";
+}
+.zx-alang-hr #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-health::before {
+	content: "Sustav";
+}
+.zx-alang-sv #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-home::before {
+	content: "F\f6 rs\e4 ljning";
+}
+.zx-alang-sv #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-modules::before {
+	content: "Webbplats";
+}
+.zx-alang-sv #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-health::before {
+	content: "System";
+}
+.zx-alang-ar #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-home::before {
+	content: "\627 \644 \645 \628 \64a \639 \627 \62a ";
+}
+.zx-alang-ar #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-modules::before {
+	content: "\627 \644 \645 \648 \642 \639 ";
+}
+.zx-alang-ar #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-health::before {
+	content: "\627 \644 \646 \638 \627 \645 ";
+}
+.zx-alang-zh #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-home::before {
+	content: "\9500 \552e ";
+}
+.zx-alang-zh #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-modules::before {
+	content: "\7f51 \7ad9 ";
+}
+.zx-alang-zh #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-health::before {
+	content: "\7cfb \7edf ";
+}
+.zx-alang-ja #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-home::before {
+	content: "\8ca9 \58f2 ";
+}
+.zx-alang-ja #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-modules::before {
+	content: "\30a6 \30a7 \30d6 \30b5 \30a4 \30c8 ";
+}
+.zx-alang-ja #adminmenu #menu-posts-zeplanix_listing .wp-submenu li.zx-m-health::before {
+	content: "\30b7 \30b9 \30c6 \30e0 ";
+}

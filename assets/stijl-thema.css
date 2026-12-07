@@ -1,0 +1,399 @@
+/* Thema's Modern en Luxe (1.35.0): 25 stijlen per thema, in 3 varianten.
+   Alle kleuren komen uit variabelen die de plugin per stijl zet:
+   --zx-bg (pagina), --zx-card (kaarten/panelen), --zx-tile (vakjes), --zx-tx (tekst), --zx-mut (zachte tekst),
+   --zx-acc (accent), --zx-acctx (tekst op accent), --zx-rad (afronding), --zx-line (lijnen), --zx-hf (titels). */
+@font-face {
+	font-family: 'Zeplanix Serif';
+	src: url(fonts/instrument-serif.woff) format('woff');
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+.zeplanix.is-thema {
+	--b: var(--zx-acc);
+	--zeplanix-b: var(--zx-acc);
+	--k: var(--zx-tx);
+	--t: var(--zx-tx);
+	--m: var(--zx-mut);
+	--g: var(--zx-tile);
+	--g2: var(--zx-bg);
+	--l: var(--zx-line);
+	--r: var(--zx-rad);
+}
+.zeplanix-car-page.is-thema {
+	background: var(--zx-bg) !important;
+	color: var(--zx-tx);
+}
+.is-thema .zeplanix-hero {
+	background: var(--zx-bg);
+	color: var(--zx-tx);
+}
+.is-thema .zeplanix-hero::before {
+	opacity: 0.35;
+}
+.is-thema .zeplanix-hero::after {
+	background: var(--zx-line);
+}
+.is-thema .zeplanix-crumb,
+.is-thema .zeplanix-crumb a {
+	color: var(--zx-mut) !important;
+}
+.is-thema .zeplanix-crumb span:last-child {
+	color: var(--zx-tx);
+}
+.zeplanix-car-page.is-thema .zeplanix-ghost {
+	color: var(--zx-tx) !important;
+	border: 1px solid var(--zx-line) !important;
+	background: var(--zx-card) !important;
+	border-radius: var(--zx-rad) !important;
+}
+.is-thema .zeplanix-lang {
+	border-color: var(--zx-line);
+	background: var(--zx-card);
+	border-radius: calc(var(--zx-rad) + 4px);
+}
+.is-thema .zeplanix-lang a {
+	color: var(--zx-mut) !important;
+	border-radius: var(--zx-rad);
+}
+.is-thema .zeplanix-lang a.on {
+	background: var(--zx-acc);
+	color: var(--zx-acctx) !important;
+}
+.is-thema .zeplanix-stage,
+.is-thema .zeplanix-thumb {
+	border-radius: var(--zx-rad);
+	background: var(--zx-tile);
+}
+.is-thema .zeplanix-thumb.on {
+	outline-color: var(--zx-acc);
+}
+.is-thema .zeplanix-progress i {
+	background: var(--zx-acc);
+}
+.is-thema .zeplanix-hl small {
+	color: var(--zx-mut);
+}
+.is-thema .zeplanix-hl span {
+	border-radius: var(--zx-rad);
+	background: var(--zx-card);
+	border-color: var(--zx-line);
+	color: var(--zx-tx);
+}
+.is-thema .zeplanix-panel {
+	background: var(--zx-card) !important;
+	border: 1px solid var(--zx-line);
+	border-radius: calc(var(--zx-rad) + 6px);
+	-webkit-backdrop-filter: none;
+	backdrop-filter: none;
+	color: var(--zx-tx);
+}
+.is-thema .zeplanix-kick {
+	color: var(--zx-acc);
+}
+.is-thema .zeplanix-title,
+.is-thema .zeplanix-h h2,
+.is-thema .zeplanix-pakket h2 {
+	font-family: var(--zx-hf) !important;
+	color: var(--zx-tx) !important;
+}
+.is-thema .zeplanix-price b {
+	color: var(--zx-tx);
+	font-family: var(--zx-hf);
+}
+.is-thema .zeplanix-price s,
+.is-thema .zeplanix-price span {
+	color: var(--zx-mut);
+}
+.is-thema .zeplanix-key div {
+	background: var(--zx-tile);
+	border-color: var(--zx-line);
+	border-radius: var(--zx-rad);
+}
+.is-thema .zeplanix-key small {
+	color: var(--zx-mut);
+}
+.is-thema .zeplanix-key strong {
+	color: var(--zx-tx);
+}
+.is-thema .zeplanix-key .zeplanix-i,
+.is-thema .zeplanix-trust .zeplanix-i,
+.is-thema .zeplanix-spec i {
+	color: var(--zx-acc);
+}
+.zeplanix-car-page.is-thema .zeplanix-btn {
+	border-radius: var(--zx-rad) !important;
+}
+.zeplanix-car-page.is-thema .zeplanix-btn.is-wa {
+	background: var(--zx-acc) !important;
+	color: var(--zx-acctx) !important;
+}
+.zeplanix-car-page.is-thema .zeplanix-btn.is-out {
+	border: 1px solid var(--zx-line) !important;
+	background: transparent !important;
+	color: var(--zx-tx) !important;
+}
+.zeplanix-car-page.is-thema .zeplanix-btn.is-out:hover {
+	border-color: var(--zx-acc) !important;
+}
+.is-thema .zeplanix-trust {
+	border-color: var(--zx-line);
+}
+.is-thema .zeplanix-trust li {
+	color: var(--zx-mut);
+}
+.is-thema .zeplanix-trust a {
+	color: var(--zx-tx) !important;
+}
+.is-thema .zeplanix-lease {
+	border-radius: var(--zx-rad);
+	background: var(--zx-tile);
+	border-color: var(--zx-line);
+	color: var(--zx-tx);
+}
+.is-thema .zeplanix-lease-row a {
+	color: var(--zx-acc) !important;
+}
+.is-thema .zeplanix-adv {
+	border-radius: var(--zx-rad);
+	border-color: var(--zx-line);
+	color: var(--zx-tx);
+}
+.is-thema .zeplanix-adv-ini {
+	background: var(--zx-acc);
+	color: var(--zx-acctx);
+}
+.is-thema .zeplanix-adv-btns a {
+	border-color: var(--zx-line) !important;
+	color: var(--zx-tx) !important;
+}
+.is-thema .zeplanix-body {
+	background: var(--zx-bg);
+}
+.is-thema .zeplanix-sec {
+	background: var(--zx-card);
+	border: 1px solid var(--zx-line);
+	border-radius: calc(var(--zx-rad) + 6px);
+	box-shadow: none;
+	color: var(--zx-tx);
+}
+.is-thema .zeplanix-h {
+	border-color: var(--zx-line);
+}
+.is-thema .zeplanix-h::before {
+	background: var(--zx-acc);
+}
+.is-thema .zeplanix-h em {
+	background: var(--zx-tile);
+	color: var(--zx-mut);
+}
+.is-thema .zeplanix-spec {
+	background: var(--zx-tile);
+	border-color: var(--zx-line);
+	border-radius: var(--zx-rad);
+}
+.is-thema .zeplanix-spec small {
+	color: var(--zx-mut);
+}
+.is-thema .zeplanix-spec strong {
+	color: var(--zx-tx);
+}
+.is-thema .zeplanix-search input {
+	border-radius: var(--zx-rad) !important;
+	background: var(--zx-tile) !important;
+	border-color: var(--zx-line) !important;
+	color: var(--zx-tx) !important;
+}
+.is-thema .zeplanix-opts span {
+	border-radius: var(--zx-rad);
+	border-color: var(--zx-line);
+	background: var(--zx-tile);
+	color: var(--zx-tx);
+}
+.is-thema .zeplanix-opts span::before {
+	background: var(--zx-acc);
+}
+.is-thema .zeplanix-more {
+	border-radius: var(--zx-rad);
+	border-color: var(--zx-line);
+	color: var(--zx-tx);
+	background: transparent;
+}
+.is-thema .zeplanix-desc,
+.is-thema .zeplanix-lead {
+	color: var(--zx-mut);
+}
+.is-thema .zeplanix-td-car {
+	border-radius: var(--zx-rad);
+	background: var(--zx-tile);
+	border-color: var(--zx-line);
+}
+.is-thema .zeplanix-td-car span,
+.is-thema .zeplanix-form label,
+.is-thema .zeplanix-td-intro p {
+	color: var(--zx-mut);
+}
+.is-thema .zeplanix-day span,
+.is-thema .zeplanix-times label span,
+.is-thema .zeplanix-form input,
+.is-thema .zeplanix-form textarea {
+	border-radius: var(--zx-rad) !important;
+	background: var(--zx-tile) !important;
+	border-color: var(--zx-line) !important;
+	color: var(--zx-tx) !important;
+}
+.is-thema .zeplanix-day input:checked + span,
+.is-thema .zeplanix-times input:checked + span {
+	background: var(--zx-acc) !important;
+	color: var(--zx-acctx) !important;
+	border-color: var(--zx-acc) !important;
+}
+.is-thema .zeplanix-form button[type='submit'] {
+	background: var(--zx-acc) !important;
+	color: var(--zx-acctx) !important;
+	border-radius: var(--zx-rad) !important;
+}
+.is-thema .zeplanix-why {
+	background: var(--zx-card);
+	border-color: var(--zx-line);
+	color: var(--zx-tx);
+}
+.is-thema .zeplanix-why::before {
+	opacity: 0.25;
+}
+.is-thema .zeplanix-whyg div {
+	border-radius: var(--zx-rad);
+	background: var(--zx-tile);
+	border-color: var(--zx-line);
+	color: var(--zx-tx);
+}
+.is-thema .zeplanix-whyg b {
+	background: var(--zx-acc);
+	color: var(--zx-acctx);
+}
+.is-thema .zeplanix-pakket-in {
+	border-radius: calc(var(--zx-rad) + 6px);
+	background: var(--zx-card);
+	border: 1px solid var(--zx-line);
+	color: var(--zx-tx);
+}
+.is-thema .zeplanix-pk-extra,
+.is-thema .zeplanix-pk-opt {
+	border-radius: var(--zx-rad);
+	background: var(--zx-tile);
+	border-color: var(--zx-line);
+	color: var(--zx-tx);
+}
+.zeplanix-inv.is-thema {
+	background: var(--zx-bg);
+}
+.zeplanix-inv.is-thema .zeplanix-inv-head {
+	background: var(--zx-bg);
+	color: var(--zx-tx);
+}
+.zeplanix-inv.is-thema .zeplanix-inv-title {
+	color: var(--zx-tx) !important;
+	font-family: var(--zx-hf) !important;
+}
+.zeplanix-inv.is-thema .zeplanix-inv-head p {
+	color: var(--zx-mut);
+}
+.zeplanix-inv.is-thema .zeplanix-filters,
+.zeplanix-inv.is-thema .zeplanix-side {
+	background: var(--zx-card) !important;
+	border-color: var(--zx-line) !important;
+	border-radius: calc(var(--zx-rad) + 4px);
+}
+.zeplanix-inv.is-thema .zeplanix-filters select,
+.zeplanix-inv.is-thema .zeplanix-filters input,
+.zeplanix-inv.is-thema .zeplanix-side select,
+.zeplanix-inv.is-thema .zeplanix-side input {
+	background-color: var(--zx-tile) !important;
+	color: var(--zx-tx) !important;
+	border-color: var(--zx-line) !important;
+	border-radius: var(--zx-rad) !important;
+}
+.zeplanix-inv.is-thema .zeplanix-side-h,
+.zeplanix-inv.is-thema .zeplanix-brand b {
+	color: var(--zx-mut);
+}
+.is-thema .zeplanix-card {
+	background: var(--zx-card) !important;
+	border-color: var(--zx-line) !important;
+	color: var(--zx-tx) !important;
+	border-radius: calc(var(--zx-rad) + 6px) !important;
+	box-shadow: none;
+}
+.is-thema .zeplanix-card-title,
+.is-thema .zeplanix-card-price,
+.is-thema .zeplanix-card-price b {
+	color: var(--zx-tx) !important;
+	font-family: var(--zx-hf);
+}
+.is-thema .zeplanix-card-kick {
+	color: var(--zx-acc) !important;
+}
+.is-thema .zeplanix-card-sub,
+.is-thema .zeplanix-card-specs small {
+	color: var(--zx-mut) !important;
+}
+.is-thema .zeplanix-card-specs > * {
+	background: var(--zx-tile) !important;
+	border-color: var(--zx-line) !important;
+	border-radius: var(--zx-rad) !important;
+	color: var(--zx-tx) !important;
+}
+.is-thema .zeplanix-card-media {
+	border-radius: var(--zx-rad);
+}
+.is-thema .zeplanix-card .zeplanix-btn,
+.is-thema .zeplanix-cbtn {
+	border-radius: var(--zx-rad) !important;
+}
+.is-thema .zeplanix-card .zeplanix-btn.is-dark,
+.is-thema .zeplanix-card .zeplanix-btn:last-child {
+	background: var(--zx-acc) !important;
+	color: var(--zx-acctx) !important;
+	border-color: var(--zx-acc) !important;
+}
+.is-thema .zeplanix-spec i,
+.is-thema .zeplanix-card-specs .zeplanix-i {
+	background: var(--zx-card) !important;
+	color: var(--zx-acc) !important;
+	box-shadow: none;
+}
+.is-thema .zeplanix-card-specs b {
+	color: var(--zx-tx) !important;
+}
+.zeplanix-inv.is-thema .zeplanix-inv-head {
+	background: var(--zx-bg) !important;
+}
+.zeplanix-inv.is-thema .zeplanix-inv-head::before {
+	opacity: 0.35;
+}
+.zeplanix-inv.is-thema .zeplanix-brand {
+	background: var(--zx-tile) !important;
+	border-color: var(--zx-line) !important;
+	color: var(--zx-tx) !important;
+	border-radius: var(--zx-rad) !important;
+}
+.zeplanix-inv.is-thema .zeplanix-brand[aria-pressed='true'],
+.zeplanix-inv.is-thema .zeplanix-brand.on {
+	border-color: var(--zx-acc) !important;
+}
+.is-thema .zeplanix-cbtn,
+.is-thema .zeplanix-card-actions a {
+	background: var(--zx-tile) !important;
+	border-color: var(--zx-line) !important;
+	color: var(--zx-tx) !important;
+}
+.is-thema .zeplanix-card-actions a:last-child {
+	background: var(--zx-acc) !important;
+	border-color: var(--zx-acc) !important;
+	color: var(--zx-acctx) !important;
+}
+.zeplanix-inv.is-thema .zeplanix-inv-title em,
+.is-thema .zeplanix-h em {
+	background: var(--zx-tile) !important;
+	color: var(--zx-mut) !important;
+}

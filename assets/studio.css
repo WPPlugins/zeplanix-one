@@ -1,0 +1,630 @@
+/* Zeplanix Studio (1.42.0): gedeelde opmaak voor Migration Studio, export en Rent in het beheer. */
+.zst {
+	max-width: 1120px;
+	margin: 22px 20px 60px 2px;
+	color: #14171c;
+	font-size: 14px;
+}
+.zst * {
+	box-sizing: border-box;
+}
+.zst-head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	justify-content: space-between;
+	gap: 14px;
+	margin: 0 0 22px;
+}
+.zst-kick {
+	display: block;
+	margin: 0 0 6px;
+	font-size: 12px;
+	font-weight: 600;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: #5b6472;
+}
+.zst-head h1 {
+	margin: 0;
+	padding: 0;
+	font-size: 30px;
+	line-height: 1.1;
+	font-weight: 700;
+	letter-spacing: -0.02em;
+}
+.zst-head p {
+	margin: 8px 0 0;
+	max-width: 68ch;
+	color: #5b6472;
+	font-size: 15px;
+	line-height: 1.55;
+}
+.zst-tabs {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin: 0 0 18px;
+	padding: 4px;
+	border-radius: 14px;
+	background: #eceef1;
+	width: max-content;
+	max-width: 100%;
+}
+.zst-tabs a {
+	padding: 8px 14px;
+	border-radius: 10px;
+	color: #4b5360;
+	text-decoration: none;
+	font-weight: 600;
+	font-size: 13px;
+}
+.zst-tabs a[aria-current='page'] {
+	background: #fff;
+	color: #14171c;
+	box-shadow: 0 1px 2px rgba(16, 24, 40, 0.08);
+}
+.zst-tabs a:focus-visible {
+	outline: 2px solid var(--vapp, #0284c7);
+	outline-offset: 2px;
+}
+.zst-card {
+	background: #fff;
+	border: 1px solid #e6e8ec;
+	border-radius: 20px;
+	padding: 26px 28px;
+	margin: 0 0 16px;
+	box-shadow:
+		0 1px 2px rgba(16, 24, 40, 0.04),
+		0 12px 32px -22px rgba(16, 24, 40, 0.2);
+}
+.zst-card h2 {
+	margin: 0 0 6px;
+	font-size: 19px;
+	line-height: 1.25;
+	font-weight: 700;
+	letter-spacing: -0.01em;
+}
+.zst-card h3 {
+	margin: 20px 0 8px;
+	font-size: 14px;
+	font-weight: 600;
+}
+.zst-card > p,
+.zst-muted {
+	color: #5b6472;
+	line-height: 1.55;
+	margin: 0 0 14px;
+}
+.zst-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+	gap: 12px;
+}
+.zst-grid-2 {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 14px 16px;
+}
+.zst-f {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	min-width: 0;
+}
+.zst-f > span {
+	font-size: 13px;
+	font-weight: 600;
+}
+.zst-f em {
+	font-style: normal;
+	font-weight: 400;
+	color: #8a919c;
+}
+.zst input[type='text'],
+.zst input[type='url'],
+.zst input[type='number'],
+.zst input[type='email'],
+.zst input[type='tel'],
+.zst input[type='date'],
+.zst input[type='time'],
+.zst input[type='datetime-local'],
+.zst select,
+.zst textarea {
+	width: 100%;
+	min-height: 42px;
+	padding: 8px 12px;
+	border: 1px solid #d5d9e0;
+	border-radius: 10px;
+	font-size: 14px;
+	background: #fff;
+	box-shadow: none;
+	max-width: none;
+}
+.zst textarea {
+	min-height: 90px;
+}
+.zst input:focus,
+.zst select:focus,
+.zst textarea:focus {
+	border-color: var(--vapp, #0284c7);
+	box-shadow: 0 0 0 3px color-mix(in srgb, var(--vapp, #0284c7) 18%, transparent);
+	outline: 0;
+}
+.zst-drop {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	min-height: 170px;
+	padding: 24px;
+	border: 1.5px dashed #c9ced6;
+	border-radius: 16px;
+	background: #fafbfc;
+	text-align: center;
+	cursor: pointer;
+	transition:
+		border-color 0.15s,
+		background 0.15s;
+}
+.zst-drop:hover,
+.zst-drop.is-over {
+	border-color: var(--vapp, #0284c7);
+	background: color-mix(in srgb, var(--vapp, #0284c7) 4%, #fff);
+}
+.zst-drop b {
+	font-size: 15px;
+}
+.zst-drop span {
+	color: #5b6472;
+	font-size: 13px;
+}
+.zst-drop input[type='file'] {
+	max-width: 320px;
+}
+.zst-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	min-height: 42px;
+	padding: 0 18px;
+	border-radius: 999px;
+	border: 1px solid #d5d9e0;
+	background: #fff;
+	color: #14171c;
+	font-size: 14px;
+	font-weight: 600;
+	cursor: pointer;
+	text-decoration: none;
+	line-height: 1;
+}
+.zst-btn:hover {
+	border-color: #aeb4be;
+	color: #14171c;
+}
+.zst-btn.is-primary {
+	background: var(--vapp, #0284c7);
+	border-color: var(--vapp, #0284c7);
+	color: #fff;
+}
+.zst-btn.is-primary:hover {
+	filter: brightness(1.06);
+	color: #fff;
+}
+.zst-btn.is-danger {
+	color: #a11a1a;
+	border-color: #efc4c4;
+}
+.zst-btn.is-danger:hover {
+	background: #fdf1f1;
+	color: #8a1414;
+}
+.zst-btn[disabled],
+.zst-btn.is-disabled {
+	opacity: 0.5;
+	pointer-events: none;
+}
+.zst-btn:focus-visible {
+	outline: 2px solid var(--vapp, #0284c7);
+	outline-offset: 2px;
+}
+.zst-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px;
+	margin-top: 20px;
+}
+.zst-actions .is-end {
+	margin-left: auto;
+}
+.zst-opt {
+	position: relative;
+	display: flex;
+	align-items: flex-start;
+	gap: 10px;
+	padding: 12px 14px;
+	border: 1px solid #e3e6eb;
+	border-radius: 12px;
+	background: #fff;
+	cursor: pointer;
+}
+.zst-opt input[type='radio'],
+.zst-opt input[type='checkbox'] {
+	margin: 2px 0 0;
+}
+.zst-opt:has(input:checked) {
+	border-color: var(--vapp, #0284c7);
+	box-shadow: 0 0 0 1px var(--vapp, #0284c7) inset;
+}
+.zst-opt:has(input:disabled) {
+	opacity: 0.55;
+	cursor: not-allowed;
+}
+.zst-opt b {
+	display: block;
+	font-weight: 600;
+}
+.zst-opt small {
+	display: block;
+	color: #6b7380;
+	font-size: 12.5px;
+	margin-top: 2px;
+	line-height: 1.45;
+}
+.zst-stats {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+	gap: 10px;
+	margin: 0 0 16px;
+}
+.zst-stats div {
+	padding: 14px 16px;
+	border-radius: 14px;
+	background: #f5f6f8;
+}
+.zst-stats b {
+	display: block;
+	font-size: 24px;
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	line-height: 1.1;
+}
+.zst-stats span {
+	color: #5b6472;
+	font-size: 12.5px;
+}
+.zst-stats .is-ok {
+	background: #ecf8f1;
+}
+.zst-stats .is-ok b {
+	color: #11734a;
+}
+.zst-stats .is-warn {
+	background: #fff6e5;
+}
+.zst-stats .is-warn b {
+	color: #8a5300;
+}
+.zst-stats .is-err {
+	background: #fdecec;
+}
+.zst-stats .is-err b {
+	color: #a11a1a;
+}
+.zst-table-wrap {
+	overflow: auto;
+	border: 1px solid #e6e8ec;
+	border-radius: 14px;
+}
+.zst-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 13px;
+}
+.zst-table th {
+	position: sticky;
+	top: 0;
+	background: #f7f8fa;
+	text-align: left;
+	font-weight: 600;
+	color: #4b5360;
+	padding: 10px 12px;
+	border-bottom: 1px solid #e6e8ec;
+	white-space: nowrap;
+}
+.zst-table td {
+	padding: 10px 12px;
+	border-bottom: 1px solid #f0f1f4;
+	vertical-align: top;
+}
+.zst-table tr:last-child td {
+	border-bottom: 0;
+}
+.zst-table td.is-num {
+	text-align: right;
+	font-variant-numeric: tabular-nums;
+	white-space: nowrap;
+}
+.zst-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 3px 9px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+	white-space: nowrap;
+	background: #eef0f3;
+	color: #3b4250;
+}
+.zst-badge.is-new {
+	background: #e8f1ff;
+	color: #1d4fb8;
+}
+.zst-badge.is-upd {
+	background: #ecf8f1;
+	color: #11734a;
+}
+.zst-badge.is-skip {
+	background: #f1f2f4;
+	color: #5b6472;
+}
+.zst-badge.is-err {
+	background: #fdecec;
+	color: #a11a1a;
+}
+.zst-badge.is-warn {
+	background: #fff6e5;
+	color: #8a5300;
+}
+.zst-note {
+	margin: 12px 0 0;
+	padding: 12px 14px;
+	border-radius: 12px;
+	background: #f5f6f8;
+	color: #4b5360;
+	font-size: 13px;
+	line-height: 1.5;
+}
+.zst-note.is-warn {
+	background: #fff6e5;
+	color: #7a4b00;
+}
+.zst-note.is-ok {
+	background: #ecf8f1;
+	color: #0f5e3d;
+}
+.zst-note.is-err {
+	background: #fdecec;
+	color: #8a1c1c;
+}
+.zst-lock {
+	display: inline-flex;
+	margin-left: 6px;
+	padding: 2px 7px;
+	border-radius: 6px;
+	background: #14171c;
+	color: #fff;
+	font-size: 10.5px;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	vertical-align: middle;
+}
+.zst-progress {
+	height: 10px;
+	border-radius: 9px;
+	background: #eef0f3;
+	overflow: hidden;
+	margin: 12px 0 8px;
+}
+.zst-progress i {
+	display: block;
+	height: 100%;
+	width: 0;
+	background: var(--vapp, #0284c7);
+	border-radius: 9px;
+	transition: width 0.3s ease;
+}
+.zst-map {
+	display: grid;
+	grid-template-columns: minmax(160px, 1fr) minmax(200px, 1.4fr) minmax(160px, 1.4fr);
+	gap: 8px 14px;
+	align-items: center;
+}
+.zst-map .h {
+	font-size: 12px;
+	font-weight: 600;
+	color: #5b6472;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+}
+.zst-map .ex {
+	color: #6b7380;
+	font-size: 12.5px;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+.zst-map label {
+	font-weight: 600;
+}
+.zst-map .is-req::after {
+	content: ' *';
+	color: #c02626;
+}
+.zst code {
+	background: #f1f2f4;
+	padding: 1px 6px;
+	border-radius: 6px;
+	font-size: 12.5px;
+}
+@media (max-width: 782px) {
+	.zst {
+		margin: 14px 10px 40px 0;
+	}
+	.zst-card {
+		padding: 20px 16px;
+		border-radius: 16px;
+	}
+	.zst-head h1 {
+		font-size: 24px;
+	}
+	.zst-grid-2 {
+		grid-template-columns: 1fr;
+	}
+	.zst-map {
+		grid-template-columns: 1fr;
+	}
+	.zst-map .h {
+		display: none;
+	}
+	.zst-map .ex {
+		margin-bottom: 8px;
+	}
+	.zst-tabs {
+		width: 100%;
+	}
+}
+@media (prefers-reduced-motion: reduce) {
+	.zst-progress i {
+		transition: none;
+	}
+}
+/* 1.44.0 – bronnen: andere plugins */
+.zst-srcs {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+	gap: 10px;
+	margin: 12px 0;
+}
+.zst-src {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	padding: 14px;
+	border: 1px solid #e6e8ec;
+	border-radius: 14px;
+	background: #fff;
+}
+.zst-src b {
+	font-size: 15px;
+}
+.zst-src span {
+	color: #6b7280;
+	font-size: 13px;
+	flex: 1;
+}
+.zst-src .zst-btn {
+	align-self: flex-start;
+}
+/* 2.1.4: stappenbalk en eigen bestandsknop (in de taal van het beheer, niet van de browser) */
+.zst-steps {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 22px;
+	margin: 0 0 14px;
+	padding: 0;
+	list-style: none;
+	counter-reset: none;
+}
+.zst-steps li {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0;
+	color: #5b6472;
+	font-size: 13.5px;
+	font-weight: 600;
+}
+.zst-steps i {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 24px;
+	height: 24px;
+	border-radius: 50%;
+	border: 1.5px solid #c9ced6;
+	font-style: normal;
+	font-size: 12px;
+	color: #5b6472;
+	background: #fff;
+}
+.zst-steps li.is-on {
+	color: #14171c;
+}
+.zst-steps li.is-on i {
+	background: var(--vapp, #0284c7);
+	border-color: var(--vapp, #0284c7);
+	color: #fff;
+}
+.zst-steps li.is-done i {
+	background: #e8f6ee;
+	border-color: #9fd5b5;
+	color: #1a7f45;
+}
+.zst-steps li + li::before {
+	content: '';
+	width: 22px;
+	height: 1.5px;
+	background: #d5d9e0;
+	margin-right: 6px;
+}
+.zst-drop input.zst-file[type='file'] {
+	position: absolute;
+	left: 50%;
+	bottom: 8px;
+	width: 1px;
+	height: 1px;
+	max-width: 1px;
+	opacity: 0;
+	pointer-events: none;
+}
+.zst-drop {
+	position: relative;
+}
+.zst-drop:focus-within {
+	outline: 2px solid var(--vapp, #0284c7);
+	outline-offset: 2px;
+}
+.zst-pick {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+	margin-top: 6px;
+}
+.zst-pick .zst-btn {
+	pointer-events: none;
+}
+.zst-pick em {
+	font-style: normal;
+	color: #5b6472;
+	font-size: 13px;
+}
+.zst-drop.has-file {
+	border-style: solid;
+	border-color: #9fd5b5;
+	background: #f3fbf6;
+}
+.zst-drop.has-file .zst-pick em {
+	color: #14171c;
+	font-weight: 600;
+}
+.zst-btn:disabled {
+	opacity: 0.45;
+	cursor: not-allowed;
+	filter: none;
+}
+.zst-uitleg {
+	margin-top: 14px;
+}
+.zst-uitleg summary {
+	cursor: pointer;
+	font-weight: 600;
+	padding: 6px 0;
+	color: #3c4350;
+}

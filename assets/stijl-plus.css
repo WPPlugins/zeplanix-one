@@ -1,0 +1,192 @@
+/*
+ * Zeplanix One 2.1.4 – laatste laag voor het aanbod en de kaarten, in elke stijl (ook met Zeplanix One Pro,
+ * dat zeplanix.css, stijl-thema.css en showroom-cards.css door een eigen versie vervangt).
+ */
+
+/* Kaartknoppen: nooit afgesneden (thema's met grotere letters of regelhoogte) en WhatsApp in het groen.
+   De klasse staat herhaald om te winnen van de stijlregels (Signature …) zonder !important-oorlog per stijl.
+   2.1.4: donkerder groen (#15803D), zodat de witte tekst goed leesbaar is (contrast 5:1 in plaats van 3:1). */
+html body .zeplanix .zeplanix-card-actions {
+	overflow: visible !important;
+}
+html
+	body
+	.zeplanix-cards.is-list
+	.zeplanix-card
+	a.zeplanix-cbtn.zeplanix-cbtn.zeplanix-cbtn.zeplanix-cbtn.zeplanix-cbtn.zeplanix-cbtn {
+	height: auto !important;
+	min-height: 44px !important;
+	line-height: 1.2 !important;
+	padding-top: 9px !important;
+	padding-bottom: 9px !important;
+	box-sizing: border-box !important;
+}
+html
+	body
+	.zeplanix-card
+	a.zeplanix-cbtn.zeplanix-cbtn.zeplanix-cbtn.zeplanix-cbtn.zeplanix-cbtn.zeplanix-cbtn.is-main {
+	min-height: 48px !important;
+}
+html body .zeplanix-card a.zeplanix-cbtn.is-wa.is-wa.is-wa.is-wa.is-wa.is-wa {
+	background: #15803d !important;
+	background-image: none !important;
+	border-color: #15803d !important;
+	color: #fff !important;
+}
+html body .zeplanix-card a.zeplanix-cbtn.is-wa.is-wa.is-wa.is-wa.is-wa.is-wa:hover {
+	background: #116932 !important;
+	border-color: #116932 !important;
+	color: #fff !important;
+}
+html body .zeplanix-card a.zeplanix-cbtn.is-wa.is-wa.is-wa.is-wa.is-wa.is-wa .zeplanix-i {
+	fill: currentColor !important;
+	stroke: none !important;
+	color: #fff !important;
+	width: 19px !important;
+	height: 19px !important;
+}
+
+/* Lege staat ("Geen wagens gevonden met deze filters"): in de stijlen met eigen kleuren de kleuren van de stijl,
+   ook op een donkere achtergrond leesbaar. De knop opent WhatsApp en is groen zoals overal. */
+html body .zeplanix-inv.is-thema .zeplanix-empty {
+	background: var(--zx-card) !important;
+	border: 1px dashed var(--zx-line) !important;
+	color: var(--zx-tx) !important;
+}
+html body .zeplanix-inv.is-thema .zeplanix-empty h3 {
+	color: var(--zx-tx) !important;
+}
+html body .zeplanix-inv.is-thema .zeplanix-empty p {
+	color: var(--zx-tx) !important;
+	opacity: 0.72;
+}
+html body .zeplanix-inv.is-thema .zeplanix-empty > .zeplanix-i {
+	color: var(--zx-acc) !important;
+}
+html body .zeplanix .zeplanix-empty a.zeplanix-btn.is-wa {
+	background: #15803d !important;
+	background-image: none !important;
+	border-color: #15803d !important;
+	color: #fff !important;
+	box-shadow: 0 14px 30px -14px rgba(21, 128, 61, 0.6) !important;
+}
+html body .zeplanix .zeplanix-empty a.zeplanix-btn.is-wa:hover {
+	background: #116932 !important;
+}
+
+/* Luxe 1: hartje en vergelijken staan rechtsboven, het aantal foto's daaronder (lag erachter). Ook van rechts naar links blijven ze rechts; de labels staan links. */
+html body .is-luxe.is-v1 .zeplanix-card:has(.zeplanix-card-tools .zeplanix-ct) .zeplanix-card-count {
+	top: 56px !important;
+	bottom: auto !important;
+	right: 12px !important;
+	inset-inline-start: auto !important;
+}
+
+/* Aantallen in de filters (Merk, Brandstof …): iets donkerder grijs, leesbaar op de lichte knoppen (AA) */
+html body .zeplanix-inv:not(.is-thema) [data-zxf-n],
+html body .zeplanix-inv.is-signature [data-zxf-n] {
+	color: #5d6573 !important;
+}
+/* Signature: de lichtste grijstint (btw-regel, oude prijs, aantallen, gegevens in de lijst) leesbaar op wit (AA) */
+html body .zeplanix.zeplanix-inv.is-signature,
+html body .zeplanix.zeplanix-recent.is-signature {
+	--sig-mut2: #5d6573;
+}
+
+/* 2.2.17: totale breedte, marges, zijbalk en raster exact zoals de showroom (zeplanix.com/one/showroom), in elke stijl:
+   - het aanbod gebruikt de volle breedte met een marge die meegroeit (16 → 48 px), geen smalle kolom in het midden;
+   - zijbalk 300 px, tussenruimte 20 → 40 px; onder 900 px schuift de zijbalk weg zoals in de showroom;
+   - zoveel kaarten van minstens 280 px als er passen (2 per rij op een laptop, 4 op een groot scherm), tussenruimte 16 → 28 px.
+   Een eigen keuze in Vormgeving (kolommen) of een kaartstijl wint nog altijd (die staan in een CSS-laag). */
+html body .zeplanix-inv:is(#zx-w1,.zeplanix-inv) .zeplanix-w:not(.zeplanix-card *) {
+	max-width: none !important;
+	padding-left: clamp(16px, 2.6vw, 48px) !important;
+	padding-right: clamp(16px, 2.6vw, 48px) !important;
+}
+@media (min-width: 901px) {
+	html body .zeplanix-inv:is(#zx-w1,.zeplanix-inv) .zeplanix-side-wrap.is-zxf {
+		grid-template-columns: 300px minmax(0, 1fr) !important;
+		column-gap: clamp(20px, 2.4vw, 40px) !important;
+	}
+}
+html body .zeplanix-inv:is(#zx-w1,.zeplanix-inv) .zeplanix-cards:not(.is-list):not(.is-sold),
+html body:not(.zx-sold-compact) .zeplanix-inv:is(#zx-w1,.zeplanix-inv) .zeplanix-cards.is-sold:not(.is-list) {
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)) !important; /* 290 px: evenveel kaarten per rij als de showroom (die staat in een venster van 16 px marge) op 1024 – 1920 px */
+	gap: clamp(16px, 1.6vw, 28px) !important;
+}
+/* 2.2.15: foto op de kaart 3:2 zoals de showroom (ook Klassiek en Basis; een kaartstijl beslist zelf) */
+html body .zeplanix-inv:is(#zx-w1,.zeplanix-inv):not([class*="zx-listing-look--"]):not(.is-luxe) .zeplanix-cards:not(.is-list) .zeplanix-card-media {
+	aspect-ratio: 3 / 2 !important;
+	height: auto !important;
+}
+
+/* 2.2.18: merktegels in de filterzijbalk standaard wit, in elk thema, zodat elk merklogo goed uitkomt.
+   Andere kleur: Vormgeving › Kleuren van het aanbod › "Merktegels in de filterzijbalk" (Zeplanix One Pro, laag zeplanix-user wint). */
+html body .zeplanix .zeplanix-inv:is(#zx-w1,.zeplanix-inv) .zxf-brands button,
+html body .zeplanix-inv:is(#zx-w1,.zeplanix-inv) .zxf-brands button {
+	background: #fff !important;
+	background-image: none !important;
+	color: #0b0c0e !important;
+	border-color: rgba(0, 0, 0, 0.08) !important;
+}
+html body .zeplanix-inv:is(#zx-w1,.zeplanix-inv) .zxf-brands button :is(b, small, span, em) {
+	color: inherit !important;
+}
+html body .zeplanix-inv:is(#zx-w1,.zeplanix-inv) .zxf-brands button[aria-pressed='true'] {
+	border-color: var(--f-acc, var(--zx-acc, #2563eb)) !important;
+	box-shadow: inset 0 0 0 1px var(--f-acc, var(--zx-acc, #2563eb)) !important;
+}
+html body .zeplanix-inv:is(#zx-w1,.zeplanix-inv) .zxf-brands .zxf-mono.has-logo {
+	background: transparent !important;
+}
+
+/* 2.2.19: Recente voertuigen volgt de stijl van het aanbod (zelfde klassen en kleurvariabelen).
+   Pijltjes, pauzeknop en voortgangsbalk in de kleuren van het thema, leesbaar op elke achtergrond. */
+html body .zeplanix.zeplanix-recent.is-thema .zeplanix-rec-btn {
+	background: var(--zx-card, #fff) !important;
+	border: 1px solid var(--zx-line, rgba(127, 127, 127, 0.28)) !important;
+	color: var(--zx-tx, #0b0c0e) !important;
+}
+html body .zeplanix.zeplanix-recent.is-thema .zeplanix-rec-btn:hover,
+html body .zeplanix.zeplanix-recent.is-thema .zeplanix-rec-btn:focus-visible {
+	background: var(--zx-acc, #0b0c0e) !important;
+	border-color: var(--zx-acc, #0b0c0e) !important;
+	color: var(--zx-acctx, #fff) !important;
+}
+html body .zeplanix.zeplanix-recent.is-thema .zeplanix-rec-progress {
+	background: var(--zx-line, rgba(127, 127, 127, 0.28));
+}
+/* Titel in het koplettertype van de stijl, zoals de titel van het aanbod */
+html body .zeplanix.zeplanix-recent.is-thema .zeplanix-rec-title {
+	font-family: var(--zx-hf, var(--hf)) !important;
+}
+html body .zeplanix.zeplanix-recent:not(.is-thema) .zeplanix-rec-title {
+	font-family: inherit !important;
+}
+/* Keuze "Licht" (standaard): paneel in de achtergrond van de stijl, zoals het aanbod, met titel en pijltjes van de stijl.
+   Keuze "Donker": het eigen donkere paneel van het blok (met gloed), titel en pijltjes licht. De kaarten volgen altijd de stijl. */
+html body .zeplanix.zeplanix-recent.zeplanix-inv:not(.is-dark) {
+	padding: clamp(14px, 1.6vw, 22px) !important; /* klein genoeg (kaarten ≥ 290 px zoals het aanbod): het blok schakelt pas onder 560 px binnenbreedte naar de gsm-weergave */
+	border-radius: clamp(14px, 2vw, 24px) !important;
+}
+html body .zeplanix.zeplanix-recent.zeplanix-inv.is-dark.is-dark.is-dark.is-dark.is-dark.is-dark {
+	background: radial-gradient(900px 420px at 100% 0, rgba(var(--zeplanix-rgb, 37, 99, 235), 0.18), transparent 70%), #0b0c0e !important; /* wint ook van showroom.css (Signature) */
+	box-shadow: none !important;
+}
+html body .zeplanix.zeplanix-recent.zeplanix-inv.is-dark .zeplanix-rec-title {
+	color: #fff !important;
+}
+html body .zeplanix.zeplanix-recent.zeplanix-inv.is-dark .zeplanix-rec-btn {
+	background: rgba(255, 255, 255, 0.06) !important;
+	border: 1px solid rgba(255, 255, 255, 0.16) !important;
+	color: #fff !important;
+}
+html body .zeplanix.zeplanix-recent.zeplanix-inv.is-dark .zeplanix-rec-btn:hover,
+html body .zeplanix.zeplanix-recent.zeplanix-inv.is-dark .zeplanix-rec-btn:focus-visible {
+	background: var(--b, #2563eb) !important;
+	border-color: var(--b, #2563eb) !important;
+	color: #fff !important;
+}
+html body .zeplanix.zeplanix-recent.zeplanix-inv.is-dark .zeplanix-rec-progress {
+	background: rgba(255, 255, 255, 0.08);
+}

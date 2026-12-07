@@ -1,0 +1,753 @@
+/*
+ * Zeplanix One 2.2.16 – kaarten op het aanbod zoals de showroom (zeplanix.com/one/showroom):
+ *   Klassiek = kaart "rich" met het thema Klassiek, Basis = kaart "ap", Luxe (V1) = kaart "lx".
+ * Alleen het raster; de lijstweergave en een gekozen kaartstijl (Zeplanix One Pro) blijven zoals ze zijn.
+ * Eigen kleuren uit Vormgeving staan in de laag zeplanix-user en winnen altijd van deze regels.
+ * Het id in :is(#zx-w1,…) geeft voorrang op de oudere lagen (zeplanix.css, showroom-cards.css, stijl-plus.css).
+ */
+
+/* ===================================================================== */
+/* KLASSIEK – showroom: .vcard.rich + .th-classic                         */
+/* ===================================================================== */
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) {
+	--zk-bg: #f5f0e6;
+	--zk-card: #fffdf8;
+	--zk-tx: #211b14;
+	--zk-mut: #7b7062;
+	--zk-line: #dcd2c1;
+	--zk-acc: #6b1d28;
+	--zk-acc2: #a8854f;
+	--zk-acctx: #fff8ec;
+	--zk-fh: Georgia, "Times New Roman", serif;
+	background: var(--zk-bg);
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) {
+	gap: clamp(16px, 1.6vw, 28px) !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card {
+	display: flex !important;
+	flex-direction: column !important;
+	background: var(--zk-card) !important;
+	color: var(--zk-tx) !important;
+	border: 1px solid var(--zk-line) !important;
+	border-top: 3px solid var(--zk-acc) !important;
+	border-radius: 3px !important;
+	box-shadow: none !important;
+	overflow: hidden !important;
+	text-align: left !important;
+	transform: none !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card:hover {
+	box-shadow: 0 10px 30px rgba(60, 40, 10, 0.12) !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-media {
+	margin: 10px 10px 0 !important;
+	border-radius: 2px !important;
+	aspect-ratio: 3 / 2 !important;
+	height: auto !important;
+	width: auto !important;
+	flex: none !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) :is(.zeplanix-badge, .zeplanix-card-count) {
+	border-radius: 2px !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-body {
+	display: flex !important;
+	flex-direction: column !important;
+	gap: 6px !important;
+	flex: 1 !important;
+	padding: 20px 22px 22px !important;
+	background: none !important;
+	position: static !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card :is(.zeplanix-card-brand, .zeplanix-card-logo, .zeplanix-card-line, .zeplanix-card-stats, .zeplanix-card-pbar, .zeplanix-card-inline, .zeplanix-card-more, .zeplanix-card-ppill, .zeplanix-card-sid) {
+	display: none !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-head {
+	display: block !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-names {
+	display: flex !important;
+	flex-direction: column !important;
+	gap: 6px !important;
+	min-width: 0 !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-kick {
+	display: block !important;
+	margin: 0 !important;
+	font-size: 12px !important;
+	font-weight: 600 !important;
+	letter-spacing: 0.18em !important;
+	text-transform: uppercase !important;
+	line-height: 1.5 !important;
+	color: var(--zk-acc2) !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-title {
+	margin: 0 !important;
+	font-family: var(--zk-fh) !important;
+	font-size: 20px !important;
+	font-weight: 700 !important;
+	letter-spacing: -0.02em !important;
+	line-height: 1.5 !important;
+	color: var(--zk-tx) !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-title a {
+	color: inherit !important;
+	font: inherit !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-sub {
+	display: block !important;
+	margin: 0 !important;
+	font-size: 14px !important;
+	line-height: 1.5 !important;
+	color: var(--zk-mut) !important;
+	white-space: nowrap !important;
+	overflow: hidden !important;
+	text-overflow: ellipsis !important;
+}
+/* kerngegevens 2 × 2 met lijnen, zonder iconen */
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-specs {
+	display: grid !important;
+	grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+	gap: 0 !important;
+	margin: 12px 0 6px !important;
+	padding: 0 !important;
+	border-top: 1px solid var(--zk-line) !important;
+	list-style: none !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-specs > li {
+	display: flex !important;
+	align-items: center !important;
+	min-width: 0 !important;
+	margin: 0 !important;
+	padding: 10px 4px !important;
+	background: none !important;
+	border: 0 !important;
+	border-bottom: 1px solid var(--zk-line) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-specs > li.is-jaar {
+	order: 1;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-specs > li:is(.is-km, .is-uren, .is-lengte) {
+	order: 2;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-specs > li.is-fuel {
+	order: 3;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-specs > li.is-trans {
+	order: 4;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-specs > li > svg {
+	display: none !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-specs > li > span {
+	display: block !important;
+	min-width: 0 !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-specs small {
+	display: block !important;
+	font-size: 10px !important;
+	font-weight: 600 !important;
+	letter-spacing: 0.14em !important;
+	text-transform: uppercase !important;
+	line-height: 1.5 !important;
+	color: var(--zk-mut) !important;
+	white-space: nowrap !important;
+	overflow: hidden !important;
+	text-overflow: ellipsis !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-specs b {
+	display: block !important;
+	font-family: var(--zk-fh) !important;
+	font-size: 15px !important;
+	font-weight: 600 !important;
+	line-height: 1.5 !important;
+	color: var(--zk-tx) !important;
+	white-space: nowrap !important;
+	overflow: hidden !important;
+	text-overflow: ellipsis !important;
+}
+/* prijs, rapport, stocknummer en knoppen */
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-foot {
+	display: flex !important;
+	flex-direction: column !important;
+	align-items: stretch !important;
+	gap: 14px !important;
+	margin: auto 0 0 !important;
+	padding: 8px 0 0 !important;
+	border: 0 !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-pricewrap {
+	display: flex !important;
+	flex-direction: row !important;
+	flex-wrap: wrap !important;
+	align-items: center !important;
+	gap: 6px !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-price {
+	display: block !important;
+	flex: 0 0 100% !important;
+	margin: 0 0 2px !important;
+	text-align: left !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-price s {
+	display: block !important;
+	font-size: 13px !important;
+	font-weight: 500 !important;
+	color: var(--zk-mut) !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-price b {
+	display: block !important;
+	font-family: var(--zk-fh) !important;
+	font-size: 28px !important;
+	font-weight: 700 !important;
+	letter-spacing: -0.03em !important;
+	line-height: 1.1 !important;
+	color: var(--zk-acc) !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-price > span {
+	display: block !important;
+	margin-top: 2px !important;
+	font-size: 13px !important;
+	font-weight: 400 !important;
+	color: var(--zk-mut) !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-price > .zeplanix-card-vat {
+	font-size: 11px !important;
+	font-weight: 500 !important;
+}
+/* rapport als pil in de accentkleur (showroom .rep) */
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-hist {
+	position: static !important;
+	display: inline-flex !important;
+	align-items: center !important;
+	gap: 7px !important;
+	margin: 0 !important;
+	padding: 6px 10px 6px 8px !important;
+	background: var(--zk-acc) !important;
+	color: #fff !important;
+	border: 0 !important;
+	border-radius: 10px !important;
+	font-size: 12px !important;
+	line-height: 1.2 !important;
+	text-decoration: none !important;
+	transform: none !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-hist svg {
+	width: 15px !important;
+	height: 15px !important;
+	color: #7ee2a8 !important;
+	stroke: #7ee2a8 !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-hist b {
+	font-size: 12px !important;
+	font-weight: 700 !important;
+	color: #fff !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-hist i {
+	font-style: normal !important;
+	font-size: 10px !important;
+	font-weight: 700 !important;
+	letter-spacing: 0.08em !important;
+	color: #a1a1a6 !important;
+	border-left: 1px solid rgba(255, 255, 255, 0.28) !important;
+	padding-left: 7px !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-hist img {
+	height: 17px !important;
+	width: auto !important;
+	max-width: 84px !important;
+	object-fit: contain !important;
+	background: #fff !important;
+	border-radius: 3px !important;
+	padding: 1px 3px !important;
+	margin: 0 !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-tags {
+	display: contents !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-tags :is(.zeplanix-cp, .zeplanix-rep) {
+	display: none !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-tags > span {
+	display: inline-block !important;
+	margin: 0 !important;
+	padding: 3px 8px !important;
+	background: transparent !important;
+	border: 0 !important;
+	border-radius: 2px !important;
+	font-size: 11px !important;
+	font-weight: 600 !important;
+	color: var(--zk-mut) !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-actions {
+	display: flex !important;
+	flex-wrap: wrap !important;
+	gap: 8px !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	border: 0 !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card a.zeplanix-cbtn {
+	flex: 1 1 0 !important;
+	display: inline-flex !important;
+	align-items: center !important;
+	justify-content: center !important;
+	gap: 8px !important;
+	height: auto !important;
+	min-height: 0 !important;
+	min-width: 0 !important;
+	margin: 0 !important;
+	padding: 10px 16px !important;
+	background: transparent !important;
+	background-image: none !important;
+	border: 1px solid var(--zk-line) !important;
+	border-radius: 2px !important;
+	box-shadow: none !important;
+	color: var(--zk-tx) !important;
+	font-family: inherit !important;
+	font-size: 14px !important;
+	font-weight: 600 !important;
+	letter-spacing: 0 !important;
+	text-transform: none !important;
+	line-height: 1.5 !important;
+	white-space: nowrap !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card a.zeplanix-cbtn:hover {
+	background: rgba(220, 210, 193, 0.35) !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card a.zeplanix-cbtn svg {
+	width: 16px !important;
+	height: 16px !important;
+	color: currentColor !important;
+	flex: none !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card a.zeplanix-cbtn.is-wa svg {
+	fill: currentColor !important;
+	stroke: none !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card a.zeplanix-cbtn.is-main {
+	flex: 1 1 100% !important;
+	background: var(--zk-acc) !important;
+	border-color: var(--zk-acc) !important;
+	color: var(--zk-acctx) !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card a.zeplanix-cbtn.is-main:hover {
+	background: var(--zk-acc) !important;
+	filter: brightness(1.12);
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card a.zeplanix-cbtn.is-main .zeplanix-cb-s {
+	display: none !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card a.zeplanix-cbtn.is-main .zeplanix-cb-l {
+	display: inline !important;
+}
+html body .zeplanix-inv.zx-stijl-klassiek:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card.is-verkocht .zeplanix-card-price b {
+	text-decoration: line-through !important;
+	opacity: 0.55;
+}
+
+/* ===================================================================== */
+/* BASIS – showroom: .vcard.ap (rustige producttegel)                     */
+/* ===================================================================== */
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) {
+	--za-card: #f5f5f7;
+	--za-tx: #18181b;
+	--za-mut: #71717a;
+	--za-acc: #0071e3;
+	--za-kick: #bf4800;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) {
+	gap: clamp(16px, 1.6vw, 28px) !important;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card {
+	display: flex !important;
+	flex-direction: column !important;
+	background: var(--za-card) !important;
+	color: var(--za-tx) !important;
+	border: 0 !important;
+	border-radius: 28px !important;
+	box-shadow: none !important;
+	overflow: hidden !important;
+	text-align: center !important;
+	transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 0.35s;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card:hover {
+	transform: translateY(-3px);
+	box-shadow: 0 22px 44px rgba(0, 0, 0, 0.08) !important;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-media {
+	margin: 14px 14px 0 !important;
+	border-radius: 18px !important;
+	aspect-ratio: 3 / 2 !important;
+	height: auto !important;
+	width: auto !important;
+	flex: none !important;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-tools {
+	top: 14px !important;
+	bottom: auto !important;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-body {
+	display: flex !important;
+	flex-direction: column !important;
+	align-items: center !important;
+	flex: 1 !important;
+	gap: 0 !important;
+	padding: 22px 24px 28px !important;
+	background: none !important;
+	position: static !important;
+	text-align: center !important;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card :is(.zeplanix-card-count, .zeplanix-card-brand, .zeplanix-card-logo, .zeplanix-card-mk, .zeplanix-card-sub, .zeplanix-card-stats, .zeplanix-card-pbar, .zeplanix-card-specs, .zeplanix-card-inline, .zeplanix-card-more, .zeplanix-card-hist, .zeplanix-card-tags, .zeplanix-card-ppill, .zeplanix-card-sid, .zeplanix-cbtn.is-wa) {
+	display: none !important;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-head {
+	display: block !important;
+	width: 100% !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-names {
+	display: flex !important;
+	flex-direction: column !important;
+	align-items: center !important;
+	gap: 0 !important;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-kick {
+	display: block !important;
+	margin: 0 !important;
+	font-size: 13px !important;
+	font-weight: 600 !important;
+	letter-spacing: 0 !important;
+	text-transform: none !important;
+	line-height: 1.5 !important;
+	color: var(--za-kick) !important;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-title {
+	margin: 4px 0 0 !important;
+	font-family: inherit !important;
+	font-size: 26px !important;
+	font-weight: 600 !important;
+	letter-spacing: -0.025em !important;
+	line-height: 1.5 !important;
+	color: var(--za-tx) !important;
+	text-align: center !important;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-title a {
+	color: inherit !important;
+	font: inherit !important;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-line {
+	display: block !important;
+	margin: 6px 0 0 !important;
+	font-size: 14px !important;
+	font-weight: 400 !important;
+	letter-spacing: 0 !important;
+	line-height: 1.5 !important;
+	color: var(--za-mut) !important;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-foot {
+	display: flex !important;
+	flex-direction: column !important;
+	align-items: center !important;
+	gap: 0 !important;
+	width: 100% !important;
+	margin: 16px 0 0 !important;
+	padding: 0 !important;
+	border: 0 !important;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-pricewrap {
+	display: block !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-price {
+	display: block !important;
+	margin: 0 !important;
+	text-align: center !important;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-price s {
+	display: block !important;
+	font-size: 13px !important;
+	font-weight: 500 !important;
+	color: var(--za-mut) !important;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-price b {
+	display: block !important;
+	font-family: inherit !important;
+	font-size: 19px !important;
+	font-weight: 600 !important;
+	letter-spacing: 0 !important;
+	line-height: 1.5 !important;
+	color: var(--za-tx) !important;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-price > span {
+	display: block !important;
+	margin-top: 2px !important;
+	font-size: 13px !important;
+	font-weight: 400 !important;
+	color: var(--za-mut) !important;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-actions {
+	display: flex !important;
+	flex-wrap: wrap !important;
+	justify-content: center !important;
+	align-items: center !important;
+	gap: 20px !important;
+	margin: 20px 0 0 !important;
+	padding: 0 !important;
+	border: 0 !important;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card a.zeplanix-cbtn {
+	flex: none !important;
+	display: inline-flex !important;
+	align-items: center !important;
+	height: auto !important;
+	min-height: 0 !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	background: none !important;
+	background-image: none !important;
+	border: 0 !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--za-acc) !important;
+	font-family: inherit !important;
+	font-size: 15px !important;
+	font-weight: 400 !important;
+	letter-spacing: 0 !important;
+	text-transform: none !important;
+	line-height: 1.5 !important;
+	white-space: nowrap !important;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card a.zeplanix-cbtn:not(.is-main) {
+	order: 2;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card a.zeplanix-cbtn:not(.is-main) svg {
+	display: none !important;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card a.zeplanix-cbtn:not(.is-main)::after {
+	content: " ›";
+	white-space: pre;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card a.zeplanix-cbtn:not(.is-main):hover {
+	text-decoration: underline !important;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card a.zeplanix-cbtn.is-main {
+	order: 1;
+	padding: 10px 22px !important;
+	background: var(--za-acc) !important;
+	border-radius: 999px !important;
+	color: #fff !important;
+	font-weight: 500 !important;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card a.zeplanix-cbtn.is-main:hover {
+	filter: brightness(1.1);
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card a.zeplanix-cbtn.is-main :is(.zeplanix-cb-s, svg) {
+	display: none !important;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card a.zeplanix-cbtn.is-main .zeplanix-cb-l {
+	display: inline !important;
+}
+html body .zeplanix-inv.zx-stijl-basis:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card.is-verkocht .zeplanix-card-price b {
+	text-decoration: line-through !important;
+	opacity: 0.5;
+}
+
+/* ===================================================================== */
+/* LUXE V1 – showroom: .vcard.lx (foto 3:2, paneel eronder)               */
+/* Kleuren uit de gekozen Luxe-stijl (--zx-…), zoals de showroom.         */
+/* ===================================================================== */
+html body .zeplanix-inv.zx-stijl-luxe.is-luxe.is-v1:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) {
+	gap: clamp(16px, 1.6vw, 28px) !important;
+}
+html body .zeplanix-inv.zx-stijl-luxe.is-luxe.is-v1:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card {
+	position: relative !important;
+	display: flex !important;
+	flex-direction: column !important;
+	height: auto !important;
+	min-height: 0 !important;
+	aspect-ratio: auto !important;
+	background: var(--zx-card) !important;
+	color: var(--zx-tx) !important;
+	border: 1px solid var(--zx-line) !important;
+	border-radius: var(--zx-rad) !important;
+	box-shadow: none !important;
+	overflow: hidden !important;
+	text-align: left !important;
+}
+html body .zeplanix-inv.zx-stijl-luxe.is-luxe.is-v1:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-media {
+	position: relative !important;
+	inset: auto !important;
+	margin: 0 !important;
+	border-radius: 0 !important;
+	aspect-ratio: 3 / 2 !important;
+	height: auto !important;
+	width: 100% !important;
+	flex: none !important;
+}
+html body .zeplanix-inv.zx-stijl-luxe.is-luxe.is-v1:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-media::after {
+	display: none !important;
+}
+html body .zeplanix-inv.zx-stijl-luxe.is-luxe.is-v1:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-tools {
+	top: 14px !important;
+	bottom: auto !important;
+}
+html body .zeplanix-inv.zx-stijl-luxe.is-luxe.is-v1:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-body {
+	position: static !important;
+	inset: auto !important;
+	display: flex !important;
+	flex-direction: column !important;
+	flex: 1 !important;
+	gap: 0 !important;
+	margin: 0 !important;
+	padding: 20px 22px 22px !important;
+	background: none !important;
+	background-image: none !important;
+	color: var(--zx-tx) !important;
+	pointer-events: auto !important;
+}
+html body .zeplanix-inv.zx-stijl-luxe.is-luxe.is-v1:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card :is(.zeplanix-card-count, .zeplanix-card-brand, .zeplanix-card-logo, .zeplanix-card-mk, .zeplanix-card-sub, .zeplanix-card-stats, .zeplanix-card-pbar, .zeplanix-card-specs, .zeplanix-card-inline, .zeplanix-card-more, .zeplanix-card-hist, .zeplanix-card-tags, .zeplanix-card-ppill, .zeplanix-card-sid, .zeplanix-card-vat, .zeplanix-cbtn:not(.is-main)) {
+	display: none !important;
+}
+html body .zeplanix-inv.zx-stijl-luxe.is-luxe.is-v1:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-head {
+	display: block !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+html body .zeplanix-inv.zx-stijl-luxe.is-luxe.is-v1:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-names {
+	display: block !important;
+}
+html body .zeplanix-inv.zx-stijl-luxe.is-luxe.is-v1:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-kick {
+	display: block !important;
+	margin: 0 !important;
+	font-size: 11px !important;
+	font-weight: 600 !important;
+	letter-spacing: 0.32em !important;
+	text-transform: uppercase !important;
+	line-height: 1.5 !important;
+	color: var(--zx-acc) !important;
+}
+html body .zeplanix-inv.zx-stijl-luxe.is-luxe.is-v1:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-title {
+	margin: 6px 0 4px !important;
+	font-family: inherit !important;
+	font-size: 22px !important;
+	font-weight: 300 !important;
+	letter-spacing: -0.01em !important;
+	line-height: 1.08 !important;
+	color: var(--zx-tx) !important;
+}
+html body .zeplanix-inv.zx-stijl-luxe.is-luxe.is-v1:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-title a {
+	color: inherit !important;
+	font: inherit !important;
+	text-shadow: none !important;
+}
+html body .zeplanix-inv.zx-stijl-luxe.is-luxe.is-v1:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-line {
+	display: block !important;
+	margin: 0 0 14px !important;
+	font-size: 13px !important;
+	font-weight: 400 !important;
+	letter-spacing: 0.04em !important;
+	line-height: 1.5 !important;
+	color: var(--zx-mut) !important;
+	text-shadow: none !important;
+}
+html body .zeplanix-inv.zx-stijl-luxe.is-luxe.is-v1:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-foot {
+	display: flex !important;
+	flex-direction: row !important;
+	flex-wrap: wrap !important;
+	justify-content: space-between !important;
+	align-items: flex-end !important;
+	gap: 12px !important;
+	margin: auto 0 0 !important;
+	padding: 14px 0 0 !important;
+	border: 0 !important;
+	border-top: 1px solid var(--zx-line) !important;
+	background: none !important;
+}
+html body .zeplanix-inv.zx-stijl-luxe.is-luxe.is-v1:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-pricewrap {
+	display: block !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+html body .zeplanix-inv.zx-stijl-luxe.is-luxe.is-v1:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-price {
+	display: block !important;
+	margin: 0 !important;
+}
+html body .zeplanix-inv.zx-stijl-luxe.is-luxe.is-v1:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-price s {
+	display: block !important;
+	font-size: 13px !important;
+	font-weight: 500 !important;
+	color: var(--zx-mut) !important;
+}
+html body .zeplanix-inv.zx-stijl-luxe.is-luxe.is-v1:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-price b {
+	display: block !important;
+	font-family: inherit !important;
+	font-size: 24px !important;
+	font-weight: 200 !important;
+	letter-spacing: -0.01em !important;
+	line-height: 1.5 !important;
+	color: var(--zx-tx) !important;
+}
+html body .zeplanix-inv.zx-stijl-luxe.is-luxe.is-v1:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-price > span {
+	display: block !important;
+	font-size: 12px !important;
+	color: var(--zx-mut) !important;
+}
+html body .zeplanix-inv.zx-stijl-luxe.is-luxe.is-v1:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card-actions {
+	display: flex !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	border: 0 !important;
+}
+html body .zeplanix-inv.zx-stijl-luxe.is-luxe.is-v1:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card a.zeplanix-cbtn.is-main {
+	display: inline-flex !important;
+	align-items: center !important;
+	gap: 8px !important;
+	flex: none !important;
+	height: auto !important;
+	min-height: 0 !important;
+	margin: 0 !important;
+	padding: 9px 14px !important;
+	background: transparent !important;
+	background-image: none !important;
+	border: 1px solid var(--zx-acc) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--zx-acc) !important;
+	font-family: inherit !important;
+	font-size: 11px !important;
+	font-weight: 600 !important;
+	letter-spacing: 0.12em !important;
+	text-transform: uppercase !important;
+	line-height: 1.5 !important;
+	white-space: nowrap !important;
+	transition: background 0.3s, color 0.3s;
+}
+html body .zeplanix-inv.zx-stijl-luxe.is-luxe.is-v1:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card:hover a.zeplanix-cbtn.is-main {
+	background: var(--zx-acc) !important;
+	color: var(--zx-acctx) !important;
+}
+html body .zeplanix-inv.zx-stijl-luxe.is-luxe.is-v1:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card a.zeplanix-cbtn.is-main .zeplanix-cb-s {
+	display: none !important;
+}
+html body .zeplanix-inv.zx-stijl-luxe.is-luxe.is-v1:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card a.zeplanix-cbtn.is-main .zeplanix-cb-l {
+	display: inline !important;
+}
+html body .zeplanix-inv.zx-stijl-luxe.is-luxe.is-v1:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card a.zeplanix-cbtn.is-main svg {
+	width: 16px !important;
+	height: 16px !important;
+	color: currentColor !important;
+}
+html body .zeplanix-inv.zx-stijl-luxe.is-luxe.is-v1:is(#zx-w1, .zeplanix-inv):not([class*="zx-listing-look--"]) .zeplanix-cards:not(.is-list) .zeplanix-card.is-verkocht .zeplanix-card-price b {
+	text-decoration: line-through !important;
+	opacity: 0.55;
+}

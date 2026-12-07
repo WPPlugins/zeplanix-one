@@ -1,0 +1,226 @@
+/* Wagenpagina "Basis" (One Free)
+   Licht, verzorgd en meteen professioneel: zachte kleurverloop, afgeronde kaarten, rustige schaduwen.
+   Bewust minder uitgesproken dan Modern (donker) en Klassiek (luxe), maar wél een goede eerste indruk. */
+.zeplanix-car-page.is-style-basis {
+	--hf: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+	--bf: var(--hf);
+	--ink: #0f172a;
+	--soft: #64748b;
+	--line: #e5e9f0;
+	background: #f5f7fb;
+	color: var(--ink);
+}
+.is-style-basis .zeplanix-hero {
+	background:
+		linear-gradient(
+			180deg,
+			rgba(var(--zeplanix-rgb, 37, 99, 235), 0.08),
+			rgba(var(--zeplanix-rgb, 37, 99, 235), 0) 60%
+		),
+		#fff;
+	color: var(--ink);
+	padding: 24px 0 44px;
+	border-bottom: 1px solid var(--line);
+}
+.is-style-basis .zeplanix-hero::before {
+	display: none;
+}
+.is-style-basis .zeplanix-hero::after {
+	background: linear-gradient(90deg, transparent, rgba(var(--zeplanix-rgb, 37, 99, 235), 0.35), transparent);
+}
+.is-style-basis .zeplanix-crumb,
+.is-style-basis .zeplanix-crumb a {
+	color: var(--soft) !important;
+}
+.is-style-basis .zeplanix-crumb a:hover {
+	color: var(--b) !important;
+}
+.is-style-basis .zeplanix-crumb span:last-child {
+	color: var(--ink);
+}
+.zeplanix-car-page.is-style-basis .zeplanix-ghost {
+	color: var(--ink) !important;
+	border: 1px solid var(--line) !important;
+	background: #fff !important;
+	border-radius: 10px;
+}
+.is-style-basis .zeplanix-lang {
+	border-color: var(--line);
+	background: #fff;
+	border-radius: 10px;
+}
+.is-style-basis .zeplanix-lang a {
+	border-radius: 8px;
+	color: var(--soft) !important;
+}
+.is-style-basis .zeplanix-stage {
+	border-radius: 16px;
+	box-shadow: 0 18px 40px -22px rgba(15, 23, 42, 0.45);
+	background: #e9edf3;
+}
+.is-style-basis .zeplanix-thumb {
+	border-radius: 10px;
+	background: #e9edf3;
+}
+.is-style-basis .zeplanix-hl small {
+	color: var(--soft);
+}
+.is-style-basis .zeplanix-hl span {
+	background: #fff;
+	border: 1px solid var(--line);
+	color: var(--ink);
+	border-radius: 99px;
+	font-weight: 600;
+}
+.is-style-basis .zeplanix-panel {
+	background: #fff;
+	border: 1px solid var(--line);
+	border-radius: 18px;
+	-webkit-backdrop-filter: none;
+	backdrop-filter: none;
+	box-shadow: 0 24px 50px -30px rgba(15, 23, 42, 0.35);
+	padding: 26px;
+}
+.is-style-basis .zeplanix-kick {
+	color: var(--b);
+}
+.is-style-basis .zeplanix-title {
+	color: var(--ink) !important;
+	font-weight: 800 !important;
+	letter-spacing: -0.01em;
+}
+.is-style-basis .zeplanix-price b {
+	color: var(--ink);
+	font-weight: 800;
+}
+.is-style-basis .zeplanix-price s,
+.is-style-basis .zeplanix-price span {
+	color: var(--soft);
+}
+.is-style-basis .zeplanix-key div {
+	background: #f8fafc;
+	border: 1px solid var(--line);
+	border-radius: 12px;
+}
+.is-style-basis .zeplanix-key .zeplanix-i {
+	color: var(--b);
+}
+.is-style-basis .zeplanix-key small {
+	color: var(--soft);
+}
+.is-style-basis .zeplanix-key strong {
+	color: var(--ink);
+}
+.is-style-basis .zeplanix-btn {
+	border-radius: 12px;
+	min-height: 50px;
+}
+.is-style-basis .zeplanix-btn:hover {
+	transform: translateY(-1px);
+}
+.is-style-basis .zeplanix-btn.is-wa {
+	box-shadow: 0 10px 22px -12px rgba(var(--zeplanix-rgb, 37, 99, 235), 0.7);
+}
+.zeplanix-car-page.is-style-basis .zeplanix-btn.is-out {
+	border: 1px solid var(--line) !important;
+	background: #fff !important;
+	color: var(--ink) !important;
+}
+.zeplanix-car-page.is-style-basis .zeplanix-btn.is-out:hover {
+	border-color: var(--b) !important;
+	color: var(--b) !important;
+}
+.is-style-basis .zeplanix-trust {
+	border-color: var(--line);
+}
+.is-style-basis .zeplanix-trust li {
+	color: #334155;
+}
+.is-style-basis .zeplanix-trust .zeplanix-i {
+	color: var(--b);
+}
+.is-style-basis .zeplanix-trust a {
+	color: var(--b) !important;
+}
+.is-style-basis .zeplanix-body {
+	padding: 36px 0;
+}
+.is-style-basis .zeplanix-sec {
+	border-radius: 18px;
+	border-color: var(--line);
+	box-shadow:
+		0 1px 2px rgba(15, 23, 42, 0.04),
+		0 12px 30px -20px rgba(15, 23, 42, 0.18);
+	padding: 30px;
+}
+.is-style-basis .zeplanix-h::before {
+	width: 24px;
+	height: 4px;
+	border-radius: 2px;
+}
+.is-style-basis .zeplanix-h h2 {
+	font-size: clamp(20px, 2vw, 26px) !important;
+	font-weight: 800 !important;
+}
+.is-style-basis .zeplanix-h em {
+	background: rgba(var(--zeplanix-rgb, 37, 99, 235), 0.08);
+	color: var(--b);
+}
+.is-style-basis .zeplanix-spec {
+	background: #f8fafc;
+	border-radius: 12px;
+	border-color: var(--line);
+}
+.is-style-basis .zeplanix-spec i {
+	background: rgba(var(--zeplanix-rgb, 37, 99, 235), 0.1);
+	color: var(--b);
+	border-radius: 10px;
+}
+.is-style-basis .zeplanix-opts span {
+	background: #f8fafc;
+	border-color: var(--line);
+	border-radius: 99px;
+	font-weight: 600;
+}
+.is-style-basis .zeplanix-td-car {
+	border-radius: 12px;
+	background: #f8fafc;
+	border-color: var(--line);
+}
+.is-style-basis .zeplanix-why {
+	background: linear-gradient(135deg, rgba(var(--zeplanix-rgb, 37, 99, 235), 0.07), #fff 60%);
+	border-color: var(--line);
+	color: var(--ink);
+}
+.is-style-basis .zeplanix-why::before {
+	display: none;
+}
+.is-style-basis .zeplanix-why .zeplanix-h h2 {
+	color: var(--ink) !important;
+}
+.is-style-basis .zeplanix-lead {
+	color: #475569;
+}
+.is-style-basis .zeplanix-whyg div {
+	background: #fff;
+	border-color: var(--line);
+	color: var(--ink);
+	border-radius: 12px;
+}
+.is-style-basis .zeplanix-whyg b {
+	border-radius: 8px;
+}
+/* ---- Eigen opbouw (desktop): gegevens links, foto's rechts ---- */
+@media (min-width: 1025px) {
+	.is-style-basis .zeplanix-grid {
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr);
+		gap: 30px;
+	}
+	.is-style-basis .zeplanix-panel {
+		order: -1;
+		top: 24px;
+	}
+	.is-style-basis .zeplanix-specs {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}

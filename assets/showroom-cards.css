@@ -1,0 +1,158 @@
+/* Zeplanix One 1.38.0: voertuigkaarten zoals de showroom op zeplanix.com.
+   Modern 1 = de gewone kaart. Modern 2, Modern 3, Luxe 1, Luxe 2 en Luxe 3 hebben elk hun eigen kaartvorm. */
+.zeplanix-card-sid,
+.zeplanix-card-ppill,
+.zeplanix-card-line,
+.zeplanix-card-stats,
+.zeplanix-card-pbar {
+	display: none;
+}
+.zeplanix-card-tools {
+	position: absolute;
+	right: 12px;
+	bottom: 12px;
+	z-index: 3;
+	display: flex;
+	gap: 6px;
+}
+.zeplanix-ct {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 36px;
+	height: 36px;
+	padding: 0 !important;
+	border: 0 !important;
+	border-radius: 50% !important;
+	background: rgba(11, 12, 14, 0.55) !important;
+	color: #fff !important;
+	-webkit-backdrop-filter: blur(8px);
+	backdrop-filter: blur(8px);
+	cursor: pointer;
+	transition:
+		transform 0.15s,
+		background 0.15s;
+}
+.zeplanix-ct:hover {
+	transform: scale(1.08);
+	background: rgba(11, 12, 14, 0.75) !important;
+}
+.zeplanix-ct svg {
+	width: 17px;
+	height: 17px;
+	fill: none;
+	stroke: currentColor;
+	stroke-width: 2;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+}
+.zeplanix-ct[data-zeplanix-fav][aria-pressed='true'] {
+	color: #ff4d5e !important;
+}
+.zeplanix-ct[data-zeplanix-fav][aria-pressed='true'] svg {
+	fill: currentColor;
+}
+.zeplanix-favbar {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0 0 14px;
+	padding: 9px 16px;
+	border: 1px solid var(--l, #e3e7ee);
+	border-radius: 99px;
+	background: #fff;
+	color: var(--k, #0b0c0e);
+	font: 700 13px var(--hf, inherit);
+	cursor: pointer;
+}
+.zeplanix-favbar[hidden] {
+	display: none;
+}
+.zeplanix-favbar svg {
+	width: 16px;
+	height: 16px;
+	fill: #ff4d5e;
+	stroke: #ff4d5e;
+	stroke-width: 2;
+}
+.zeplanix-favbar em {
+	font-style: normal;
+	min-width: 20px;
+	padding: 1px 7px;
+	border-radius: 99px;
+	background: var(--g, #f3f4f6);
+}
+.zeplanix-favbar[aria-pressed='true'] {
+	background: var(--k, #0b0c0e);
+	color: #fff;
+	border-color: var(--k, #0b0c0e);
+}
+.zeplanix-favbar[aria-pressed='true'] em {
+	background: rgba(255, 255, 255, 0.15);
+}
+.zeplanix-cards.only-fav .zeplanix-card:not(.is-fav) {
+	display: none !important;
+}
+.is-thema .zeplanix-favbar {
+	background: var(--zx-card);
+	color: var(--zx-tx);
+	border-color: var(--zx-line);
+}
+.is-thema .zeplanix-favbar[aria-pressed='true'] {
+	background: var(--zx-acc);
+	color: var(--zx-acctx);
+	border-color: var(--zx-acc);
+}
+.zeplanix-card-price b {
+	white-space: nowrap;
+}
+.zeplanix .zeplanix-cards .zeplanix-card.is-hidden,
+.zeplanix-inv .zeplanix-card.is-hidden {
+	display: none !important;
+}
+.zeplanix-card-vat,
+.zeplanix-cb-l {
+	display: none;
+}
+.zeplanix .zeplanix-badge.is-drop {
+	background: #0e9f6e;
+}
+.zeplanix-cp-land {
+	display: none;
+}
+.zeplanix-rep {
+	display: none;
+}
+.zeplanix-card-noimg {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	background:
+		linear-gradient(
+			135deg,
+			rgba(var(--zeplanix-rgb, 37, 99, 235), 0.07),
+			rgba(var(--zeplanix-rgb, 37, 99, 235), 0.02)
+		),
+		repeating-linear-gradient(45deg, rgba(0, 0, 0, 0.025) 0 10px, transparent 10px 20px);
+	color: rgba(var(--zeplanix-rgb, 37, 99, 235), 0.75);
+}
+.zeplanix-card-noimg svg {
+	width: 30px;
+	height: 30px;
+	opacity: 0.8;
+}
+.zeplanix-card-noimg em {
+	font-style: normal;
+	font-size: 12.5px;
+	font-weight: 600;
+	letter-spacing: 0.01em;
+	opacity: 0.85;
+}
+.zeplanix-card-inline,
+.zeplanix-card-more {
+	display: none;
+}

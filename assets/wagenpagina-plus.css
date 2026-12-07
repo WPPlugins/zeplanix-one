@@ -1,0 +1,573 @@
+/* Zeplanix One 2.1.1 – wagenpagina: laatste laag boven elke stijl en elk thema.
+   #zeplanix-main zit in de selector, zodat deze regels winnen van de klassen-regels van stijlen en thema's. */
+
+/* ---------- Volle breedte, ook in een smalle themacontainer (Astra, OceanWP, GeneratePress …) ---------- */
+html body main#zeplanix-main.zeplanix-car-page.is-auto {
+	width: 100vw !important;
+	max-width: 100vw !important;
+	margin-left: calc(50% - 50vw) !important;
+	margin-right: calc(50% - 50vw) !important;
+	margin-top: 0 !important;
+	margin-bottom: 0 !important;
+	border-radius: 0 !important;
+	flex: 0 0 auto;
+	align-self: stretch;
+	box-sizing: border-box;
+}
+/* geen uitzondering voor een zijbalk: deze sjabloon toont nooit de zijbalk van het thema (ook niet als Astra standaard "zijbalk rechts" heeft) */
+
+/* ---------- Bewaren / Delen + merk rechts ---------- */
+html body #zeplanix-main .dx-tools {
+	display: flex !important;
+	align-items: center !important;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+html body #zeplanix-main .dx-brand {
+	margin-left: auto;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 46px;
+	height: 46px;
+	border-radius: 14px;
+	background: #fff;
+	box-shadow:
+		0 1px 2px rgba(0, 0, 0, 0.06),
+		0 8px 22px -14px rgba(0, 0, 0, 0.55);
+	flex: none;
+	overflow: hidden;
+}
+html body #zeplanix-main .dx-brand img {
+	width: 32px !important;
+	height: 32px !important;
+	object-fit: contain;
+	position: static !important;
+	inset: auto !important;
+}
+html body #zeplanix-main .dx-brand b {
+	font: 800 15px/1 var(--hf, inherit);
+	letter-spacing: -0.03em;
+	color: #0b0c0e;
+	max-width: 40px;
+	text-align: center;
+}
+html body #zeplanix-main .dx-brand.is-3 b {
+	font-size: 12.5px;
+}
+html body #zeplanix-main .dx-brand.has-logo {
+	padding: 0;
+}
+
+/* ---------- 3 gegevens op een rij (bouwjaar, km, brandstof …) ---------- */
+html body #zeplanix-main .zxp-hero .dx-specs,
+html body #zeplanix-main .dz-r .dx-specs {
+	grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+	gap: 8px !important;
+	margin-top: 16px !important;
+}
+html body #zeplanix-main .zxp-hero .dx-specs > div,
+html body #zeplanix-main .dz-r .dx-specs > div {
+	display: flex !important;
+	flex-direction: column !important;
+	align-items: flex-start !important;
+	justify-content: flex-start;
+	gap: 3px !important;
+	padding: 12px 13px !important;
+	min-width: 0;
+	border-radius: 16px !important;
+}
+html body #zeplanix-main .zxp-hero .dx-specs > div svg,
+html body #zeplanix-main .dz-r .dx-specs > div svg {
+	width: 17px !important;
+	height: 17px !important;
+	margin: 0 0 5px !important;
+	grid-row: auto !important;
+}
+html body #zeplanix-main .zxp-hero .dx-specs > div span,
+html body #zeplanix-main .dz-r .dx-specs > div span {
+	font-size: 10.5px !important;
+	letter-spacing: 0.06em !important;
+	line-height: 1.25 !important;
+	max-width: 100%;
+	overflow-wrap: break-word; /* 2.2.13: nooit midden in een woord ("Handgeschak|eld"), wel met koppelteken */
+	word-break: normal;
+	hyphens: auto;
+}
+html body #zeplanix-main .zxp-hero .dx-specs > div b,
+html body #zeplanix-main .dz-r .dx-specs > div b {
+	font-size: 15.5px !important;
+	line-height: 1.25 !important;
+	max-width: 100%;
+	overflow-wrap: break-word; /* 2.2.13: nooit midden in een woord ("Handgeschak|eld"), wel met koppelteken */
+	word-break: normal;
+	hyphens: auto;
+}
+@media (max-width: 600px) {
+	html body #zeplanix-main .zxp-hero .dx-specs > div,
+	html body #zeplanix-main .dz-r .dx-specs > div {
+		padding: 11px 10px !important;
+	}
+	html body #zeplanix-main .zxp-hero .dx-specs > div span,
+	html body #zeplanix-main .dz-r .dx-specs > div span {
+		text-transform: none !important;
+		letter-spacing: 0 !important;
+		font-size: 11.5px !important;
+	}
+	html body #zeplanix-main .zxp-hero .dx-specs > div b,
+	html body #zeplanix-main .dz-r .dx-specs > div b {
+		font-size: 14.5px !important;
+	}
+}
+
+/* ---------- Prijs met historiekrapport rechts ---------- */
+html body #zeplanix-main .dx-price.has-hist {
+	display: grid !important;
+	grid-template-columns: minmax(0, 1fr) auto;
+	column-gap: 12px;
+	align-items: start;
+}
+html body #zeplanix-main .dx-price.has-hist > * {
+	grid-column: 1;
+}
+html body #zeplanix-main .dx-price.has-hist > .dx-hist {
+	grid-column: 2;
+	grid-row: 1 / span 2;
+	display: flex;
+	align-self: start;
+	position: static;
+}
+html body #zeplanix-main .dx-hist .zeplanix-card-hist,
+html body #zeplanix-main .dx-hist .zeplanix-cp {
+	display: inline-flex !important;
+	align-items: center;
+	gap: 7px;
+	padding: 7px 11px 7px 9px;
+	border-radius: 12px;
+	background: #1d1d1f;
+	color: #fff !important;
+	font-size: 12.5px;
+	line-height: 1;
+	text-decoration: none !important;
+	border: 0;
+	white-space: nowrap;
+}
+html body #zeplanix-main .dx-hist .zeplanix-card-hist b {
+	font-size: 12.5px !important;
+	font-weight: 700 !important;
+	letter-spacing: 0.01em !important;
+	color: #fff !important;
+	line-height: 1 !important;
+}
+html body #zeplanix-main .dx-hist .zeplanix-card-hist i {
+	font-style: normal;
+	font-size: 10.5px;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	opacity: 0.7;
+	padding-left: 7px;
+	border-left: 1px solid rgba(255, 255, 255, 0.25);
+}
+html body #zeplanix-main .dx-hist .zeplanix-card-hist svg {
+	width: 16px !important;
+	height: 16px !important;
+	fill: none !important;
+	stroke: #30d158 !important;
+	stroke-width: 2 !important;
+}
+html body #zeplanix-main .dx-hist .zeplanix-cp.has-logo {
+	background: #fff;
+	padding: 6px 10px;
+	box-shadow: 0 0 0 1px #e5e7eb;
+}
+html body #zeplanix-main .dx-hist .zeplanix-cp img {
+	height: 24px;
+	width: auto;
+	display: block;
+}
+html body #zeplanix-main .dx-hist a.zeplanix-card-hist:hover,
+html body #zeplanix-main .dx-hist a.zeplanix-cp:hover {
+	filter: brightness(1.15);
+}
+
+/* ---------- WhatsApp: groen met het echte logo ---------- */
+html body #zeplanix-main .zeplanix-i-wa {
+	fill: currentColor !important;
+	stroke: none !important;
+}
+html body #zeplanix-main .dx-cta.is-wa,
+html body #zeplanix-main .zxp-hero .dx-cta.is-wa,
+html body #zeplanix-main .dz-modern .dx-cta.is-wa {
+	background: #15803d !important;
+	background-image: none !important;
+	color: #fff !important;
+	border: 0 !important;
+	box-shadow:
+		inset 0 1px 0 rgba(255, 255, 255, 0.18),
+		0 14px 30px -14px rgba(21, 128, 61, 0.75) !important;
+	font-weight: 700 !important;
+	gap: 11px !important;
+}
+html body #zeplanix-main .dx-cta.is-wa:hover {
+	background: #116932 !important;
+	filter: none !important;
+}
+html body #zeplanix-main .dx-cta.is-wa .zeplanix-i-wa {
+	width: 24px !important;
+	height: 24px !important;
+	color: #fff !important;
+}
+html body #zeplanix-main .zeplanix-alt .zeplanix-i-wa {
+	color: #25d366 !important;
+	width: 20px !important;
+	height: 20px !important;
+}
+
+/* ---------- Specificaties: 4 op een rij (2 op de gsm) ---------- */
+html body #zeplanix-main .zeplanix-specs {
+	grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+}
+@media (max-width: 900px) {
+	html body #zeplanix-main .zeplanix-specs {
+		grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+	}
+}
+
+/* ---------- Kaart bij de proefrit (laadt pas na een klik) ---------- */
+html body #zeplanix-main .zeplanix-map {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	margin-top: 18px;
+	border-radius: 20px;
+	overflow: hidden;
+	background: #fff;
+	border: 1px solid #e3e7ee;
+	box-shadow: 0 18px 40px -30px rgba(15, 23, 42, 0.45);
+}
+html body #zeplanix-main .zeplanix-map::before {
+	content: '';
+	display: block;
+	height: 150px;
+	background:
+		radial-gradient(circle at 78% 28%, #cfebd6 0 34px, transparent 35px),
+		radial-gradient(circle at 16% 78%, #d3e7f6 0 26px, transparent 27px),
+		linear-gradient(118deg, transparent 0 37%, #fce7a6 37% 39.5%, transparent 39.5%),
+		linear-gradient(90deg, transparent 0 58%, #fff 58% 61%, transparent 61%),
+		linear-gradient(0deg, transparent 0 40%, #fff 40% 44%, transparent 44%),
+		repeating-linear-gradient(0deg, transparent 0 28px, rgba(255, 255, 255, 0.75) 28px 30px),
+		repeating-linear-gradient(90deg, transparent 0 40px, rgba(255, 255, 255, 0.75) 40px 42px), #e9eef4;
+}
+html body #zeplanix-main .zeplanix-map-pin {
+	position: absolute;
+	top: 44px;
+	left: 50%;
+	transform: translateX(-50%);
+	display: grid;
+	place-items: center;
+	width: 48px;
+	height: 48px;
+	border-radius: 50% 50% 50% 4px;
+	rotate: -45deg;
+	background: #e5383b;
+	box-shadow: 0 12px 24px -10px rgba(229, 56, 59, 0.8);
+}
+html body #zeplanix-main .zeplanix-map-pin svg {
+	rotate: 45deg;
+	width: 22px;
+	height: 22px;
+	color: #fff;
+	stroke: #fff;
+}
+html body #zeplanix-main .zeplanix-map-ph {
+	display: grid;
+	grid-template-columns: 1fr auto;
+	align-items: center;
+	gap: 10px 16px;
+	padding: 16px 18px;
+}
+html body #zeplanix-main .zeplanix-map-tx {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	min-width: 0;
+	color: #0f172a;
+	font-size: 14px;
+	line-height: 1.35;
+}
+html body #zeplanix-main .zeplanix-map-tx b {
+	font-weight: 700;
+	font-size: 15px;
+}
+html body #zeplanix-main .zeplanix-map-tx span {
+	color: #64748b;
+}
+html body #zeplanix-main .zeplanix-map-btns {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+	justify-content: flex-end;
+}
+html body #zeplanix-main .zeplanix-map-load {
+	appearance: none;
+	border: 0;
+	cursor: pointer;
+	background: #0f172a;
+	color: #fff;
+	font: 600 14px/1 inherit;
+	padding: 11px 16px;
+	border-radius: 999px;
+}
+html body #zeplanix-main .zeplanix-map-load:hover {
+	background: #000;
+}
+html body #zeplanix-main .zeplanix-map-route {
+	color: #0f172a !important;
+	text-decoration: underline !important;
+	text-underline-offset: 3px;
+	font-weight: 600;
+	font-size: 14px;
+	padding: 11px 6px;
+	white-space: nowrap;
+}
+html body #zeplanix-main .zeplanix-map small {
+	grid-column: 1/-1;
+	color: #94a3b8;
+	font-size: 12px;
+	line-height: 1.4;
+}
+html body #zeplanix-main .zeplanix-map iframe {
+	order: -1;
+	display: block;
+	width: 100%;
+	height: 280px;
+	border: 0;
+}
+html body #zeplanix-main .zeplanix-map.is-on::before,
+html body #zeplanix-main .zeplanix-map.is-on .zeplanix-map-pin,
+html body #zeplanix-main .zeplanix-map.is-on .zeplanix-map-load,
+html body #zeplanix-main .zeplanix-map.is-on small {
+	display: none;
+}
+@media (max-width: 600px) {
+	html body #zeplanix-main .zeplanix-map-ph {
+		grid-template-columns: 1fr;
+	}
+	html body #zeplanix-main .zeplanix-map-btns {
+		justify-content: flex-start;
+	}
+	html body #zeplanix-main .zeplanix-map iframe {
+		height: 240px;
+	}
+}
+html body #zeplanix-main .dz-basic .dx-brand {
+	display: none;
+}
+
+/* ---------- Troeven: tekst op één regel, knoppen even hoog ---------- */
+html body #zeplanix-main .dz-cols .dx-hl > div {
+	display: flex !important;
+	flex-wrap: wrap !important;
+	gap: 10px !important;
+}
+html body #zeplanix-main .dz-cols .dx-hl span {
+	flex: 1 1 auto !important;
+	white-space: nowrap !important;
+	justify-content: flex-start;
+	min-height: 52px;
+	overflow-wrap: normal !important;
+	hyphens: manual !important;
+}
+@media (max-width: 600px) {
+	html body #zeplanix-main .dz-cols .dx-hl span {
+		white-space: normal !important;
+		flex-basis: 100% !important;
+	}
+}
+
+/* ---------- Standaard-opmaak (Modern zonder thema): WhatsApp-knop ook groen ---------- */
+html body #zeplanix-main a.zeplanix-btn.is-whatsapp {
+	background: #15803d !important;
+	background-image: none !important;
+	color: #fff !important;
+	border-color: #15803d !important;
+	box-shadow: 0 14px 30px -14px rgba(21, 128, 61, 0.75) !important;
+}
+html body #zeplanix-main a.zeplanix-btn.is-whatsapp:hover {
+	background: #116932 !important;
+	border-color: #116932 !important;
+}
+html body #zeplanix-main a.zeplanix-btn.is-whatsapp .zeplanix-i-wa {
+	width: 22px !important;
+	height: 22px !important;
+	color: #fff !important;
+}
+html body #zeplanix-main .dz:has(.dx-price.has-hist) .dx-ok li.is-rep {
+	display: none !important;
+}
+
+/* Pro, Modern 3: de gegevens staan in een smalle kolom links, één per rij */
+html body #zeplanix-main .dz-modern3 .m3-left .dx-specs {
+	grid-template-columns: 1fr !important;
+}
+@media (max-width: 860px) {
+	html body #zeplanix-main .dz-modern3 .m3-left .dx-specs {
+		grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+	}
+}
+@media (max-width: 600px) {
+	html body #zeplanix-main .zxp-hero .dx-specs > div span,
+	html body #zeplanix-main .dz-r .dx-specs > div span {
+		font-size: 10.5px !important;
+		overflow-wrap: normal !important;
+		word-break: normal !important;
+		hyphens: auto;
+	}
+	html body #zeplanix-main.zx-classic .zeplanix-specs {
+		grid-template-columns: 1fr !important;
+	}
+}
+
+/* 2.1.4 – Standaard: bouwjaar, kilometerstand en brandstof drie op een rij (zoals de andere stijlen), max. 6 gegevens */
+html body #zeplanix-main:not(.zxp) .zeplanix-key {
+	grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+	gap: 8px !important;
+}
+html body #zeplanix-main:not(.zxp) .zeplanix-key > div {
+	display: flex !important;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 3px;
+	padding: 12px 12px 11px !important;
+	min-width: 0;
+}
+html body #zeplanix-main:not(.zxp) .zeplanix-key > div .zeplanix-i {
+	position: static !important;
+	width: 17px !important;
+	height: 17px !important;
+	margin: 0 0 4px;
+}
+html body #zeplanix-main:not(.zxp) .zeplanix-key > div {
+	container-type: inline-size;
+}
+html body #zeplanix-main:not(.zxp) .zeplanix-key small {
+	font-size: 11.5px !important;
+	letter-spacing: 0 !important;
+	text-transform: none !important;
+	line-height: 1.25;
+	max-width: 100%;
+	overflow-wrap: normal;
+	word-break: normal;
+	hyphens: auto;
+}
+html body #zeplanix-main:not(.zxp) .zeplanix-key strong {
+	margin-top: 0 !important;
+	font-size: 15px !important;
+	line-height: 1.25;
+	max-width: 100%;
+	overflow-wrap: break-word; /* 2.2.13: nooit midden in een woord ("Handgeschak|eld"), wel met koppelteken */
+	word-break: normal;
+	hyphens: auto;
+}
+@container (max-width:96px) {
+	html body #zeplanix-main:not(.zxp) .zeplanix-key small {
+		font-size: 10.5px !important;
+	}
+	html body #zeplanix-main:not(.zxp) .zeplanix-key strong {
+		font-size: 14px !important;
+	}
+}
+
+/* 2.1.4 – Modern V2: het paneel met titel, prijs en knoppen staat onder de foto (niet meer erover), op elk scherm */
+html body #zeplanix-main .dz-modern2 > .m2-glass {
+	position: static !important;
+	inset: auto !important;
+	width: auto !important;
+	max-width: none !important;
+	margin: 16px 0 0 !important;
+	display: grid !important;
+	grid-template-columns: minmax(0, 1fr) auto;
+	align-items: end;
+	gap: 14px 32px;
+	padding: 22px 26px !important;
+	border-radius: 22px !important;
+	background: var(--card, #fff) !important;
+	-webkit-backdrop-filter: none !important;
+	backdrop-filter: none !important;
+	border: 1px solid var(--line, rgba(0, 0, 0, 0.08)) !important;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04) !important;
+	color: var(--tx, inherit);
+}
+html body #zeplanix-main .dz-modern2 > .m2-glass > .dx-head {
+	grid-column: 1;
+	min-width: 0;
+}
+html body #zeplanix-main .dz-modern2 > .m2-glass > .m2-gp {
+	grid-column: 2;
+	grid-row: 1;
+	text-align: end;
+	align-self: end;
+}
+html body #zeplanix-main .dz-modern2 > .m2-glass > .dx-tools {
+	grid-column: 1/-1;
+	margin: 0 !important;
+}
+html body #zeplanix-main .dz-modern2 > .m2-glass .dx-tools button {
+	background: var(--tile, rgba(0, 0, 0, 0.05)) !important;
+}
+@media (max-width: 700px) {
+	html body #zeplanix-main .dz-modern2 > .m2-glass {
+		grid-template-columns: minmax(0, 1fr);
+		padding: 18px !important;
+		margin-top: 12px !important;
+		gap: 12px;
+	}
+	html body #zeplanix-main .dz-modern2 > .m2-glass > .m2-gp {
+		grid-column: 1;
+		grid-row: auto;
+		text-align: start;
+	}
+}
+
+/* 2.1.4 – leesbaarheid (WCAG AA, 4,5:1) in de lichte stijlen */
+html body #zeplanix-main.is-signature .zeplanix-spec small,
+html body #zeplanix-main.zxp.is-signature .zeplanix-spec small {
+	color: #5d6573 !important;
+}
+html body #zeplanix-main.is-signature .dx-sim h4 {
+	color: #5d6573 !important;
+}
+html body #zeplanix-main:not(.is-thema) .zeplanix-spec small {
+	color: #5f6670 !important;
+}
+html body #zeplanix-main.is-style-klassiek {
+	--soft: #615c52;
+}
+html body #zeplanix-main.zxp.zx-classic {
+	--mut: #675c4f;
+}
+html body #zeplanix-main.zxp.zx-classic .dx-eye {
+	color: #7d6033 !important;
+}
+html body #zeplanix-main.is-style-basis .dx-tools button {
+	color: #0060c0 !important;
+}
+
+/* 2.1.6 – Klassiek in de gratis plugin: taalkeuze in de zachte tekstkleur (stond alleen in de Pro-versie van zeplanix.css) */
+.is-style-klassiek .zeplanix-lang.is-select {
+	color: var(--soft);
+}
+
+/* 2.2.13: gegevensvakjes – een lang woord (bv. Handgeschakeld) wordt in een smal vakje eerst kleiner, daarna netjes afgebroken met een koppelteken. */
+html body #zeplanix-main .zeplanix-key > div,
+html body #zeplanix-main .dx-specs > div {
+	container-type: inline-size;
+}
+html body #zeplanix-main .zeplanix-key > div strong,
+html body #zeplanix-main .dx-specs > div b {
+	font-size: min(15.5px, max(12.5px, 11.5cqi)) !important;
+	overflow-wrap: break-word;
+	word-break: normal;
+	hyphens: auto;
+}

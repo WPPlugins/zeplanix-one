@@ -1,0 +1,3038 @@
+/* Zeplanix Signature (1.42.0) — premium standaardthema van Free, Pro en Pro Suite.
+   Bouwt op de gedeelde thema-engine (stijl-thema.css, opbouw Modern 1) en zet alleen de eigen accenten:
+   warm gebroken wit, diep grafiet, smaragdgroen accent, rustige kaarten, foto's in 3:2, duidelijke focus. */
+
+.zeplanix.is-signature {
+	--zeplanix-rgb: 28, 101, 91;
+	--sig-shadow: 0 1px 2px rgba(25, 36, 37, 0.05), 0 10px 30px -18px rgba(25, 36, 37, 0.22);
+	--sig-shadow-h: 0 2px 4px rgba(25, 36, 37, 0.06), 0 22px 44px -22px rgba(25, 36, 37, 0.32);
+	--sig-r-s: 12px;
+}
+.is-signature .zeplanix-card-price b,
+.is-signature .dx-price b {
+	font-variant-numeric: tabular-nums;
+}
+
+/* rust: geen gloed of kleurwolken achter titels */
+.is-signature .zeplanix-hero::before,
+.is-signature .zeplanix-inv-head::before,
+.is-signature .zeplanix-why::before {
+	display: none !important;
+}
+.is-signature .zeplanix-hero::after {
+	background: var(--zx-line) !important;
+}
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-head {
+	background: var(--zx-bg) !important;
+	color: var(--zx-tx) !important;
+	border-bottom: 1px solid var(--zx-line);
+}
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-title {
+	color: var(--zx-tx) !important;
+	letter-spacing: -0.025em;
+}
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-title em {
+	color: var(--zx-acc) !important;
+	background: color-mix(in srgb, var(--zx-acc) 9%, #fff) !important;
+	border-color: color-mix(in srgb, var(--zx-acc) 22%, #fff) !important;
+}
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-head p {
+	color: var(--zx-mut) !important;
+}
+
+/* toegankelijke focus overal */
+.is-signature a:focus-visible,
+.is-signature button:focus-visible,
+.is-signature input:focus-visible,
+.is-signature select:focus-visible,
+.is-signature [tabindex]:focus-visible {
+	outline: 2px solid var(--zx-acc) !important;
+	outline-offset: 2px !important;
+	box-shadow: none !important;
+}
+
+/* ---------- aanbod: lichte kaarten, 3 naast elkaar, foto 3:2 ---------- */
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) {
+	grid-template-columns: repeat(auto-fill, minmax(258px, 1fr)) !important;
+	gap: 20px !important;
+}
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-card {
+	border-radius: 18px !important;
+	box-shadow: var(--sig-shadow);
+	transition:
+		box-shadow 0.2s ease,
+		transform 0.2s ease,
+		border-color 0.2s ease;
+}
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-card:hover {
+	box-shadow: var(--sig-shadow-h);
+	transform: translateY(-2px);
+	border-color: color-mix(in srgb, var(--zx-acc) 28%, var(--zx-line)) !important;
+}
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-media {
+	aspect-ratio: 3/2 !important;
+	background: var(--zx-tile);
+}
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-card-media img {
+	object-fit: cover;
+}
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-body {
+	padding: 18px 18px 18px !important;
+}
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-kick {
+	color: var(--zx-acc) !important;
+	opacity: 1 !important;
+	font-size: 11.5px !important;
+}
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-title {
+	font-size: 18px !important;
+	letter-spacing: -0.01em;
+	margin-top: 4px !important;
+}
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-sub {
+	font-size: 13.5px !important;
+	margin-top: 4px !important;
+}
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-specs {
+	grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+	gap: 6px !important;
+	margin-top: 14px !important;
+}
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-specs li {
+	padding: 8px 10px !important;
+	gap: 9px !important;
+	border-radius: 10px !important;
+	min-width: 0;
+}
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-specs li > span {
+	min-width: 0;
+}
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-specs small {
+	font-size: 9.5px !important;
+	letter-spacing: 0.09em;
+}
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-specs b {
+	font-size: 13.5px !important;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	display: block;
+}
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-specs .zeplanix-i {
+	width: 16px !important;
+	height: 16px !important;
+	color: var(--zx-acc) !important;
+	opacity: 1 !important;
+}
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-card-specs li > .zeplanix-i * {
+	stroke: var(--zx-acc) !important;
+}
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-foot {
+	padding-top: 16px !important;
+	gap: 12px !important;
+}
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-price b {
+	font-size: 24px !important;
+	letter-spacing: -0.02em;
+}
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-cbtn.is-main {
+	background: var(--zx-acc) !important;
+	border-color: var(--zx-acc) !important;
+	color: var(--zx-acctx) !important;
+}
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-cbtn.is-main:hover {
+	filter: brightness(1.07);
+}
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-cbtn {
+	height: 42px !important;
+	border-radius: var(--sig-r-s) !important;
+	font-size: 14px !important;
+}
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-cbtn {
+	border-radius: var(--sig-r-s) !important;
+}
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-card-flag,
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-card-badge {
+	backdrop-filter: blur(6px);
+}
+
+/* filterzijbalk en werkbalk in dezelfde rust */
+.zeplanix-inv.is-modern.is-v1.is-signature .zxf,
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-bar,
+.zeplanix-inv.is-modern.is-v1.is-signature .zx-bar {
+	box-shadow: var(--sig-shadow) !important;
+}
+.zeplanix-inv.is-modern.is-v1.is-signature [data-zxf][aria-pressed='true'],
+.zeplanix-inv.is-modern.is-v1.is-signature .zxf-seg button[aria-pressed='true'] {
+	background: var(--zx-acc) !important;
+	border-color: var(--zx-acc) !important;
+	color: var(--zx-acctx) !important;
+}
+
+/* ---------- voertuigpagina (opbouw Modern 1) ---------- */
+.zxp.is-signature {
+	background: var(--bg) !important;
+	color: var(--tx);
+}
+.zxp.is-signature .dz-modern .dz-panel {
+	background: var(--card) !important;
+	border: 1px solid var(--line) !important;
+	box-shadow: var(--sig-shadow);
+	border-radius: 20px;
+}
+.zxp.is-signature .dz-modern .dx-price b {
+	color: var(--tx);
+	font-size: 38px;
+	letter-spacing: -0.03em;
+}
+.zxp.is-signature .dx-pl {
+	color: var(--mut);
+}
+.zxp.is-signature .dz-modern .dx-cta,
+.zxp.is-signature.has-acc .dz-modern .dx-cta {
+	background: var(--acc) !important;
+	color: var(--acc-tx) !important;
+	box-shadow: 0 10px 24px -14px color-mix(in srgb, var(--acc) 80%, transparent) !important;
+	border-radius: var(--sig-r-s) !important;
+}
+.zxp.is-signature .dz-modern .dx-cta:hover {
+	filter: brightness(1.07);
+}
+.zxp.is-signature .dz-modern .dx-2 a {
+	border-radius: var(--sig-r-s) !important;
+	background: var(--card);
+	border-color: var(--line);
+	color: var(--tx);
+}
+.zxp.is-signature .dz-modern .dx-2 a:hover {
+	border-color: color-mix(in srgb, var(--acc) 40%, var(--line));
+	background: color-mix(in srgb, var(--acc) 5%, var(--card));
+}
+.zxp.is-signature .dx-specs > div,
+.zxp.is-signature .dx-specs div {
+	background: var(--card);
+	border-color: var(--line);
+}
+.zxp.is-signature .dx-specs svg,
+.zxp.is-signature .dx-ok svg {
+	color: var(--acc);
+}
+.zxp.is-signature .rep {
+	background: var(--card) !important;
+	border-color: var(--line) !important;
+	color: var(--tx);
+}
+.zxp.is-signature .dx-terms button[aria-pressed='true'] {
+	background: var(--acc) !important;
+	border-color: var(--acc) !important;
+	color: var(--acc-tx) !important;
+}
+.zxp.is-signature img {
+	border-radius: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.is-signature * {
+		transition: none !important;
+		animation: none !important;
+	}
+	.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-card:hover {
+		transform: none;
+	}
+}
+
+/* voertuig zonder foto: rustige plaatsaanduiding in plaats van een leeg grijs vlak */
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-card-media:not(:has(img)) {
+	background: linear-gradient(
+		135deg,
+		var(--zx-tile),
+		color-mix(in srgb, var(--zx-tile) 70%, #fff)
+	) !important;
+}
+.zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-card-media:not(:has(img))::before {
+	content: '';
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	width: 56px;
+	height: 56px;
+	transform: translate(-50%, -50%);
+	background: var(--zx-mut);
+	opacity: 0.35;
+	-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='14' rx='2'/%3E%3Ccircle cx='9' cy='10' r='1.6'/%3E%3Cpath d='M21 15l-5-5-9 9'/%3E%3C/svg%3E")
+		center/contain no-repeat;
+	mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='14' rx='2'/%3E%3Ccircle cx='9' cy='10' r='1.6'/%3E%3Cpath d='M21 15l-5-5-9 9'/%3E%3C/svg%3E")
+		center/contain no-repeat;
+}
+
+/* 1.42.0: merken als rustige lijst (logo of monogram, naam, aantal) in plaats van grote tegels */
+.zeplanix.is-signature .zxf-brands {
+	grid-template-columns: minmax(0, 1fr);
+	gap: 2px;
+}
+.zeplanix.is-signature .zxf-brands button {
+	flex-direction: row;
+	text-align: left;
+	gap: 10px;
+	padding: 7px 10px;
+	border-color: transparent;
+	background: transparent;
+	border-radius: 10px;
+}
+.zeplanix.is-signature .zxf-brands button:hover {
+	background: var(--f-tile);
+	border-color: transparent;
+}
+.zeplanix.is-signature .zxf-brands button[aria-pressed='true'] {
+	background: rgba(var(--zeplanix-rgb), 0.08);
+	box-shadow: inset 0 0 0 1px rgba(var(--zeplanix-rgb), 0.35);
+}
+.zeplanix.is-signature .zxf-mono {
+	width: 28px;
+	height: 28px;
+	border-radius: 8px;
+	background: var(--f-tile);
+	color: var(--f-tx);
+	border: 1px solid var(--f-line);
+}
+.zeplanix.is-signature .zxf-mono i {
+	font-size: 12px;
+}
+.zeplanix.is-signature .zxf-mono.has-logo {
+	width: 40px;
+	height: 28px;
+	padding: 3px 5px;
+	background: #fff;
+}
+.zeplanix.is-signature .zxf-brands b {
+	flex: 1;
+	font-size: 13.5px;
+	font-weight: 500;
+}
+.zeplanix.is-signature .zxf-brands em {
+	font-style: normal;
+	font-size: 12px;
+	color: var(--f-mut);
+	font-variant-numeric: tabular-nums;
+}
+.zeplanix-inv.is-signature .zeplanix-card-media.is-noimg::before {
+	display: none;
+}
+
+/* 1.42.0: kaarten zoals het Signature-voorbeeld — rust: merk · jaar, grote titel, één regel gegevens, prijs + Details */
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-specs,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-tags,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-actions,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-lease,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-lease-card,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-count {
+	display: none !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-inline {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px 9px;
+	margin-top: 14px;
+	font-size: 13px;
+	color: var(--zx-mut);
+	font-variant-numeric: tabular-nums;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-inline i {
+	width: 3px;
+	height: 3px;
+	border-radius: 50%;
+	background: currentColor;
+	opacity: 0.55;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-kick {
+	color: var(--zx-mut) !important;
+	letter-spacing: 0.12em !important;
+	font-weight: 600 !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-title {
+	font-size: 21px !important;
+	font-weight: 700 !important;
+	letter-spacing: -0.025em !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-foot {
+	border-top: 1px solid var(--zx-line);
+	margin-top: 16px !important;
+	padding-top: 16px !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-pricewrap {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	width: 100%;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-price {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-price b {
+	font-size: 23px !important;
+	font-weight: 700 !important;
+	color: var(--zx-tx) !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-vat {
+	font-size: 11.5px !important;
+	color: var(--zx-mut) !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-more {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	font-size: 14px;
+	font-weight: 600;
+	color: var(--zx-acc);
+	text-decoration: none;
+	white-space: nowrap;
+}
+html
+	body
+	.zeplanix-inv.is-modern.is-v1.is-signature
+	.zeplanix-cards:not(.is-list)
+	.zeplanix-card-more
+	.zeplanix-i {
+	width: 16px;
+	height: 16px;
+	transition: transform 0.2s;
+}
+html
+	body
+	.zeplanix-inv.is-modern.is-v1.is-signature
+	.zeplanix-cards:not(.is-list)
+	.zeplanix-card:hover
+	.zeplanix-card-more
+	.zeplanix-i {
+	transform: translateX(3px);
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-badge {
+	background: rgba(255, 255, 255, 0.94) !important;
+	color: var(--zx-tx) !important;
+	font-size: 11px !important;
+	font-weight: 700 !important;
+	letter-spacing: 0.01em !important;
+	text-transform: none !important;
+	border-radius: 99px !important;
+	padding: 6px 11px !important;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+html
+	body
+	.zeplanix-inv.is-modern.is-v1.is-signature
+	.zeplanix-cards:not(.is-list)
+	.zeplanix-badge.is-gereserveerd {
+	background: #fff4e5 !important;
+	color: #8a4b00 !important;
+}
+html
+	body
+	.zeplanix-inv.is-modern.is-v1.is-signature
+	.zeplanix-cards:not(.is-list)
+	.zeplanix-badge.is-verkocht {
+	background: #fdecec !important;
+	color: #9b1c1c !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-badge.is-drop {
+	background: #e8f5ef !important;
+	color: #14532d !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-ct {
+	background: rgba(255, 255, 255, 0.94) !important;
+	color: var(--zx-tx) !important;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-media {
+	background: linear-gradient(180deg, #eef0ef, #e4e7e5) !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-pricewrap {
+	flex-direction: row !important;
+	flex-wrap: nowrap !important;
+	align-items: flex-end !important;
+	justify-content: space-between !important;
+	width: 100% !important;
+}
+html
+	body
+	.zeplanix-inv.is-modern.is-v1.is-signature
+	.zeplanix-cards:not(.is-list)
+	.zeplanix-card-pricewrap
+	.zeplanix-card-price {
+	flex: 1 1 auto;
+	min-width: 0;
+	width: auto !important;
+	text-align: left !important;
+	align-items: flex-start !important;
+}
+html
+	body
+	.zeplanix-inv.is-modern.is-v1.is-signature
+	.zeplanix-cards:not(.is-list)
+	.zeplanix-card-pricewrap
+	.zeplanix-card-more {
+	flex: none;
+	margin: 0 0 3px !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-foot {
+	display: block !important;
+	border-top: 1px solid var(--zx-line) !important;
+}
+
+/* =====================================================================
+   1.42.3 · Signature 2 — strak, licht en premium (zoals zeplanix.com):
+   zuiver wit en zilver, diep zwart, grote typografie, foto's van rand tot rand,
+   zwarte pilknoppen, blauwe links. Overschrijft de regels hierboven.
+   ===================================================================== */
+.zeplanix.is-signature,
+.zxp.is-signature {
+	--zeplanix-rgb: 29, 29, 31;
+	--sig-link: #0066cc;
+	--sig-shadow: 0 1px 1px rgba(0, 0, 0, 0.02), 0 8px 28px -12px rgba(0, 0, 0, 0.12);
+	--sig-shadow-h: 0 2px 4px rgba(0, 0, 0, 0.04), 0 28px 56px -20px rgba(0, 0, 0, 0.22);
+	--sig-r-s: 999px;
+	font-family:
+		-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', Roboto, Helvetica, Arial,
+		sans-serif;
+}
+
+/* kop van het aanbod: groot en rustig, op wit */
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-head {
+	background: #fff !important;
+	border-bottom: 0 !important;
+	padding-top: clamp(40px, 6vw, 88px) !important;
+	padding-bottom: clamp(24px, 3vw, 40px) !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-kick {
+	color: #6e6e73 !important;
+	letter-spacing: 0.14em !important;
+	font-weight: 600 !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-title {
+	font-size: clamp(40px, 6vw, 72px) !important;
+	font-weight: 700 !important;
+	letter-spacing: -0.04em !important;
+	line-height: 1.02 !important;
+	color: #1d1d1f !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-title em {
+	background: none !important;
+	border: 0 !important;
+	color: #86868b !important;
+	font-size: 0.36em !important;
+	font-weight: 600 !important;
+	letter-spacing: -0.01em !important;
+	vertical-align: 0.55em;
+	padding: 0 0 0 0.3em !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-head p {
+	font-size: clamp(17px, 1.6vw, 21px) !important;
+	color: #6e6e73 !important;
+	max-width: 640px;
+	line-height: 1.45;
+}
+
+/* werkbalk en filters: wit op zilver, zonder randen */
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-bar,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zx-bar {
+	background: #fff !important;
+	border: 0 !important;
+	border-radius: 22px !important;
+	box-shadow: none !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature [data-zxf][aria-pressed='true'],
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-seg button[aria-pressed='true'],
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-view button[aria-pressed='true'],
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zx-view button[aria-pressed='true'] {
+	background: #1d1d1f !important;
+	border-color: #1d1d1f !important;
+	color: #fff !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf button,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zx-bar button,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zx-bar select,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf input[type='search'],
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf input[type='text'] {
+	border-radius: 999px !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf input[type='search'],
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf input[type='text'] {
+	background: #f5f5f7 !important;
+	border-color: transparent !important;
+}
+
+/* kaarten: wit, foto van rand tot rand, zachte schaduw, geen randen */
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) {
+	gap: 24px !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-card {
+	background: #fff !important;
+	border: 0 !important;
+	border-radius: 24px !important;
+	box-shadow: var(--sig-shadow) !important;
+	overflow: hidden;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-card:hover {
+	box-shadow: var(--sig-shadow-h) !important;
+	transform: translateY(-4px);
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-media {
+	aspect-ratio: 4/3 !important;
+	border-radius: 0 !important;
+	background: linear-gradient(160deg, #f5f5f7 0%, #e8e8ed 100%) !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-card-media img {
+	transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+html
+	body
+	.zeplanix-inv.is-modern.is-v1.is-signature
+	.zeplanix-cards
+	.zeplanix-card:hover
+	.zeplanix-card-media
+	img {
+	transform: scale(1.035);
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-body {
+	padding: 22px 24px 24px !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-kick {
+	color: #86868b !important;
+	font-size: 11.5px !important;
+	letter-spacing: 0.12em !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-title {
+	font-size: 22px !important;
+	font-weight: 700 !important;
+	letter-spacing: -0.03em !important;
+	color: #1d1d1f !important;
+	line-height: 1.15 !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-inline {
+	color: #6e6e73 !important;
+	font-size: 14px !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-foot {
+	border-top: 1px solid #f0f0f2 !important;
+	margin-top: 18px !important;
+	padding-top: 18px !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-price b {
+	font-size: 26px !important;
+	letter-spacing: -0.035em !important;
+	color: #1d1d1f !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-vat {
+	color: #86868b !important;
+	font-size: 12px !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-card-more {
+	color: var(--sig-link) !important;
+	font-size: 15px !important;
+	font-weight: 500 !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-cbtn {
+	border-radius: 999px !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-cbtn.is-main {
+	background: #1d1d1f !important;
+	border-color: #1d1d1f !important;
+	color: #fff !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-badge,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-card-flag {
+	border-radius: 999px !important;
+	background: rgba(255, 255, 255, 0.9) !important;
+	color: #1d1d1f !important;
+	backdrop-filter: saturate(180%) blur(12px);
+	-webkit-backdrop-filter: saturate(180%) blur(12px);
+	box-shadow: none !important;
+	font-weight: 600 !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-badge.is-verkocht {
+	background: #1d1d1f !important;
+	color: #fff !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-badge.is-gereserveerd {
+	background: #fff3e0 !important;
+	color: #9a4a00 !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-badge.is-drop {
+	background: #e3f5ea !important;
+	color: #0b6b33 !important;
+}
+/* lijstweergave */
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card {
+	border-radius: 28px !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-media {
+	border-radius: 20px !important;
+	margin: 12px !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-title {
+	font-size: 26px !important;
+	font-weight: 700 !important;
+	letter-spacing: -0.03em !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-specs li {
+	background: #f5f5f7 !important;
+	border: 0 !important;
+	border-radius: 14px !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-specs .zeplanix-i,
+html
+	body
+	.zeplanix-inv.is-modern.is-v1.is-signature
+	.zeplanix-cards.is-list
+	.zeplanix-card-specs
+	.zeplanix-i
+	* {
+	color: #1d1d1f !important;
+	stroke: #1d1d1f !important;
+}
+/* plaatsaanduiding zonder foto */
+html body .zeplanix-inv.is-signature .zeplanix-card-noimg {
+	color: #86868b !important;
+	background: none !important;
+}
+html body .zeplanix-inv.is-signature .zeplanix-card-noimg * {
+	color: #86868b !important;
+	stroke: #86868b !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-card-media:not(:has(img)) {
+	background: linear-gradient(160deg, #f5f5f7 0%, #e8e8ed 100%) !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-card-media::after {
+	display: none !important;
+}
+
+/* ---------- voertuigpagina ---------- */
+html body .zxp.is-signature {
+	background: #fff !important;
+	color: #1d1d1f !important;
+}
+html body .zxp.is-signature .zeplanix-gal,
+html body .zxp.is-signature .dx-main,
+html body .zxp.is-signature .zeplanix-stage {
+	border-radius: 28px !important;
+	box-shadow: none !important;
+	border: 0 !important;
+	border-bottom: 0 !important;
+	overflow: hidden;
+}
+html body .zxp.is-signature .dx-main::after,
+html body .zxp.is-signature .zeplanix-stage::after,
+html body .zxp.is-signature .zeplanix-gal::after {
+	display: none !important;
+}
+html body .zxp.is-signature .dx-eye {
+	color: #86868b !important;
+	letter-spacing: 0.14em !important;
+	font-weight: 600 !important;
+}
+html body .zxp.is-signature .dx-t {
+	font-size: clamp(34px, 4vw, 52px) !important;
+	font-weight: 700 !important;
+	letter-spacing: -0.04em !important;
+	line-height: 1.04 !important;
+	color: #1d1d1f !important;
+}
+html body .zxp.is-signature .dx-ver {
+	color: #6e6e73 !important;
+	font-size: 19px !important;
+}
+html body .zxp.is-signature .dx-tools a,
+html body .zxp.is-signature .dx-tools button {
+	border-radius: 999px !important;
+	background: #f5f5f7 !important;
+	border-color: transparent !important;
+	color: #1d1d1f !important;
+}
+html body .zxp.is-signature .dx-specs > div,
+html body .zxp.is-signature .dx-specs div {
+	background: #f5f5f7 !important;
+	border: 0 !important;
+	border-radius: 18px !important;
+}
+html body .zxp.is-signature .dx-specs svg {
+	color: #1d1d1f !important;
+}
+html body .zxp.is-signature .dz-modern .dz-panel {
+	background: #fff !important;
+	border: 0 !important;
+	border-radius: 28px !important;
+	box-shadow:
+		0 2px 6px rgba(0, 0, 0, 0.03),
+		0 24px 60px -24px rgba(0, 0, 0, 0.18) !important;
+	padding: 28px !important;
+}
+html body .zxp.is-signature .dx-pl {
+	color: #86868b !important;
+	letter-spacing: 0.12em !important;
+}
+html body .zxp.is-signature .dz-modern .dx-price b {
+	font-size: clamp(36px, 3.4vw, 48px) !important;
+	font-weight: 700 !important;
+	letter-spacing: -0.045em !important;
+	color: #1d1d1f !important;
+}
+html body .zxp.is-signature .dz-modern .dx-cta,
+html body .zxp.is-signature.has-acc .dz-modern .dx-cta {
+	background: #1d1d1f !important;
+	color: #fff !important;
+	border-radius: 999px !important;
+	box-shadow: none !important;
+	min-height: 52px;
+	font-size: 16px !important;
+	font-weight: 600 !important;
+}
+html body .zxp.is-signature .dz-modern .dx-cta:hover {
+	background: #000 !important;
+	filter: none;
+}
+html body .zxp.is-signature .dz-modern .dx-2 a {
+	border-radius: 999px !important;
+	background: #f5f5f7 !important;
+	border-color: transparent !important;
+	color: #1d1d1f !important;
+	font-weight: 600;
+}
+html body .zxp.is-signature .dz-modern .dx-2 a:hover {
+	background: #e8e8ed !important;
+}
+html body .zxp.is-signature .dx-ok svg {
+	color: #1d1d1f !important;
+}
+html body .zxp.is-signature .zeplanix-sec > * > .zeplanix-box,
+html body .zxp.is-signature .zeplanix-sec .zeplanix-card-w,
+html body .zxp.is-signature .zeplanix-sec > div > div:first-child {
+	border-radius: 28px;
+}
+html body .zxp.is-signature .rep {
+	background: #fff !important;
+	border: 0 !important;
+	border-radius: 18px !important;
+}
+html body .zxp.is-signature a:not(.dx-cta):not(.zeplanix-btn):not([class*='btn']) {
+	color: inherit;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-side-wrap.is-zxf {
+	margin-top: 0 !important;
+}
+html body .zxp.is-signature .zeplanix-progress {
+	display: none !important;
+}
+html body .zxp.is-signature .dx-main:not(:has(img)) svg,
+html body .zxp.is-signature .dx-main:not(:has(img)) svg * {
+	color: #aeaeb2 !important;
+	stroke: #aeaeb2 !important;
+}
+html body .zxp.is-signature .dx-main:not(:has(img)) {
+	background: linear-gradient(160deg, #f5f5f7 0%, #e8e8ed 100%) !important;
+}
+html body .zxp.is-signature .zeplanix-body {
+	background: #f5f5f7 !important;
+}
+html body .zxp.is-signature .zeplanix-sec {
+	background: #fff !important;
+	border: 0 !important;
+	border-radius: 28px !important;
+	box-shadow: none !important;
+}
+html body .zxp.is-signature .zeplanix-h::before {
+	display: none !important;
+}
+html body .zxp.is-signature .zeplanix-h h2 {
+	font-size: clamp(26px, 2.6vw, 34px) !important;
+	font-weight: 700 !important;
+	letter-spacing: -0.035em !important;
+	color: #1d1d1f !important;
+}
+html body .zxp.is-signature .zeplanix-spec {
+	background: #f5f5f7 !important;
+	border: 0 !important;
+	border-radius: 18px !important;
+}
+html body .zxp.is-signature .zeplanix-spec i {
+	background: #fff !important;
+	border: 0 !important;
+	color: #1d1d1f !important;
+}
+html body .zxp.is-signature .zeplanix-spec small {
+	color: #86868b !important;
+	letter-spacing: 0.1em;
+}
+html body .zxp.is-signature .dx-hl h4,
+html body .zxp.is-signature .dx-eq h4 {
+	color: #86868b !important;
+	letter-spacing: 0.14em !important;
+}
+html body .zxp.is-signature .dx-hl span,
+html body .zxp.is-signature .dx-eq span,
+html body .zxp.is-signature .dx-eq li {
+	background: #f5f5f7 !important;
+	border: 0 !important;
+	border-radius: 999px !important;
+	color: #1d1d1f !important;
+}
+html body .zxp.is-signature .dx-hl span svg {
+	color: #1d1d1f !important;
+}
+html body .zxp.is-signature .zeplanix-opts li {
+	background: #f5f5f7 !important;
+	border: 0 !important;
+	border-radius: 999px !important;
+}
+html body .zxp.is-signature .zeplanix-opts li::before {
+	width: 6px !important;
+	height: 6px !important;
+	background: #1d1d1f !important;
+	opacity: 0.5;
+}
+html body .zxp.is-signature .zeplanix-btn,
+html body .zxp.is-signature button[type='submit'],
+html body .zxp.is-signature .zeplanix-submit {
+	border-radius: 999px !important;
+}
+html body .zxp.is-signature input:not([type='checkbox']):not([type='radio']),
+html body .zxp.is-signature select,
+html body .zxp.is-signature textarea {
+	border-radius: 14px !important;
+	background: #f5f5f7 !important;
+	border-color: transparent !important;
+}
+html body .zxp.is-signature .zeplanix-opts span {
+	background: #f5f5f7 !important;
+	border: 0 !important;
+	border-radius: 999px !important;
+	color: #1d1d1f !important;
+}
+html body .zxp.is-signature .zeplanix-opts span::before {
+	width: 6px !important;
+	height: 6px !important;
+	min-width: 6px !important;
+	background: #1d1d1f !important;
+	opacity: 0.45;
+	border: 0 !important;
+	box-shadow: none !important;
+}
+html body .zxp.is-signature .dx-sim a {
+	border: 0 !important;
+	border-radius: 22px !important;
+	background: #fff !important;
+	overflow: hidden;
+	box-shadow: 0 8px 28px -14px rgba(0, 0, 0, 0.14) !important;
+}
+html body .zxp.is-signature .dx-sim h4 {
+	color: #86868b !important;
+	letter-spacing: 0.14em !important;
+}
+
+/* =====================================================================
+   1.42.4 · Signature 3 — Midnight Blue: diep inktzwart met zacht blauw.
+   Donkere kop met blauwe gloed, zilverblauwe pagina, witte kaarten,
+   blauwe iconen en accenten, inktzwarte knoppen. Overschrijft hierboven.
+   Het blauw volgt de accentkleur (--zx-acc / --acc), dus een eigen
+   accentkleur van de dealer werkt overal mee.
+   ===================================================================== */
+.zeplanix.is-signature {
+	--sig-blue: var(--zx-acc, #3366e6);
+}
+.zxp.is-signature {
+	--sig-blue: var(--acc, #3366e6);
+}
+.zeplanix.is-signature,
+.zxp.is-signature {
+	--sig-ink: #0b1020;
+	--sig-ink2: #1a2238;
+	--sig-silver: #f3f5f9;
+	--sig-line: #e6e9f0;
+	--sig-mut: #667085;
+	--sig-mut2: #98a2b3;
+	--sig-tint: color-mix(in srgb, var(--sig-blue) 8%, #fff);
+	--sig-tint2: color-mix(in srgb, var(--sig-blue) 16%, #fff);
+	--sig-soft: color-mix(in srgb, var(--sig-blue) 55%, #fff);
+	--sig-link: var(--sig-blue);
+	--zeplanix-rgb: 51, 102, 230;
+	--sig-shadow: 0 1px 2px rgba(11, 16, 32, 0.04), 0 10px 30px -14px rgba(11, 16, 32, 0.14);
+	--sig-shadow-h:
+		0 2px 6px rgba(11, 16, 32, 0.05),
+		0 30px 60px -24px color-mix(in srgb, var(--sig-blue) 45%, rgba(11, 16, 32, 0.3));
+	font-family:
+		'Inter',
+		-apple-system,
+		BlinkMacSystemFont,
+		'SF Pro Text',
+		'Segoe UI',
+		Roboto,
+		Helvetica,
+		Arial,
+		sans-serif;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature {
+	background: var(--sig-silver) !important;
+}
+
+/* kop: inktzwart met zachte blauwe gloed */
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-head {
+	position: relative;
+	overflow: hidden;
+	background:
+		radial-gradient(
+			900px 380px at 88% -10%,
+			color-mix(in srgb, var(--sig-blue) 45%, transparent),
+			transparent 62%
+		),
+		radial-gradient(
+			700px 320px at -5% 115%,
+			color-mix(in srgb, var(--sig-blue) 22%, transparent),
+			transparent 60%
+		),
+		linear-gradient(180deg, #0b1020 0%, #0f1730 100%) !important;
+	color: #fff !important;
+	border: 0 !important;
+	padding-top: clamp(48px, 7vw, 104px) !important;
+	padding-bottom: clamp(40px, 5vw, 72px) !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-head::after {
+	content: '';
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
+	background-image:
+		linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+		linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+	background-size: 56px 56px;
+	-webkit-mask: radial-gradient(70% 90% at 80% 0%, #000, transparent);
+	mask: radial-gradient(70% 90% at 80% 0%, #000, transparent);
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-head .zeplanix-w {
+	position: relative;
+	z-index: 1;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-kick {
+	color: var(--sig-soft) !important;
+	letter-spacing: 0.16em !important;
+	font-weight: 600 !important;
+	opacity: 1 !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-title {
+	color: #fff !important;
+	font-size: clamp(40px, 6vw, 76px) !important;
+	font-weight: 700 !important;
+	letter-spacing: -0.045em !important;
+	line-height: 1 !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-title em {
+	color: var(--sig-soft) !important;
+	background: none !important;
+	border: 0 !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-head p {
+	color: #b4bed3 !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-head a:not([class*='btn']) {
+	color: #fff !important;
+}
+
+/* werkbalk en filters */
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-bar,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zx-bar {
+	background: #fff !important;
+	border: 1px solid var(--sig-line) !important;
+	border-radius: 22px !important;
+	box-shadow: 0 1px 2px rgba(11, 16, 32, 0.03) !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature [data-zxf][aria-pressed='true'],
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-seg button[aria-pressed='true'],
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-view button[aria-pressed='true'],
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zx-view button[aria-pressed='true'],
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-view button.on,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-view button.on {
+	background: var(--sig-ink) !important;
+	border-color: var(--sig-ink) !important;
+	color: #fff !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf input[type='search'],
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf input[type='text'] {
+	background: var(--sig-silver) !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf input[type='search']:focus,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf input[type='text']:focus {
+	background: #fff !important;
+	border-color: var(--sig-blue) !important;
+	box-shadow: 0 0 0 4px var(--sig-tint) !important;
+}
+html body .zeplanix.is-signature .zxf-brands button[aria-pressed='true'] {
+	background: var(--sig-tint) !important;
+	box-shadow: inset 0 0 0 1px var(--sig-soft) !important;
+}
+html body .zeplanix.is-signature .zxf-mono {
+	background: var(--sig-silver) !important;
+	border-color: var(--sig-line) !important;
+	color: var(--sig-ink) !important;
+}
+html body .zeplanix-inv.is-signature input[type='range'] {
+	accent-color: var(--sig-blue);
+}
+
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-open {
+	background: var(--sig-ink) !important;
+	border-color: var(--sig-ink) !important;
+	color: #fff !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-open svg {
+	stroke: currentColor !important;
+}
+
+/* ---------- rasterkaart ---------- */
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) {
+	gap: 22px !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-card {
+	background: #fff !important;
+	border: 1px solid var(--sig-line) !important;
+	border-radius: 22px !important;
+	box-shadow: var(--sig-shadow) !important;
+	transition:
+		transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1),
+		box-shadow 0.35s,
+		border-color 0.35s;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-card:hover {
+	transform: translateY(-5px);
+	box-shadow: var(--sig-shadow-h) !important;
+	border-color: var(--sig-soft) !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-media {
+	aspect-ratio: 4/3 !important;
+	background: linear-gradient(160deg, #eef1f7, #e1e6ef) !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-card-media::before {
+	content: '';
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	height: 38%;
+	z-index: 1;
+	pointer-events: none;
+	background: linear-gradient(0deg, rgba(11, 16, 32, 0.42), transparent);
+	opacity: 0.55;
+	transition: opacity 0.3s;
+}
+html
+	body
+	.zeplanix-inv.is-modern.is-v1.is-signature
+	.zeplanix-cards
+	.zeplanix-card:hover
+	.zeplanix-card-media::before {
+	opacity: 1;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-card-media.is-noimg::before {
+	display: none;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-bars,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-bars {
+	opacity: 1 !important;
+	left: 16px !important;
+	right: auto !important;
+	top: auto !important;
+	bottom: 18px !important;
+	width: min(42%, 140px) !important;
+	transform: none !important;
+	padding: 0 !important;
+	background: none !important;
+	-webkit-backdrop-filter: none !important;
+	backdrop-filter: none !important;
+	border-radius: 0 !important;
+	gap: 4px !important;
+	z-index: 2;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-bars i,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-bars i {
+	flex: 1 1 0 !important;
+	width: auto !important;
+	height: 3px !important;
+	border-radius: 2px !important;
+	background: rgba(255, 255, 255, 0.42) !important;
+	transition: background 0.2s;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-bars i.on,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-bars i.on {
+	width: auto !important;
+	background: #fff !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-count,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-count {
+	display: inline-flex !important;
+	position: absolute;
+	top: 12px;
+	right: 12px;
+	left: auto;
+	bottom: auto;
+	z-index: 2;
+	align-items: center;
+	gap: 5px;
+	height: 28px;
+	padding: 0 10px;
+	border-radius: 99px;
+	background: rgba(11, 16, 32, 0.55) !important;
+	color: #fff !important;
+	font: 600 12px/1 var(--bf, inherit);
+	backdrop-filter: blur(10px);
+	-webkit-backdrop-filter: blur(10px);
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-card-count .zeplanix-i {
+	width: 14px;
+	height: 14px;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-badge {
+	top: 12px !important;
+	left: 12px !important;
+	background: rgba(255, 255, 255, 0.92) !important;
+	color: var(--sig-ink) !important;
+	font-size: 11.5px !important;
+	font-weight: 650 !important;
+	letter-spacing: 0 !important;
+	text-transform: none !important;
+	padding: 6px 11px !important;
+	border-radius: 99px !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-badge.is-new {
+	background: var(--sig-blue) !important;
+	color: #fff !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-badge.is-verkocht {
+	background: var(--sig-ink) !important;
+	color: #fff !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-ct {
+	width: 38px !important;
+	height: 38px !important;
+	background: rgba(255, 255, 255, 0.94) !important;
+	color: var(--sig-ink) !important;
+	border: 0 !important;
+	box-shadow: 0 2px 8px rgba(11, 16, 32, 0.18) !important;
+	transition:
+		transform 0.2s,
+		background 0.2s,
+		color 0.2s;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-ct:hover {
+	transform: scale(1.08);
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-ct[aria-pressed='true'] {
+	background: var(--sig-blue) !important;
+	color: #fff !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-body {
+	padding: 18px 20px 20px !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-kick,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-kick {
+	color: var(--sig-blue) !important;
+	font-size: 11.5px !important;
+	letter-spacing: 0.13em !important;
+	font-weight: 700 !important;
+	opacity: 1 !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-title {
+	font-size: 20px !important;
+	font-weight: 700 !important;
+	letter-spacing: -0.025em !important;
+	color: var(--sig-ink) !important;
+	margin-top: 5px !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-card-title a {
+	color: inherit !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-card-sub {
+	color: var(--sig-mut) !important;
+	font-size: 14px !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-title {
+	display: -webkit-box !important;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2 !important;
+	overflow: hidden;
+	line-height: 1.22 !important;
+}
+/* smalle kaart (bv. 3 kolommen naast de filters): 3 kenmerken zodat km nooit wordt afgekapt */
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card {
+	container-type: inline-size;
+}
+@container (max-width:330px) {
+	html
+		body
+		.zeplanix-inv.is-modern.is-v1.is-signature
+		.zeplanix-cards:not(.is-list)
+		.zeplanix-card-specs
+		li:nth-child(n + 4) {
+		display: none !important;
+	}
+}
+/* Rent: beschikbaarheid linksboven (rechtsonder staan bewaren en vergelijken), verkoopbadge eronder */
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-rent-badge {
+	top: 12px !important;
+	bottom: auto !important;
+	inset-inline-start: 12px !important;
+	max-width: calc(100% - 84px);
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	background: rgba(255, 255, 255, 0.94) !important;
+	color: var(--sig-ink) !important;
+	font-size: 11.5px !important;
+	font-weight: 650 !important;
+	padding: 6px 11px !important;
+}
+html
+	body
+	.zeplanix-inv.is-modern.is-v1.is-signature
+	.zeplanix-cards
+	.zeplanix-card:has(.zeplanix-rent-badge)
+	.zeplanix-badge {
+	top: 48px !important;
+}
+/* kenmerken als rustige rij met blauwe iconen */
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-inline {
+	display: none !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-specs {
+	display: grid !important;
+	grid-template-columns: repeat(auto-fit, minmax(0, 1fr)) !important;
+	grid-auto-flow: column;
+	gap: 0 !important;
+	margin: 16px 0 0 !important;
+	padding: 10px 4px !important;
+	list-style: none;
+	border-radius: 14px;
+	background: var(--sig-silver);
+	border: 0 !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-specs li {
+	display: flex !important;
+	flex-direction: column;
+	align-items: center;
+	gap: 6px !important;
+	padding: 2px 4px !important;
+	background: none !important;
+	border: 0 !important;
+	border-radius: 0 !important;
+	min-width: 0;
+	text-align: center;
+}
+html
+	body
+	.zeplanix-inv.is-modern.is-v1.is-signature
+	.zeplanix-cards:not(.is-list)
+	.zeplanix-card-specs
+	li
+	+ li {
+	border-left: 1px solid var(--sig-line) !important;
+}
+html
+	body
+	.zeplanix-inv.is-modern.is-v1.is-signature
+	.zeplanix-cards:not(.is-list)
+	.zeplanix-card-specs
+	li:nth-child(n + 5) {
+	display: none !important;
+}
+html
+	body
+	.zeplanix-inv.is-modern.is-v1.is-signature
+	.zeplanix-cards:not(.is-list)
+	.zeplanix-card-specs
+	small {
+	display: none !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-specs b {
+	font-size: 12.5px !important;
+	font-weight: 600 !important;
+	color: var(--sig-ink) !important;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	max-width: 100%;
+	display: block;
+	font-variant-numeric: tabular-nums;
+}
+html
+	body
+	.zeplanix-inv.is-modern.is-v1.is-signature
+	.zeplanix-cards:not(.is-list)
+	.zeplanix-card-specs
+	li
+	> span {
+	min-width: 0;
+	max-width: 100%;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-card-specs .zeplanix-i {
+	width: 18px !important;
+	height: 18px !important;
+	color: var(--sig-blue) !important;
+	opacity: 1 !important;
+	background: none !important;
+	box-shadow: none !important;
+	padding: 0 !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-card-specs .zeplanix-i * {
+	stroke: var(--sig-blue) !important;
+}
+/* prijs + ronde pijlknop */
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-foot {
+	border-top: 0 !important;
+	margin-top: auto !important;
+	padding-top: 16px !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-pricewrap {
+	align-items: center !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-card-price s {
+	font-size: 13px;
+	color: var(--sig-mut2);
+	text-decoration-thickness: 1px;
+	order: -1;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-price b {
+	font-size: 25px !important;
+	font-weight: 750 !important;
+	letter-spacing: -0.035em !important;
+	color: var(--sig-ink) !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-card-vat {
+	color: var(--sig-mut2) !important;
+	font-size: 12px !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-card-lease,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-lease {
+	display: inline-flex !important;
+	align-self: flex-start;
+	margin-top: 6px;
+	padding: 4px 9px;
+	border-radius: 99px;
+	background: var(--sig-tint);
+	color: var(--sig-blue) !important;
+	font-size: 12px !important;
+	font-weight: 650;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-more {
+	width: 46px;
+	height: 46px;
+	flex: none;
+	justify-content: center;
+	border-radius: 50%;
+	background: var(--sig-ink);
+	color: #fff !important;
+	font-size: 0 !important;
+	gap: 0 !important;
+	margin: 0 !important;
+	transition:
+		background 0.25s,
+		transform 0.25s;
+	box-shadow: 0 8px 18px -10px rgba(11, 16, 32, 0.6);
+}
+html
+	body
+	.zeplanix-inv.is-modern.is-v1.is-signature
+	.zeplanix-cards:not(.is-list)
+	.zeplanix-card-more
+	.zeplanix-i {
+	width: 19px !important;
+	height: 19px !important;
+}
+html
+	body
+	.zeplanix-inv.is-modern.is-v1.is-signature
+	.zeplanix-cards:not(.is-list)
+	.zeplanix-card:hover
+	.zeplanix-card-more {
+	background: var(--sig-blue);
+	transform: translateX(2px);
+}
+html
+	body
+	.zeplanix-inv.is-modern.is-v1.is-signature
+	.zeplanix-cards:not(.is-list)
+	.zeplanix-card:hover
+	.zeplanix-card-more
+	.zeplanix-i {
+	transform: none;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-card-price.is-sold b {
+	color: var(--sig-mut) !important;
+}
+
+/* ---------- lijstweergave: foto · gegevens · prijspaneel ---------- */
+@media (min-width: 761px) {
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list {
+		gap: 18px !important;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card {
+		display: flex !important;
+		flex-direction: row !important;
+		gap: 0 !important;
+		padding: 12px !important;
+		border-radius: 26px !important;
+		align-items: stretch !important;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-media {
+		flex: 0 0 40% !important;
+		width: 40% !important;
+		max-width: 440px !important;
+		aspect-ratio: 4/3 !important;
+		height: auto !important;
+		margin: 0 !important;
+		border-radius: 18px !important;
+		align-self: stretch !important;
+		min-height: 230px;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-body {
+		flex: 1 1 auto !important;
+		min-width: 0 !important;
+		width: auto !important;
+		display: grid !important;
+		grid-template-columns: minmax(0, 1fr) 230px;
+		grid-auto-rows: min-content;
+		column-gap: 22px !important;
+		row-gap: 0 !important;
+		align-content: start;
+		padding: 14px 6px 6px 24px !important;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-body > * {
+		grid-column: 1;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-inline {
+		display: none !important;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-foot {
+		grid-column: 2 !important;
+		grid-row: 1 / span 8;
+		display: flex !important;
+		flex-direction: column !important;
+		align-items: stretch !important;
+		justify-content: space-between !important;
+		gap: 16px !important;
+		margin: 0 !important;
+		padding: 20px !important;
+		border: 0 !important;
+		border-radius: 20px;
+		background: var(--sig-silver);
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-title {
+		font-size: 24px !important;
+		font-weight: 700 !important;
+		letter-spacing: -0.03em !important;
+		color: var(--sig-ink) !important;
+		-webkit-line-clamp: 2 !important;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-specs {
+		grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+		gap: 8px !important;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-specs li {
+		background: #fff !important;
+		border: 1px solid var(--sig-line) !important;
+		border-radius: 14px !important;
+		padding: 10px 11px !important;
+		gap: 10px !important;
+	}
+	html
+		body
+		.zeplanix-inv.is-modern.is-v1.is-signature
+		.zeplanix-cards.is-list
+		.zeplanix-card-specs
+		.zeplanix-i {
+		width: 34px !important;
+		height: 34px !important;
+		padding: 8px !important;
+		border-radius: 10px !important;
+		background: var(--sig-tint) !important;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-specs small {
+		color: var(--sig-mut2) !important;
+		font-size: 10.5px !important;
+		letter-spacing: 0.04em !important;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-specs b {
+		color: var(--sig-ink) !important;
+		font-size: 14.5px !important;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-pricewrap {
+		display: flex !important;
+		flex-direction: column !important;
+		gap: 8px !important;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-price {
+		display: flex;
+		flex-direction: column;
+		gap: 2px;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-price b {
+		font-size: 30px !important;
+		font-weight: 750 !important;
+		letter-spacing: -0.04em !important;
+		color: var(--sig-ink) !important;
+		white-space: nowrap;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-more {
+		display: none !important;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-tags {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 6px;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-actions {
+		display: flex !important;
+		flex-direction: column !important;
+		gap: 8px !important;
+		justify-content: flex-end !important;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-cbtn {
+		width: 100% !important;
+		justify-content: center !important;
+		height: 44px !important;
+		border-radius: 99px !important;
+		background: #fff !important;
+		border: 1px solid var(--sig-line) !important;
+		color: var(--sig-ink) !important;
+		font-weight: 600 !important;
+		font-size: 14px !important;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-cbtn:hover {
+		border-color: var(--sig-soft) !important;
+		color: var(--sig-blue) !important;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-cbtn.is-main {
+		order: -1;
+		background: var(--sig-ink) !important;
+		border-color: var(--sig-ink) !important;
+		color: #fff !important;
+		height: 48px !important;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-cbtn.is-main:hover {
+		background: var(--sig-blue) !important;
+		border-color: var(--sig-blue) !important;
+		color: #fff !important;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-cb-s {
+		display: none !important;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-cb-l {
+		display: inline !important;
+	}
+}
+@media (min-width: 761px) and (max-width: 1000px) {
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card {
+		flex-direction: column !important;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-media {
+		flex: none !important;
+		width: 100% !important;
+		max-width: none !important;
+		min-height: 0;
+		align-self: auto !important;
+		aspect-ratio: 16/9 !important;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-body {
+		grid-template-columns: minmax(0, 1fr);
+		padding: 18px 6px 6px !important;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-foot {
+		grid-column: 1 !important;
+		grid-row: auto;
+	}
+}
+@media (min-width: 901px) and (max-width: 1180px) {
+	html
+		body
+		.zeplanix-inv.is-modern.is-v1.is-signature
+		.zeplanix-side-wrap
+		.zeplanix-cards.is-list
+		.zeplanix-card {
+		flex-direction: column !important;
+	}
+	html
+		body
+		.zeplanix-inv.is-modern.is-v1.is-signature
+		.zeplanix-side-wrap
+		.zeplanix-cards.is-list
+		.zeplanix-card-media {
+		flex: none !important;
+		width: 100% !important;
+		max-width: none !important;
+		min-height: 0;
+		align-self: auto !important;
+		aspect-ratio: 16/9 !important;
+	}
+	html
+		body
+		.zeplanix-inv.is-modern.is-v1.is-signature
+		.zeplanix-side-wrap
+		.zeplanix-cards.is-list
+		.zeplanix-card-body {
+		grid-template-columns: minmax(0, 1fr) 220px;
+		padding: 18px 6px 6px !important;
+	}
+}
+
+/* ---------- voertuigpagina ---------- */
+html body .zxp.is-signature {
+	color: var(--sig-ink) !important;
+}
+html body .zxp.is-signature .dx-eye {
+	color: var(--sig-blue) !important;
+}
+html body .zxp.is-signature .dx-t,
+html body .zxp.is-signature .zeplanix-h h2,
+html body .zxp.is-signature .dz-modern .dx-price b {
+	color: var(--sig-ink) !important;
+}
+html body .zxp.is-signature .dx-ver {
+	color: var(--sig-mut) !important;
+}
+html body .zxp.is-signature .dx-specs > div,
+html body .zxp.is-signature .dx-specs div {
+	background: var(--sig-silver) !important;
+}
+html body .zxp.is-signature .dx-specs svg,
+html body .zxp.is-signature .dx-ok svg,
+html body .zxp.is-signature .dx-hl span svg {
+	color: var(--sig-blue) !important;
+}
+html body .zxp.is-signature .zeplanix-spec i {
+	color: var(--sig-blue) !important;
+	background: #fff !important;
+}
+html body .zxp.is-signature .zeplanix-body {
+	background: var(--sig-silver) !important;
+}
+html body .zxp.is-signature .zeplanix-spec,
+html body .zxp.is-signature .dx-hl span,
+html body .zxp.is-signature .dx-eq span,
+html body .zxp.is-signature .dx-eq li,
+html body .zxp.is-signature .zeplanix-opts li,
+html body .zxp.is-signature .zeplanix-opts span {
+	background: var(--sig-silver) !important;
+	color: var(--sig-ink) !important;
+}
+html body .zxp.is-signature .zeplanix-opts li::before,
+html body .zxp.is-signature .zeplanix-opts span::before {
+	background: var(--sig-blue) !important;
+	opacity: 1 !important;
+}
+html body .zxp.is-signature .zeplanix-h::before {
+	display: block !important;
+	background: var(--sig-blue) !important;
+}
+html body .zxp.is-signature .dz-modern .dz-panel {
+	border: 1px solid var(--sig-line) !important;
+	box-shadow:
+		0 2px 6px rgba(11, 16, 32, 0.03),
+		0 30px 60px -28px color-mix(in srgb, var(--sig-blue) 40%, rgba(11, 16, 32, 0.25)) !important;
+}
+html body .zxp.is-signature .dz-modern .dx-cta,
+html body .zxp.is-signature.has-acc .dz-modern .dx-cta {
+	background: var(--sig-ink) !important;
+	color: #fff !important;
+}
+html body .zxp.is-signature .dz-modern .dx-cta:hover {
+	background: var(--sig-blue) !important;
+}
+html body .zxp.is-signature .dz-modern .dx-2 a,
+html body .zxp.is-signature .dx-tools a,
+html body .zxp.is-signature .dx-tools button {
+	background: var(--sig-silver) !important;
+	color: var(--sig-ink) !important;
+}
+html body .zxp.is-signature .dz-modern .dx-2 a:hover,
+html body .zxp.is-signature .dx-tools a:hover,
+html body .zxp.is-signature .dx-tools button:hover {
+	background: var(--sig-tint) !important;
+	color: var(--sig-blue) !important;
+}
+html body .zxp.is-signature .dx-thumbs .on,
+html body .zxp.is-signature .dx-thumbs [aria-current='true'],
+html body .zxp.is-signature .zeplanix-thumbs .on {
+	outline: 2px solid var(--sig-blue) !important;
+	outline-offset: 2px;
+}
+html body .zxp.is-signature input:not([type='checkbox']):not([type='radio']):focus,
+html body .zxp.is-signature select:focus,
+html body .zxp.is-signature textarea:focus {
+	background: #fff !important;
+	border-color: var(--sig-blue) !important;
+	box-shadow: 0 0 0 4px var(--sig-tint) !important;
+}
+html body .zxp.is-signature .zeplanix-btn,
+html body .zxp.is-signature button[type='submit'],
+html body .zxp.is-signature .zeplanix-submit {
+	background: var(--sig-ink) !important;
+	border-color: var(--sig-ink) !important;
+	color: #fff !important;
+}
+html body .zxp.is-signature .zeplanix-btn:hover,
+html body .zxp.is-signature button[type='submit']:hover,
+html body .zxp.is-signature .zeplanix-submit:hover {
+	background: var(--sig-blue) !important;
+	border-color: var(--sig-blue) !important;
+}
+.is-signature a:focus-visible,
+.is-signature button:focus-visible,
+.is-signature input:focus-visible,
+.is-signature select:focus-visible {
+	outline-color: var(--sig-blue) !important;
+}
+@media (prefers-reduced-motion: reduce) {
+	html body .zeplanix-inv.is-signature .zeplanix-cards .zeplanix-card:hover {
+		transform: none;
+	}
+}
+
+/* =====================================================================
+   1.42.4 · Signature 3 Premium — full screen op desktop, grote kop met
+   beeld van de uitgelichte wagen, zijbalk met merktegels zoals de
+   showroom op zeplanix.com, grotere kaarten. Alleen Signature.
+   ===================================================================== */
+/* breedte: tot 1880 px i.p.v. 1280 px */
+@media (min-width: 1101px) {
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-w {
+		max-width: 1880px !important;
+		padding-left: clamp(24px, 3vw, 56px) !important;
+		padding-right: clamp(24px, 3vw, 56px) !important;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-side-wrap {
+		grid-template-columns: 316px minmax(0, 1fr) !important;
+		gap: clamp(24px, 2.4vw, 40px) !important;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) {
+		grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)) !important;
+		gap: clamp(20px, 1.8vw, 30px) !important;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-media {
+		max-width: 560px !important;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-body {
+		grid-template-columns: minmax(0, 1fr) 260px !important;
+	}
+}
+@media (min-width: 1700px) {
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-title {
+		font-size: 22px !important;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-price b {
+		font-size: 28px !important;
+	}
+}
+
+/* kop: groter, met beeld rechts dat wegvloeit in het inktblauw */
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-head {
+	min-height: clamp(340px, 38vw, 560px);
+	display: flex;
+	align-items: center;
+	padding-top: clamp(56px, 7vw, 120px) !important;
+	padding-bottom: clamp(96px, 9vw, 150px) !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-head > .zeplanix-w {
+	width: 100%;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-shot {
+	position: absolute;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	width: min(62%, 1180px);
+	z-index: 0;
+	pointer-events: none;
+	-webkit-mask:
+		linear-gradient(90deg, transparent 0, #000 38%), linear-gradient(0deg, transparent 0, #000 30%);
+	-webkit-mask-composite: source-in;
+	mask:
+		linear-gradient(90deg, transparent 0, #000 38%) intersect,
+		linear-gradient(0deg, transparent 0, #000 30%);
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-shot img {
+	width: 100% !important;
+	height: 100% !important;
+	max-width: none !important;
+	object-fit: cover;
+	object-position: center;
+	opacity: 0.78;
+	filter: saturate(1.05) contrast(1.05);
+	animation: zeplanix-sig-in 1.4s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-shot::after {
+	content: '';
+	position: absolute;
+	inset: 0;
+	background:
+		linear-gradient(90deg, rgba(11, 16, 32, 0.55), transparent 55%),
+		radial-gradient(60% 80% at 70% 40%, transparent, rgba(11, 16, 32, 0.35));
+}
+@keyframes zeplanix-sig-in {
+	from {
+		opacity: 0;
+		transform: scale(1.04);
+	}
+	to {
+		opacity: 0.78;
+		transform: none;
+	}
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-title {
+	font-size: clamp(44px, 6.4vw, 104px) !important;
+	letter-spacing: -0.05em !important;
+	max-width: 12ch;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-title em {
+	display: block !important;
+	margin-top: 14px !important;
+	padding: 0 !important;
+	vertical-align: baseline !important;
+	font-size: clamp(15px, 1.3vw, 19px) !important;
+	font-weight: 600 !important;
+	letter-spacing: 0.01em !important;
+	line-height: 1.2;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-head p {
+	font-size: clamp(16px, 1.25vw, 19px) !important;
+	max-width: 46ch;
+	line-height: 1.55 !important;
+}
+@media (max-width: 900px) {
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-head {
+		min-height: 0;
+		padding-bottom: 84px !important;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-shot {
+		width: 100%;
+		-webkit-mask: linear-gradient(0deg, transparent 0, #000 70%);
+		mask: linear-gradient(0deg, transparent 0, #000 70%);
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-shot img {
+		opacity: 0.42;
+	}
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-shot::after {
+		background: linear-gradient(0deg, #0b1020 0, rgba(11, 16, 32, 0.35) 60%);
+	}
+}
+@media (prefers-reduced-motion: reduce) {
+	html body .zeplanix-inv.is-signature .zeplanix-inv-shot img {
+		animation: none;
+	}
+}
+
+/* werkbalk boven de kaarten */
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-rbar {
+	padding: 10px 10px 10px 22px !important;
+	box-shadow:
+		0 1px 2px rgba(11, 16, 32, 0.04),
+		0 16px 40px -28px rgba(11, 16, 32, 0.25) !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-rbar [data-zeplanix-count],
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-rbar .zxf-count {
+	font-size: 15px !important;
+	font-weight: 650 !important;
+	color: var(--sig-ink) !important;
+}
+
+/* zijbalk: zoals de showroom op de website — merken als tegels (2 per rij) met logo of monogram */
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-side {
+	border-radius: 24px !important;
+	border: 1px solid var(--sig-line) !important;
+	box-shadow:
+		0 1px 2px rgba(11, 16, 32, 0.04),
+		0 30px 60px -36px rgba(11, 16, 32, 0.3) !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf {
+	padding: 24px 22px 8px !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-h b,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-h h4 {
+	font-size: 19px !important;
+	font-weight: 700 !important;
+	letter-spacing: -0.02em !important;
+	color: var(--sig-ink) !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-g h5 {
+	color: var(--sig-mut) !important;
+	font-size: 11px !important;
+	letter-spacing: 0.14em !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-brands {
+	grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+	gap: 8px !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-brands button {
+	flex-direction: column !important;
+	align-items: center !important;
+	justify-content: center;
+	text-align: center !important;
+	gap: 6px !important;
+	padding: 12px 8px 10px !important;
+	min-height: 96px;
+	background: var(--sig-silver) !important;
+	border: 1px solid transparent !important;
+	border-radius: 16px !important;
+	box-shadow: none !important;
+	transition:
+		background 0.2s,
+		border-color 0.2s,
+		box-shadow 0.2s,
+		transform 0.2s;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-brands button:hover {
+	background: #fff !important;
+	border-color: var(--sig-line) !important;
+	box-shadow: 0 10px 24px -16px rgba(11, 16, 32, 0.35) !important;
+	transform: translateY(-1px);
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-brands button[aria-pressed='true'] {
+	background: #fff !important;
+	border-color: var(--sig-blue) !important;
+	box-shadow: 0 0 0 3px var(--sig-tint2) !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-mono {
+	width: 40px !important;
+	height: 40px !important;
+	border-radius: 50% !important;
+	background: #fff !important;
+	border: 1px solid var(--sig-line) !important;
+	color: var(--sig-ink) !important;
+	box-shadow: 0 2px 6px rgba(11, 16, 32, 0.06);
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-mono i {
+	font-size: 16px !important;
+	font-weight: 700 !important;
+}
+html
+	body
+	.zeplanix-inv.is-modern.is-v1.is-signature
+	.zxf-brands
+	button[aria-pressed='true']
+	.zxf-mono:not(.has-logo) {
+	background: var(--sig-ink) !important;
+	border-color: var(--sig-ink) !important;
+	color: #fff !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-mono.has-logo {
+	width: 72px !important;
+	height: 46px !important;
+	border-radius: 12px !important;
+	padding: 7px 10px !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-brands b {
+	flex: none !important;
+	width: 100%;
+	font-size: 13px !important;
+	font-weight: 600 !important;
+	color: var(--sig-ink);
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-brands em {
+	font-style: normal;
+	font-size: 11.5px !important;
+	color: var(--sig-mut2) !important;
+	font-variant-numeric: tabular-nums;
+}
+
+/* kaarten: foto zoomt zacht in bij hover */
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-card-media img {
+	transition:
+		transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1),
+		opacity 0.3s;
+}
+html
+	body
+	.zeplanix-inv.is-modern.is-v1.is-signature
+	.zeplanix-cards
+	.zeplanix-card:hover
+	.zeplanix-card-media
+	img.on {
+	transform: scale(1.045);
+}
+@media (prefers-reduced-motion: reduce) {
+	html body .zeplanix-inv.is-signature .zeplanix-cards .zeplanix-card:hover .zeplanix-card-media img.on {
+		transform: none;
+	}
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-brands b {
+	white-space: normal !important;
+	line-height: 1.2 !important;
+	display: -webkit-box !important;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+	overflow: hidden;
+	word-break: break-word;
+}
+
+/* =====================================================================
+   1.43.0 · Signature in de kleurverhouding van Modern:
+   zwarte kop met blauwe gloed, lichtgrijze pagina, witte kaarten, zwarte
+   tekst en monogrammen, blauw (#2563EB) voor de belangrijkste knoppen.
+   Op de wagenpagina een zwarte bovenkant met donker paneel, daaronder licht.
+   ===================================================================== */
+.zeplanix.is-signature,
+.zxp.is-signature {
+	--sig-ink: #0b0c0e;
+	--sig-ink2: #15181d;
+	--sig-silver: #eef1f6;
+	--sig-line: #e3e7ee;
+	--sig-mut: #6b7280;
+	--sig-mut2: #9ca3af;
+	--zeplanix-rgb: 37, 99, 235;
+	font-family: var(
+		--hf2,
+		'Inter',
+		-apple-system,
+		BlinkMacSystemFont,
+		'Segoe UI',
+		Roboto,
+		Helvetica,
+		Arial,
+		sans-serif
+	);
+}
+.zeplanix.is-signature {
+	--sig-blue: var(--zx-acc, #2563eb);
+}
+.zxp.is-signature {
+	--sig-blue: var(--acc2, var(--zx-acc, #2563eb));
+}
+
+/* aanbod: zwarte kop zoals Modern */
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-head {
+	background:
+		radial-gradient(
+			900px 420px at 90% -12%,
+			color-mix(in srgb, var(--sig-blue) 42%, transparent),
+			transparent 62%
+		),
+		radial-gradient(
+			600px 300px at 0% 120%,
+			color-mix(in srgb, var(--sig-blue) 16%, transparent),
+			transparent 60%
+		),
+		#000 !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-shot::after {
+	background:
+		linear-gradient(90deg, #000 0, rgba(0, 0, 0, 0.35) 30%, transparent 60%),
+		linear-gradient(0deg, rgba(0, 0, 0, 0.55), transparent 40%);
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-kick {
+	color: var(--sig-blue) !important;
+	filter: brightness(1.35);
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-title em {
+	color: color-mix(in srgb, var(--sig-blue) 55%, #fff) !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-head p {
+	color: #c7ccd6 !important;
+}
+@media (max-width: 900px) {
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-inv-shot::after {
+		background: linear-gradient(0deg, #000 0, rgba(0, 0, 0, 0.4) 60%);
+	}
+}
+
+/* blauw voor de hoofdacties, zwart voor de rest */
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-view button.on,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-view button.on,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-open,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-seg button[aria-pressed='true'],
+html body .zeplanix-inv.is-modern.is-v1.is-signature [data-zxf][aria-pressed='true']:not(.zxf-brands button) {
+	background: var(--sig-blue) !important;
+	border-color: var(--sig-blue) !important;
+	color: #fff !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-cbtn.is-main {
+	background: var(--sig-blue) !important;
+	border-color: var(--sig-blue) !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-cbtn.is-main:hover {
+	background: var(--sig-ink) !important;
+	border-color: var(--sig-ink) !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-more {
+	background: var(--sig-ink);
+}
+html
+	body
+	.zeplanix-inv.is-modern.is-v1.is-signature
+	.zeplanix-cards:not(.is-list)
+	.zeplanix-card:hover
+	.zeplanix-card-more {
+	background: var(--sig-blue);
+}
+
+/* labels op de foto zoals Modern */
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-badge {
+	background: rgba(11, 12, 14, 0.78) !important;
+	color: #fff !important;
+	text-transform: uppercase !important;
+	letter-spacing: 0.1em !important;
+	font-size: 10.5px !important;
+	font-weight: 750 !important;
+	-webkit-backdrop-filter: blur(8px);
+	backdrop-filter: blur(8px);
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-badge.is-new {
+	background: rgba(11, 12, 14, 0.78) !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-badge.is-drop {
+	background: var(--sig-blue) !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-badge.is-gereserveerd {
+	background: #d97706 !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards .zeplanix-badge.is-verkocht {
+	background: #0b0c0e !important;
+}
+
+/* merktegels: zwarte monogrammen zoals Modern */
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-mono:not(.has-logo) {
+	background: var(--sig-ink) !important;
+	border-color: var(--sig-ink) !important;
+	color: #fff !important;
+	box-shadow: none;
+}
+html
+	body
+	.zeplanix-inv.is-modern.is-v1.is-signature
+	.zxf-brands
+	button[aria-pressed='true']
+	.zxf-mono:not(.has-logo) {
+	background: var(--sig-blue) !important;
+	border-color: var(--sig-blue) !important;
+}
+
+/* ---------- wagenpagina: zwarte bovenkant zoals Modern ---------- */
+html body .zxp.is-signature .zxp-hero {
+	background:
+		radial-gradient(
+			1000px 460px at 88% -14%,
+			color-mix(in srgb, var(--sig-blue) 38%, transparent),
+			transparent 62%
+		),
+		#000 !important;
+	color: #f5f7fa;
+	--bg: #000;
+	--card: #0e1014;
+	--tile: rgba(255, 255, 255, 0.06);
+	--tx: #f5f7fa;
+	--mut: #9ca3af;
+	--line: rgba(255, 255, 255, 0.1);
+	--sig-ink: #f5f7fa;
+	--sig-silver: rgba(255, 255, 255, 0.06);
+	--sig-line: rgba(255, 255, 255, 0.1);
+	--sig-mut: #9ca3af;
+	--sig-mut2: #8b93a1;
+	--sig-tint: rgba(255, 255, 255, 0.08);
+	padding-top: 26px !important;
+	padding-bottom: 56px !important;
+}
+html body .zxp.is-signature .zxp-hero .zeplanix-crumb,
+html body .zxp.is-signature .zxp-hero .zeplanix-crumb a,
+html body .zxp.is-signature .zxp-hero .zeplanix-crumb span {
+	color: #9ca3af !important;
+}
+html body .zxp.is-signature .zxp-hero .dx-t {
+	color: #fff !important;
+}
+html body .zxp.is-signature .zxp-hero .dx-eye {
+	color: color-mix(in srgb, var(--sig-blue) 70%, #fff) !important;
+}
+html body .zxp.is-signature .zxp-hero .dx-ver {
+	color: #9ca3af !important;
+}
+html body .zxp.is-signature .zxp-hero .dx-specs > div,
+html body .zxp.is-signature .zxp-hero .dx-specs div {
+	background: rgba(255, 255, 255, 0.05) !important;
+	border: 1px solid rgba(255, 255, 255, 0.08) !important;
+	color: #fff !important;
+}
+html body .zxp.is-signature .zxp-hero .dx-specs span {
+	color: #9ca3af !important;
+}
+html body .zxp.is-signature .zxp-hero .dx-specs b {
+	color: #fff !important;
+}
+html body .zxp.is-signature .zxp-hero .dx-specs svg {
+	color: color-mix(in srgb, var(--sig-blue) 75%, #fff) !important;
+}
+html body .zxp.is-signature .zxp-hero .dz-modern .dz-panel,
+html body .zxp.is-signature .zxp-hero .dz-panel {
+	background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.025)) !important;
+	border: 1px solid rgba(255, 255, 255, 0.1) !important;
+	box-shadow: 0 30px 80px -40px rgba(0, 0, 0, 0.8) !important;
+	color: #fff;
+}
+html body .zxp.is-signature .zxp-hero .dx-price b,
+html body .zxp.is-signature .zxp-hero .dz-modern .dx-price b {
+	color: #fff !important;
+}
+html body .zxp.is-signature .zxp-hero .dx-price small,
+html body .zxp.is-signature .zxp-hero .dx-price .dx-pl,
+html body .zxp.is-signature .zxp-hero .dx-price em,
+html body .zxp.is-signature .zxp-hero .zeplanix-rent-also {
+	color: #9ca3af !important;
+}
+html body .zxp.is-signature .zxp-hero .zeplanix-rent-also a {
+	color: #fff !important;
+	text-decoration: underline !important;
+}
+html body .zxp.is-signature .zxp-hero .dz-modern .dx-cta,
+html body .zxp.is-signature.has-acc .zxp-hero .dz-modern .dx-cta,
+html body .zxp.is-signature .zxp-hero .dx-cta {
+	background: var(--sig-blue) !important;
+	color: #fff !important;
+	box-shadow: 0 14px 34px -14px color-mix(in srgb, var(--sig-blue) 80%, transparent) !important;
+}
+html body .zxp.is-signature .zxp-hero .dx-cta:hover {
+	filter: brightness(1.08);
+}
+html body .zxp.is-signature .zxp-hero .dz-modern .dx-2 a,
+html body .zxp.is-signature .zxp-hero .dx-2 a,
+html body .zxp.is-signature .zxp-hero .dx-tools a,
+html body .zxp.is-signature .zxp-hero .dx-tools button,
+html body .zxp.is-signature .zxp-hero .dx-bod {
+	background: transparent !important;
+	border: 1px solid rgba(255, 255, 255, 0.16) !important;
+	color: #fff !important;
+}
+html body .zxp.is-signature .zxp-hero .dz-modern .dx-2 a:hover,
+html body .zxp.is-signature .zxp-hero .dx-tools a:hover,
+html body .zxp.is-signature .zxp-hero .dx-tools button:hover,
+html body .zxp.is-signature .zxp-hero .dx-bod:hover {
+	background: rgba(255, 255, 255, 0.08) !important;
+	border-color: rgba(255, 255, 255, 0.3) !important;
+	color: #fff !important;
+}
+html body .zxp.is-signature .zxp-hero .dx-ok,
+html body .zxp.is-signature .zxp-hero .dx-ok li,
+html body .zxp.is-signature .zxp-hero .dx-ok a {
+	color: #c7ccd6 !important;
+	border-color: rgba(255, 255, 255, 0.1) !important;
+}
+html body .zxp.is-signature .zxp-hero .dx-ok svg {
+	color: color-mix(in srgb, var(--sig-blue) 75%, #fff) !important;
+}
+html body .zxp.is-signature .zxp-hero .dx-ok .rep {
+	background: rgba(255, 255, 255, 0.06) !important;
+	border-color: rgba(255, 255, 255, 0.12) !important;
+	color: #fff !important;
+}
+html body .zxp.is-signature .zxp-hero .dx-hl h4,
+html body .zxp.is-signature .zxp-hero .dx-eq h4 {
+	color: #9ca3af !important;
+}
+html body .zxp.is-signature .zxp-hero .dx-hl span,
+html body .zxp.is-signature .zxp-hero .dx-eq span,
+html body .zxp.is-signature .zxp-hero .dx-chips span,
+html body .zxp.is-signature .zxp-hero .dx-chips a {
+	background: rgba(255, 255, 255, 0.06) !important;
+	border: 1px solid rgba(255, 255, 255, 0.1) !important;
+	color: #fff !important;
+}
+html body .zxp.is-signature .zxp-hero .dx-hl span svg {
+	color: color-mix(in srgb, var(--sig-blue) 75%, #fff) !important;
+}
+html body .zxp.is-signature .zxp-hero .dx-adv {
+	background: rgba(255, 255, 255, 0.05) !important;
+	border-color: rgba(255, 255, 255, 0.1) !important;
+	color: #fff;
+}
+html body .zxp.is-signature .zxp-hero .dx-thumbs .on,
+html body .zxp.is-signature .zxp-hero .zeplanix-thumb.on {
+	outline: 2px solid var(--sig-blue) !important;
+	outline-offset: 2px;
+}
+html body .zxp.is-signature .zxp-hero .zeplanix-lang a,
+html body .zxp.is-signature .zxp-hero .zeplanix-taal a {
+	color: #c7ccd6;
+}
+/* taalkeuze in de zwarte koppen: glas met witte letters */
+html body .zeplanix-inv.is-signature .zeplanix-inv-head .zeplanix-lang,
+html body .zxp.is-signature .zxp-hero .zeplanix-lang {
+	background: rgba(255, 255, 255, 0.08) !important;
+	border: 1px solid rgba(255, 255, 255, 0.16) !important;
+	-webkit-backdrop-filter: blur(10px);
+	backdrop-filter: blur(10px);
+}
+html body .zeplanix-inv.is-signature .zeplanix-inv-head .zeplanix-lang a,
+html body .zxp.is-signature .zxp-hero .zeplanix-lang a {
+	color: rgba(255, 255, 255, 0.78) !important;
+	background: transparent !important;
+}
+html body .zeplanix-inv.is-signature .zeplanix-inv-head .zeplanix-lang a.on,
+html body .zxp.is-signature .zxp-hero .zeplanix-lang a.on {
+	background: var(--sig-blue) !important;
+	color: #fff !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-badge,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-badge {
+	text-transform: uppercase !important;
+	letter-spacing: 0.1em !important;
+	font-size: 10.5px !important;
+}
+
+/* 1.43.0 · wens eigenaar 08/11 01:11: op de zwarte bovenkant zijn de vakjes, troeven, uitrusting en het prijspaneel
+   wit (zacht wit) met zwarte tekst, zodat ze mooi afsteken. */
+html body .zxp.is-signature .zxp-hero .dx-specs > div,
+html body .zxp.is-signature .zxp-hero .dx-specs div {
+	background: #f7f8fa !important;
+	border: 1px solid #fff !important;
+	color: #0b0c0e !important;
+	box-shadow: 0 10px 30px -18px rgba(0, 0, 0, 0.6);
+}
+html body .zxp.is-signature .zxp-hero .dx-specs span {
+	color: #6b7280 !important;
+}
+html body .zxp.is-signature .zxp-hero .dx-specs b {
+	color: #0b0c0e !important;
+}
+html body .zxp.is-signature .zxp-hero .dx-specs svg {
+	color: var(--sig-blue) !important;
+}
+html body .zxp.is-signature .zxp-hero .dx-hl span,
+html body .zxp.is-signature .zxp-hero .dx-eq span,
+html body .zxp.is-signature .zxp-hero .dx-chips span,
+html body .zxp.is-signature .zxp-hero .dx-chips a {
+	background: #f7f8fa !important;
+	border: 1px solid #fff !important;
+	color: #0b0c0e !important;
+}
+html body .zxp.is-signature .zxp-hero .dx-hl span svg {
+	color: var(--sig-blue) !important;
+}
+html body .zxp.is-signature .zxp-hero .dz-modern .dz-panel,
+html body .zxp.is-signature .zxp-hero .dz-panel {
+	background: #fff !important;
+	border: 1px solid #fff !important;
+	color: #0b0c0e !important;
+	box-shadow:
+		0 40px 90px -40px rgba(0, 0, 0, 0.85),
+		0 0 0 1px rgba(255, 255, 255, 0.6) !important;
+	--sig-ink: #0b0c0e;
+	--sig-silver: #f3f4f6;
+	--sig-line: #e3e7ee;
+	--sig-mut: #6b7280;
+	--tx: #0b0c0e;
+	--mut: #6b7280;
+	--line: #e3e7ee;
+	--tile: #f3f4f6;
+}
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-price b,
+html body .zxp.is-signature .zxp-hero .dz-modern .dz-panel .dx-price b {
+	color: #0b0c0e !important;
+}
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-price small,
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-price .dx-pl,
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-price em,
+html body .zxp.is-signature .zxp-hero .dz-panel .zeplanix-rent-also {
+	color: #6b7280 !important;
+}
+html body .zxp.is-signature .zxp-hero .dz-panel .zeplanix-rent-also a {
+	color: #0b0c0e !important;
+}
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-2 a,
+html body .zxp.is-signature .zxp-hero .dz-modern .dz-panel .dx-2 a,
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-2 button,
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-bod {
+	background: #f3f4f6 !important;
+	border: 1px solid #f3f4f6 !important;
+	color: #0b0c0e !important;
+}
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-2 a:hover,
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-2 button:hover,
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-bod:hover {
+	background: #fff !important;
+	border-color: #0b0c0e !important;
+	color: #0b0c0e !important;
+}
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-ok,
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-ok li,
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-ok a {
+	color: #374151 !important;
+	border-color: #e3e7ee !important;
+}
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-ok svg {
+	color: var(--sig-blue) !important;
+}
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-ok .rep {
+	background: #f3f4f6 !important;
+	border-color: #e3e7ee !important;
+	color: #0b0c0e !important;
+}
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-adv {
+	background: #f3f4f6 !important;
+	border-color: #e3e7ee !important;
+	color: #0b0c0e !important;
+}
+/* zachter wit dat in de zwarte kop opgaat (wens eigenaar 01:14) */
+html body .zxp.is-signature .zxp-hero .dx-specs > div,
+html body .zxp.is-signature .zxp-hero .dx-specs div {
+	background: linear-gradient(180deg, #eef1f5, #e2e6ed) !important;
+	border: 1px solid rgba(255, 255, 255, 0.35) !important;
+	box-shadow:
+		inset 0 1px 0 rgba(255, 255, 255, 0.7),
+		0 12px 30px -20px rgba(0, 0, 0, 0.7) !important;
+}
+html body .zxp.is-signature .zxp-hero .dx-hl span,
+html body .zxp.is-signature .zxp-hero .dx-eq span,
+html body .zxp.is-signature .zxp-hero .dx-chips span,
+html body .zxp.is-signature .zxp-hero .dx-chips a {
+	background: linear-gradient(180deg, #eef1f5, #e2e6ed) !important;
+	border: 1px solid rgba(255, 255, 255, 0.35) !important;
+	box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7) !important;
+}
+html body .zxp.is-signature .zxp-hero .dx-specs span {
+	color: #5b6472 !important;
+}
+html body .zxp.is-signature .zxp-hero .dz-modern .dz-panel,
+html body .zxp.is-signature .zxp-hero .dz-panel {
+	background: linear-gradient(180deg, #f4f6f9 0%, #e9ecf1 100%) !important;
+	border: 1px solid rgba(255, 255, 255, 0.4) !important;
+	box-shadow:
+		inset 0 1px 0 rgba(255, 255, 255, 0.8),
+		0 40px 90px -46px rgba(0, 0, 0, 0.9) !important;
+}
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-2 a,
+html body .zxp.is-signature .zxp-hero .dz-modern .dz-panel .dx-2 a,
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-2 button,
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-bod {
+	background: rgba(255, 255, 255, 0.7) !important;
+	border: 1px solid rgba(11, 12, 14, 0.08) !important;
+}
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-ok,
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-ok li {
+	border-color: rgba(11, 12, 14, 0.08) !important;
+}
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-ok .rep {
+	background: rgba(255, 255, 255, 0.7) !important;
+}
+/* Bellen, Proefrit en Doe een bod: zwart met witte tekst (wens eigenaar 01:15) */
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-2 a,
+html body .zxp.is-signature .zxp-hero .dz-modern .dz-panel .dx-2 a,
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-2 button,
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-bod,
+html body .zxp.is-signature .zxp-hero .dz-panel .mp-tel {
+	background: #0b0c0e !important;
+	border: 1px solid #0b0c0e !important;
+	color: #fff !important;
+}
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-2 a:hover,
+html body .zxp.is-signature .zxp-hero .dz-modern .dz-panel .dx-2 a:hover,
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-2 button:hover,
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-bod:hover,
+html body .zxp.is-signature .zxp-hero .dz-panel .mp-tel:hover {
+	background: #1f2937 !important;
+	border-color: #1f2937 !important;
+	color: #fff !important;
+}
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-2 svg,
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-bod svg {
+	color: #fff !important;
+}
+html body .zxp .dz-panel .dx-more,
+html body .zxp .dx-ctas + .dx-more {
+	margin-top: -6px;
+}
+/* minder fel zwart: grafiet dat bij het parelwit en het blauw past (wens eigenaar 01:16) */
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-2 a,
+html body .zxp.is-signature .zxp-hero .dz-modern .dz-panel .dx-2 a,
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-2 button,
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-bod,
+html body .zxp.is-signature .zxp-hero .dz-panel .mp-tel {
+	background: linear-gradient(180deg, #323a4a, #232a37) !important;
+	border: 1px solid rgba(255, 255, 255, 0.06) !important;
+	color: #f5f7fa !important;
+	box-shadow:
+		inset 0 1px 0 rgba(255, 255, 255, 0.08),
+		0 8px 18px -12px rgba(15, 23, 42, 0.6) !important;
+}
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-2 a:hover,
+html body .zxp.is-signature .zxp-hero .dz-modern .dz-panel .dx-2 a:hover,
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-2 button:hover,
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-bod:hover,
+html body .zxp.is-signature .zxp-hero .dz-panel .mp-tel:hover {
+	background: linear-gradient(180deg, #3b4558, #2b3342) !important;
+	border-color: rgba(255, 255, 255, 0.1) !important;
+	color: #fff !important;
+}
+
+/* =====================================================================
+   1.43.0 · Knoppen in de huisstijl van Zeplanix (logo: diep elektrisch blauw
+   #1E3BE8/#1846FF met een cyaan glans #22D3EE op zwart en wit).
+   Hoofdknop = blauw met een zachte cyaan glans; Bellen, Proefrit en Bod =
+   diep middernachtblauw uit dezelfde familie, met cyaan iconen.
+   ===================================================================== */
+html body .zxp.is-signature .zxp-hero .dz-modern .dx-cta,
+html body .zxp.is-signature.has-acc .zxp-hero .dz-modern .dx-cta,
+html body .zxp.is-signature .zxp-hero .dx-cta {
+	background: var(--sig-grad, linear-gradient(115deg, #1846ff 0%, #1e3be8 48%, #1b6ff0 78%, #18a9e6 100%)) !important;
+	color: #fff !important;
+	border: 0 !important;
+	box-shadow:
+		inset 0 1px 0 rgba(255, 255, 255, 0.22),
+		0 14px 30px -14px rgba(24, 70, 255, 0.75) !important;
+	transition:
+		filter 0.2s,
+		transform 0.2s,
+		box-shadow 0.2s;
+}
+html body .zxp.is-signature .zxp-hero .dx-cta:hover {
+	filter: brightness(1.07) saturate(1.05);
+	transform: translateY(-1px);
+	box-shadow:
+		inset 0 1px 0 rgba(255, 255, 255, 0.25),
+		0 18px 36px -14px rgba(24, 70, 255, 0.85) !important;
+}
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-2 a,
+html body .zxp.is-signature .zxp-hero .dz-modern .dz-panel .dx-2 a,
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-2 button,
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-bod,
+html body .zxp.is-signature .zxp-hero .dz-panel .mp-tel {
+	background: linear-gradient(180deg, #18224a 0%, #0e1533 100%) !important;
+	border: 1px solid rgba(34, 211, 238, 0.1) !important;
+	color: #f4f7ff !important;
+	box-shadow:
+		inset 0 1px 0 rgba(255, 255, 255, 0.07),
+		0 10px 22px -14px rgba(14, 21, 51, 0.8) !important;
+	transition:
+		background 0.2s,
+		border-color 0.2s,
+		transform 0.2s;
+}
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-2 a:hover,
+html body .zxp.is-signature .zxp-hero .dz-modern .dz-panel .dx-2 a:hover,
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-2 button:hover,
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-bod:hover,
+html body .zxp.is-signature .zxp-hero .dz-panel .mp-tel:hover {
+	background: linear-gradient(180deg, #1e2a5c 0%, #131c42 100%) !important;
+	border-color: rgba(34, 211, 238, 0.28) !important;
+	transform: translateY(-1px);
+}
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-2 svg,
+html body .zxp.is-signature .zxp-hero .dz-panel .dx-bod svg,
+html body .zxp.is-signature .zxp-hero .dz-panel .mp-tel svg {
+	color: #5ee3f5 !important;
+}
+/* de pijlknop op de kaarten en de blauwe knoppen in het aanbod in dezelfde familie */
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-more {
+	background: linear-gradient(180deg, #18224a, #0e1533);
+}
+html
+	body
+	.zeplanix-inv.is-modern.is-v1.is-signature
+	.zeplanix-cards:not(.is-list)
+	.zeplanix-card:hover
+	.zeplanix-card-more {
+	background: var(--sig-grad, linear-gradient(115deg, #1846ff, #1e3be8 60%, #18a9e6));
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-view button.on,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-open,
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zxf-seg button[aria-pressed='true'],
+html body .zeplanix-inv.is-modern.is-v1.is-signature [data-zxf][aria-pressed='true']:not(.zxf-brands button),
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-cbtn.is-main {
+	background: var(--sig-grad, linear-gradient(115deg, #1846ff, #1e3be8 60%, #1b6ff0)) !important;
+	border-color: transparent !important;
+	color: #fff !important;
+}
+
+/* 1.43.0 · telefoon: het prijspaneel blijft een parelwitte kaart (anders stond de prijs donker op zwart),
+   met prijs, knoppen en Doe een bod netjes onder elkaar. */
+@media (max-width: 860px) {
+	html body .zxp.is-signature .dz-cols .dz-panel {
+		display: flex !important;
+		flex-direction: column;
+		gap: 12px;
+		order: 3;
+		padding: 20px;
+		border-radius: 22px;
+	}
+	html body .zxp.is-signature .dz-cols .dz-panel > * {
+		margin-top: 0;
+	}
+	html body .zxp.is-signature .dz-cols .dz-panel .dx-price {
+		order: 1;
+	}
+	html body .zxp.is-signature .dz-cols .dz-panel .dx-fin {
+		order: 2;
+	}
+	html body .zxp.is-signature .dz-cols .dz-panel .dx-ctas {
+		order: 3;
+	}
+	html body .zxp.is-signature .dz-cols .dz-panel .dx-more {
+		order: 4;
+		margin-top: -4px;
+	}
+	html body .zxp.is-signature .dz-cols .dz-panel .dx-ok {
+		order: 5;
+	}
+	html body .zxp.is-signature .dz-cols .dz-panel .dx-adv {
+		order: 6;
+	}
+	html body .zxp.is-signature .dz-cols .dx-specs {
+		order: 4;
+	}
+}
+/* inruilkaart: witte titel op middernachtblauw, knop in elektrisch blauw */
+html body .zxp.is-signature .zeplanix-ruil-cta h2,
+html body .zeplanix-inv.is-signature .zeplanix-ruil-cta h2 {
+	color: #fff !important;
+}
+html body .zxp.is-signature .zeplanix-ruil-cta .zeplanix-h::before {
+	display: none !important;
+}
+html body .zxp.is-signature .zeplanix-ruil-cta .zeplanix-h {
+	padding-left: 0 !important;
+}
+html body .zxp.is-signature .zeplanix-ruil-cta .zeplanix-btn {
+	background: var(--sig-grad, linear-gradient(115deg, #1846ff 0%, #1e3be8 48%, #1b6ff0 78%, #18a9e6 100%)) !important;
+	color: #fff !important;
+	border: 0 !important;
+	box-shadow: 0 10px 28px -12px rgba(24, 70, 255, 0.75);
+}
+html body .zxp.is-signature .zeplanix-ruil-cta .zeplanix-btn:hover {
+	filter: brightness(1.08);
+}
+
+/* 1.46.0 – Signature: foto's in 3:2 (het hele voertuig in beeld), merk rechtsboven, historiekrapport van het land naast de prijs */
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-media {
+	aspect-ratio: 3/2 !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-card-head {
+	display: flex !important;
+	flex-wrap: nowrap !important;
+	align-items: flex-start !important;
+	justify-content: space-between;
+	gap: 14px !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-card-names {
+	min-width: 0;
+	flex: 1 1 auto;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-card-brand {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex: none;
+	width: 44px;
+	height: 44px;
+	border-radius: 13px;
+	background: #fff;
+	box-shadow:
+		inset 0 0 0 1px rgba(0, 0, 0, 0.07),
+		0 6px 16px -10px rgba(0, 0, 0, 0.35);
+	color: #1d1d1f;
+	overflow: hidden;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-card-brand:not(.has-logo) {
+	background: linear-gradient(160deg, #f7f7f9, #ecedf1);
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-card-brand b {
+	font-size: 14px;
+	font-weight: 750;
+	letter-spacing: 0.02em;
+	line-height: 1;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-card-brand img {
+	width: 30px !important;
+	height: 30px !important;
+	object-fit: contain;
+	border: 0;
+	padding: 0;
+	background: none;
+	box-shadow: none;
+	border-radius: 0;
+	position: static;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-card-hist {
+	position: relative;
+	z-index: 2;
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	flex: none;
+	height: 30px;
+	padding: 0 10px 0 8px;
+	border-radius: 999px;
+	background: color-mix(in srgb, #0e8a5f 9%, transparent);
+	color: #0b6b4a !important;
+	font-size: 12px;
+	line-height: 1;
+	text-decoration: none !important;
+	white-space: nowrap;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-card-hist .zeplanix-i {
+	width: 15px;
+	height: 15px;
+	color: #0e8a5f;
+	background: none !important;
+	box-shadow: none !important;
+	padding: 0;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-card-hist b {
+	font-weight: 700;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-card-hist i {
+	font-style: normal;
+	font-weight: 700;
+	font-size: 10px;
+	letter-spacing: 0.06em;
+	padding: 2px 5px;
+	border-radius: 5px;
+	background: color-mix(in srgb, #0e8a5f 16%, transparent);
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature a.zeplanix-card-hist:hover {
+	background: color-mix(in srgb, #0e8a5f 16%, transparent);
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-pricewrap {
+	gap: 10px !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-hist {
+	align-self: center;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-tags .zeplanix-cp,
+html
+	body
+	.zeplanix-inv.is-modern.is-v1.is-signature
+	.zeplanix-cards.is-list
+	.zeplanix-card-tags
+	.zeplanix-rep {
+	display: none !important;
+}
+html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-hist {
+	align-self: flex-start;
+	margin: 2px 0 4px;
+}
+@media (min-width: 681px) {
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-media {
+		aspect-ratio: 3/2 !important;
+		align-self: center !important;
+		min-height: 0 !important;
+	}
+}
+@media (max-width: 680px) {
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards.is-list .zeplanix-card-media,
+	html
+		body
+		.zeplanix-inv.is-modern.is-v1.is-signature
+		.zeplanix-side-wrap
+		.zeplanix-cards.is-list
+		.zeplanix-card-media {
+		aspect-ratio: 3/2 !important;
+	}
+}
+@media (max-width: 380px) {
+	html body .zeplanix-inv.is-modern.is-v1.is-signature .zeplanix-cards:not(.is-list) .zeplanix-card-hist b {
+		display: none;
+	}
+}
+
+/* 2.1.1 – Car-Pass op de wagenkaart: nooit meer over of tegen de prijs.
+   Het rapport zakt onder de prijs (links), de knop of link "Bekijk voertuig" blijft rechts.
+   Geldt voor het raster en de lijst, met en zonder de showroomstijl (showroom.css). */
+html
+	body
+	.zeplanix.zeplanix-inv.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature
+	.zeplanix-cards
+	.zeplanix-card-pricewrap:has(> .zeplanix-card-hist) {
+	display: grid !important;
+	grid-template-columns: minmax(0, 1fr) auto !important;
+	column-gap: 12px !important;
+	row-gap: 8px !important;
+	align-items: center !important;
+	flex-wrap: nowrap !important;
+}
+html
+	body
+	.zeplanix.zeplanix-inv.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature
+	.zeplanix-cards
+	.zeplanix-card-pricewrap:has(> .zeplanix-card-hist)
+	> .zeplanix-card-price {
+	grid-column: 1 !important;
+	grid-row: 1 !important;
+	align-self: end !important;
+	min-width: 0;
+}
+html
+	body
+	.zeplanix.zeplanix-inv.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature
+	.zeplanix-cards
+	.zeplanix-card-pricewrap:has(> .zeplanix-card-hist)
+	> .zeplanix-card-hist {
+	grid-column: 1 !important;
+	grid-row: 2 !important;
+	justify-self: start !important;
+	align-self: start !important;
+	margin: 0 !important;
+	position: static !important;
+}
+html
+	body
+	.zeplanix.zeplanix-inv.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature
+	.zeplanix-cards
+	.zeplanix-card-pricewrap:has(> .zeplanix-card-hist)
+	> .zeplanix-card-more {
+	grid-column: 2 !important;
+	grid-row: 1 / span 2 !important;
+	align-self: center !important;
+	justify-self: end !important;
+	margin: 0 !important;
+}
+/* 2.1.1 – lijst: prijs, rapport en stocknummer altijd onder elkaar, ook zonder Car-Pass (motoren, boten),
+   zodat de prijs nooit afgesneden wordt. "Bekijk voertuig ›" weg: de knop eronder doet hetzelfde. */
+html
+	body
+	.zeplanix.zeplanix-inv.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature
+	.zeplanix-cards.is-list
+	.zeplanix-card-pricewrap,
+html
+	body
+	.zeplanix.zeplanix-inv.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature
+	.zeplanix-cards.is-list
+	.zeplanix-card-pricewrap:has(> .zeplanix-card-hist) {
+	display: flex !important;
+	flex-direction: column !important;
+	align-items: stretch !important;
+	gap: 8px !important;
+}
+html
+	body
+	.zeplanix.zeplanix-inv.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature
+	.zeplanix-cards.is-list
+	.zeplanix-card-pricewrap
+	> *,
+html
+	body
+	.zeplanix.zeplanix-inv.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature
+	.zeplanix-cards.is-list
+	.zeplanix-card-pricewrap:has(> .zeplanix-card-hist)
+	> * {
+	grid-column: auto !important;
+	grid-row: auto !important;
+	min-width: 0;
+}
+html
+	body
+	.zeplanix.zeplanix-inv.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature
+	.zeplanix-cards.is-list
+	.zeplanix-card-pricewrap
+	> .zeplanix-card-hist,
+html
+	body
+	.zeplanix.zeplanix-inv.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature
+	.zeplanix-cards.is-list
+	.zeplanix-card-pricewrap
+	> .zeplanix-card-tags {
+	align-self: flex-start !important;
+}
+html
+	body
+	.zeplanix.zeplanix-inv.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature
+	.zeplanix-cards.is-list
+	.zeplanix-card-price
+	b {
+	white-space: nowrap;
+}
+html
+	body
+	.zeplanix.zeplanix-inv.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature
+	.zeplanix-cards.is-list
+	.zeplanix-card-more,
+html
+	body
+	.zeplanix.zeplanix-inv.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature
+	.zeplanix-cards.is-list
+	.zeplanix-card-pricewrap:has(> .zeplanix-card-hist)
+	> .zeplanix-card-more {
+	display: none !important;
+}
+html
+	body
+	.zeplanix.zeplanix-inv.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature
+	.zeplanix-cards.is-list
+	.zeplanix-card-pricewrap:has(> .zeplanix-card-hist)
+	.zeplanix-card-tags
+	.zeplanix-rep,
+html
+	body
+	.zeplanix.zeplanix-inv.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature.is-signature
+	.zeplanix-cards.is-list
+	.zeplanix-card-pricewrap:has(> .zeplanix-card-hist)
+	.zeplanix-card-tags
+	.zeplanix-cp {
+	display: none !important;
+}
+
+/* 2.2.2 – taalkeuze als keuzelijst (vanaf 4 talen) op de donkere bovenkant: lichte tekst, zoals de taalknoppen */
+html body .zeplanix-inv.is-signature .zeplanix-inv-head .zeplanix-lang.is-select,
+html body .zxp.is-signature .zxp-hero .zeplanix-lang.is-select {
+	color: rgba(255, 255, 255, 0.88) !important;
+	background: rgba(0, 0, 0, 0.35) !important;
+}
+html body .zeplanix-inv.is-signature .zeplanix-inv-head .zeplanix-lang.is-select select,
+html body .zxp.is-signature .zxp-hero .zeplanix-lang.is-select select {
+	color: inherit !important;
+}
+
+/* 2.2.4: taalkeuze in de kop van de autopagina en het aanbod: het algemene formulierveld (lichtgrijs) niet overnemen,
+   anders staat witte tekst op een witte knop. */
+html body .zxp.is-signature .zeplanix-lang.is-select select,
+html body .zxp.is-signature .zeplanix-lang.is-select select:focus,
+html body .zeplanix-inv.is-signature .zeplanix-lang.is-select select,
+html body .zeplanix-inv.is-signature .zeplanix-lang.is-select select:focus {
+	background-color: transparent !important;
+	background-image:
+		linear-gradient(45deg, transparent 50%, currentColor 50%),
+		linear-gradient(135deg, currentColor 50%, transparent 50%) !important;
+	background-position:
+		right 5px center,
+		right 0 center !important;
+	background-size:
+		5px 5px,
+		5px 5px !important;
+	background-repeat: no-repeat !important;
+	border: 0 !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: inherit !important;
+	padding: 0 16px 0 0 !important;
+	height: 100% !important;
+	min-height: 0 !important;
+}
+html body .zxp.is-signature .zeplanix-lang.is-select select option,
+html body .zeplanix-inv.is-signature .zeplanix-lang.is-select select option {
+	color: #111 !important;
+	background: #fff !important;
+}
+
+/* 2.2.17 – kop van het aanbod met de maten van de showroom (zeplanix.com/one/showroom): zonder grote foto, zelfde hoogte en titel */
+html body .zeplanix.zeplanix-inv.is-modern.is-v1.is-signature:is(#zx-w1, .zeplanix-inv) .zeplanix-inv-head {
+	min-height: 0 !important;
+	display: block !important;
+	padding-top: clamp(34px, 5vw, 72px) !important;
+	padding-bottom: clamp(30px, 4vw, 56px) !important;
+}
+html body .zeplanix.zeplanix-inv.is-modern.is-v1.is-signature:is(#zx-w1, .zeplanix-inv) .zeplanix-inv-title {
+	font-size: clamp(34px, 5vw, 72px) !important;
+	font-weight: 750 !important;
+	letter-spacing: -0.045em !important;
+	line-height: 1 !important;
+}
+html body .zeplanix.zeplanix-inv.is-modern.is-v1.is-signature:is(#zx-w1, .zeplanix-inv) .zeplanix-inv-head .zeplanix-kick {
+	font-size: 12px !important;
+	font-weight: 700 !important;
+	letter-spacing: 0.16em !important;
+	margin-bottom: 10px !important;
+}

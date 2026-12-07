@@ -1,0 +1,11 @@
+/* Zeplanix One – alles in het lettertype van het thema; de serif van de stijl Klassiek blijft (2.2.27: vast bestand i.p.v. inline). */
+.zeplanix,
+.zeplanix * {
+	font-family: inherit !important;
+}
+.zeplanix .zeplanix-title {
+	font-family: inherit !important;
+}
+.is-style-klassiek :is(.zeplanix-price b, .zeplanix-key strong, .zeplanix-lease-row b, .zeplanix-adv-ini, .zeplanix-spec strong, .zeplanix-whyg b) {
+	font-family: var(--sf) !important;
+}
